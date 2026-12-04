@@ -5158,7 +5158,7 @@ sm_id,Date,Team,Side,player_id,player,pos,status,minutes
 19722088,2026-11-28,Ipswich Town,home,25567988,Leif Davis,D,XI,90.0
 19722088,2026-11-28,Ipswich Town,home,29495,Azor Matusiwa,M,SUB,
 19722088,2026-11-28,Ipswich Town,home,96799,Issa Diop,D,XI,90.0
-19722088,2026-11-28,Ipswich Town,home,37560897,Abdul Fatawu Issahaku,M,XI,90.0
+19722088,2026-11-28,Ipswich Town,home,37560897,Abdul Fatawu,M,XI,90.0
 19722088,2026-11-28,Ipswich Town,home,537316,Zian Flemming,F,SUB,16.0
 19722088,2026-11-28,Ipswich Town,home,29419594,Julio Enciso,M,XI,90.0
 19722088,2026-11-28,Ipswich Town,home,33186827,Jaden Philogene,F,SUB,16.0
@@ -5451,7 +5451,7 @@ sm_id,Date,Team,Side,player_id,player,pos,status,minutes
 19722079,2026-12-01,Ipswich Town,away,25567988,Leif Davis,D,XI,90.0
 19722079,2026-12-01,Ipswich Town,away,29495,Azor Matusiwa,M,SUB,4.0
 19722079,2026-12-01,Ipswich Town,away,96799,Issa Diop,D,XI,90.0
-19722079,2026-12-01,Ipswich Town,away,37560897,Abdul Fatawu Issahaku,M,XI,90.0
+19722079,2026-12-01,Ipswich Town,away,37560897,Abdul Fatawu,M,XI,90.0
 19722079,2026-12-01,Ipswich Town,away,537316,Zian Flemming,F,SUB,19.0
 19722079,2026-12-01,Ipswich Town,away,29419594,Julio Enciso,M,XI,90.0
 19722079,2026-12-01,Ipswich Town,away,33186827,Jaden Philogene,M,XI,58.0
@@ -5668,6 +5668,7 @@ sm_id,Date,Team,Side,player_id,player,pos,status,minutes
 19722080,2026-12-02,Chelsea,home,37316840,,,OUT,0.0
 19722080,2026-12-02,Crystal Palace,away,37537937,,,OUT,0.0
 19722080,2026-12-02,Chelsea,home,581220,,,OUT,0.0
+19722080,2026-12-02,Chelsea,home,37600243,,,OUT,0.0
 19722080,2026-12-02,Chelsea,home,5666458,,,OUT,0.0
 19722075,2026-12-02,Manchester United,away,23269670,Senne Lammens,G,XI,90.0
 19722075,2026-12-02,Manchester United,away,164061,Diogo Dalot,D,SUB,15.0
@@ -5838,3 +5839,51 @@ sm_id,Date,Team,Side,player_id,player,pos,status,minutes
 19722083,2026-12-02,AFC Bournemouth,home,37624325,,,OUT,0.0
 19722083,2026-12-02,AFC Bournemouth,home,37296353,,,OUT,0.0
 19722083,2026-12-02,Brighton & Hove Albion,away,37682332,,,OUT,0.0
+19722074,2026-12-03,Tottenham Hotspur,home,1078,Andrew Robertson,D,SUB,17.0
+19722074,2026-12-03,Tottenham Hotspur,home,5241,Tosin Adarabioyo,D,SUB,
+19722074,2026-12-03,Tottenham Hotspur,home,333989,Marcos Senesi,D,SUB,45.0
+19722074,2026-12-03,Tottenham Hotspur,home,24818803,Jan Paul van Hecke,D,XI,45.0
+19722074,2026-12-03,Tottenham Hotspur,home,1494245,Conor Gallagher,M,XI,45.0
+19722074,2026-12-03,Tottenham Hotspur,home,32777506,Destiny Udogie,D,XI,73.0
+19722074,2026-12-03,Tottenham Hotspur,home,37581741,Archie Gray,D,XI,90.0
+19722074,2026-12-03,Tottenham Hotspur,home,37607151,Lucas Bergvall,M,SUB,45.0
+19722074,2026-12-03,Tottenham Hotspur,home,2823228,Sandro Tonali,M,XI,90.0
+19722074,2026-12-03,Tottenham Hotspur,home,37593153,Mateus Fernandes,M,XI,90.0
+19722074,2026-12-03,Tottenham Hotspur,home,4203,Dominic Solanke,F,SUB,
+19722074,2026-12-03,Tottenham Hotspur,home,5640849,Mohammed Kudus,M,SUB,45.0
+19722074,2026-12-03,Tottenham Hotspur,home,14338024,Dejan Kulusevski,M,SUB,6.0
+19722074,2026-12-03,Tottenham Hotspur,home,294000,Omar Marmoush,F,XI,84.0
+19722074,2026-12-03,Tottenham Hotspur,home,8456257,Pedro Porro,F,XI,45.0
+19722074,2026-12-03,Tottenham Hotspur,home,333797,Rodrigo Bentancur,M,SUB,
+19722074,2026-12-03,Tottenham Hotspur,home,37430162,Antonín Kinský,G,XI,90.0
+19722074,2026-12-03,Tottenham Hotspur,home,37296248,Micky van de Ven,D,XI,90.0
+19722074,2026-12-03,Tottenham Hotspur,home,80889,Martin Dúbravka,G,SUB,
+19722074,2026-12-03,Tottenham Hotspur,home,37728388,Luca Williams-Barnett,F,XI,90.0
+19722074,2026-12-03,Fulham,away,31342,Bernd Leno,G,XI,90.0
+19722074,2026-12-03,Fulham,away,25400,Kenny Tete,D,XI,90.0
+19722074,2026-12-03,Fulham,away,540027,Calvin Bassey,D,XI,90.0
+19722074,2026-12-03,Fulham,away,784373,Jorge Cuenca,D,SUB,
+19722074,2026-12-03,Fulham,away,37593253,Gonzalo García Torres,F,SUB,19.0
+19722074,2026-12-03,Fulham,away,37628371,César Palacios,M,SUB,26.0
+19722074,2026-12-03,Fulham,away,37402350,Rodrigo Muniz,F,XI,71.0
+19722074,2026-12-03,Fulham,away,2285,Tom Cairney,M,SUB,6.0
+19722074,2026-12-03,Fulham,away,37592738,Hugo Larsson,M,SUB,19.0
+19722074,2026-12-03,Fulham,away,64193,Sander Berge,M,XI,90.0
+19722074,2026-12-03,Fulham,away,1881,Alex Iwobi,M,XI,64.0
+19722074,2026-12-03,Fulham,away,37442672,Shea Charles,M,XI,90.0
+19722074,2026-12-03,Fulham,away,37459029,Manuel Ángel,M,SUB,
+19722074,2026-12-03,Fulham,away,62337,Timothy Castagne,D,SUB,
+19722074,2026-12-03,Fulham,away,37259638,David Affengruber,D,XI,90.0
+19722074,2026-12-03,Fulham,away,37656924,Josh King,M,XI,71.0
+19722074,2026-12-03,Fulham,away,6610,Ryan Sessegnon,M,XI,84.0
+19722074,2026-12-03,Fulham,away,581067,Antonee Robinson,D,XI,90.0
+19722074,2026-12-03,Fulham,away,37740887,Macauley Zepa,F,SUB,
+19722074,2026-12-03,Fulham,away,37675642,Dino Kaiser,G,SUB,
+19722074,2026-12-03,Tottenham Hotspur,home,37593240,,,OUT,0.0
+19722074,2026-12-03,Tottenham Hotspur,home,37317392,,,OUT,0.0
+19722074,2026-12-03,Tottenham Hotspur,home,9938919,,,OUT,0.0
+19722074,2026-12-03,Tottenham Hotspur,home,37531504,,,OUT,0.0
+19722074,2026-12-03,Fulham,away,95093,,,OUT,0.0
+19722074,2026-12-03,Fulham,away,1494446,,,OUT,0.0
+19722074,2026-12-03,Fulham,away,25284,,,OUT,0.0
+19722074,2026-12-03,Fulham,away,37286732,,,OUT,0.0

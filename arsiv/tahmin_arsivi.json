@@ -5369,7 +5369,11 @@
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-11-30T19:02+03:00"
+   "kayit": "2026-11-30T19:02+03:00",
+   "sonuc": {
+    "ev": 2,
+    "deplasman": 0
+   }
   },
   "SP1|2026-12-02|Sociedad|Real Madrid": {
    "lig": "La Liga",
@@ -5391,7 +5395,11 @@
     "deplasman": 0.6572
    },
    "golge": null,
-   "kayit": "2026-12-02T02:01+03:00"
+   "kayit": "2026-12-02T02:01+03:00",
+   "sonuc": {
+    "ev": 0,
+    "deplasman": 4
+   }
   },
   "E0|2026-12-02|Liverpool|Sunderland": {
    "lig": "Premier League",
@@ -5413,7 +5421,11 @@
     "deplasman": 0.1021
    },
    "golge": null,
-   "kayit": "2026-12-02T02:01+03:00"
+   "kayit": "2026-12-02T02:01+03:00",
+   "sonuc": {
+    "ev": 2,
+    "deplasman": 1
+   }
   },
   "E0|2026-12-02|Hull|Nott'm Forest": {
    "lig": "Premier League",
@@ -5435,7 +5447,11 @@
     "deplasman": 0.4849
    },
    "golge": null,
-   "kayit": "2026-12-02T02:01+03:00"
+   "kayit": "2026-12-02T02:01+03:00",
+   "sonuc": {
+    "ev": 1,
+    "deplasman": 1
+   }
   },
   "E0|2026-12-02|Chelsea|Crystal Palace": {
    "lig": "Premier League",
@@ -5457,7 +5473,11 @@
     "deplasman": 0.1838
    },
    "golge": null,
-   "kayit": "2026-12-02T02:01+03:00"
+   "kayit": "2026-12-02T02:01+03:00",
+   "sonuc": {
+    "ev": 2,
+    "deplasman": 1
+   }
   },
   "E0|2026-12-02|Man City|Leeds": {
    "lig": "Premier League",
@@ -5479,7 +5499,11 @@
     "deplasman": 0.1976
    },
    "golge": null,
-   "kayit": "2026-12-02T02:01+03:00"
+   "kayit": "2026-12-02T02:01+03:00",
+   "sonuc": {
+    "ev": 2,
+    "deplasman": 0
+   }
   },
   "E0|2026-12-02|Aston Villa|Everton": {
    "lig": "Premier League",
@@ -5501,7 +5525,11 @@
     "deplasman": 0.2613
    },
    "golge": null,
-   "kayit": "2026-12-02T02:01+03:00"
+   "kayit": "2026-12-02T02:01+03:00",
+   "sonuc": {
+    "ev": 2,
+    "deplasman": 1
+   }
   },
   "E0|2026-12-02|Brentford|Arsenal": {
    "lig": "Premier League",
@@ -5523,7 +5551,11 @@
     "deplasman": 0.4902
    },
    "golge": null,
-   "kayit": "2026-12-02T02:01+03:00"
+   "kayit": "2026-12-02T02:01+03:00",
+   "sonuc": {
+    "ev": 1,
+    "deplasman": 1
+   }
   },
   "E0|2026-12-02|Newcastle|Man United": {
    "lig": "Premier League",
@@ -5545,7 +5577,11 @@
     "deplasman": 0.3385
    },
    "golge": null,
-   "kayit": "2026-12-02T02:01+03:00"
+   "kayit": "2026-12-02T02:01+03:00",
+   "sonuc": {
+    "ev": 2,
+    "deplasman": 1
+   }
   },
   "E0|2026-12-02|Bournemouth|Brighton": {
    "lig": "Premier League",
@@ -5567,7 +5603,11 @@
     "deplasman": 0.2973
    },
    "golge": null,
-   "kayit": "2026-12-02T02:01+03:00"
+   "kayit": "2026-12-02T02:01+03:00",
+   "sonuc": {
+    "ev": 0,
+    "deplasman": 0
+   }
   },
   "SP1|2026-12-02|Barcelona|Ath Madrid": {
    "lig": "La Liga",
@@ -5589,7 +5629,11 @@
     "deplasman": 0.1499
    },
    "golge": null,
-   "kayit": "2026-12-02T02:01+03:00"
+   "kayit": "2026-12-02T02:01+03:00",
+   "sonuc": {
+    "ev": 2,
+    "deplasman": 1
+   }
   },
   "E0|2026-12-03|Tottenham|Fulham": {
    "lig": "Premier League",
@@ -5633,7 +5677,7 @@
     "p_beraberlik": 0.2297,
     "p_deplasman": 0.5507
    },
-   "kayit": "2026-12-03T07:13+03:00"
+   "kayit": "2026-12-04T08:31+03:00"
   },
   "SP1|2026-12-04|Alaves|Espanol": {
    "lig": "La Liga",
@@ -5642,16 +5686,16 @@
    "saat": "23:00",
    "ev": "Alaves",
    "deplasman": "Espanol",
-   "p_ev": 0.4819,
-   "p_beraberlik": 0.2866,
-   "p_deplasman": 0.2314,
-   "xg_ev": 1.38,
+   "p_ev": 0.4808,
+   "p_beraberlik": 0.2869,
+   "p_deplasman": 0.2323,
+   "xg_ev": 1.37,
    "xg_deplasman": 0.87,
    "olasi_skor": "1-0",
    "en_olasi_skor": "1-0",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-03T07:13+03:00"
+   "kayit": "2026-12-04T08:31+03:00"
   },
   "T1|2026-11-27|Alanyaspor|Konyaspor": {
    "lig": "Süper Lig",
@@ -5930,16 +5974,16 @@
    "saat": "15:30",
    "ev": "Chelsea",
    "deplasman": "Liverpool",
-   "p_ev": 0.3348,
-   "p_beraberlik": 0.2346,
-   "p_deplasman": 0.4305,
-   "xg_ev": 1.54,
-   "xg_deplasman": 1.75,
+   "p_ev": 0.3324,
+   "p_beraberlik": 0.2448,
+   "p_deplasman": 0.4228,
+   "xg_ev": 1.53,
+   "xg_deplasman": 1.73,
    "olasi_skor": "1-2",
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-03T07:13+03:00"
+   "kayit": "2026-12-04T08:31+03:00"
   },
   "SP1|2026-12-05|Santander|La Coruna": {
    "lig": "La Liga",
@@ -5948,16 +5992,16 @@
    "saat": "16:00",
    "ev": "Santander",
    "deplasman": "La Coruna",
-   "p_ev": 0.4799,
-   "p_beraberlik": 0.2214,
-   "p_deplasman": 0.2987,
-   "xg_ev": 2.03,
+   "p_ev": 0.4787,
+   "p_beraberlik": 0.2217,
+   "p_deplasman": 0.2996,
+   "xg_ev": 2.02,
    "xg_deplasman": 1.58,
    "olasi_skor": "2-1",
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-03T07:13+03:00"
+   "kayit": "2026-12-04T08:31+03:00"
   },
   "I1|2026-12-05|Monza|Como": {
    "lig": "Serie A",
@@ -5979,7 +6023,7 @@
     "p_beraberlik": 0.2083,
     "p_deplasman": 0.6279
    },
-   "kayit": "2026-12-03T07:13+03:00"
+   "kayit": "2026-12-04T08:31+03:00"
   },
   "E0|2026-12-05|Man United|Coventry": {
    "lig": "Premier League",
@@ -5988,16 +6032,16 @@
    "saat": "18:00",
    "ev": "Man United",
    "deplasman": "Coventry",
-   "p_ev": 0.5878,
-   "p_beraberlik": 0.1937,
-   "p_deplasman": 0.2184,
-   "xg_ev": 2.43,
+   "p_ev": 0.5435,
+   "p_beraberlik": 0.2153,
+   "p_deplasman": 0.2412,
+   "xg_ev": 2.22,
    "xg_deplasman": 1.43,
    "olasi_skor": "2-1",
    "en_olasi_skor": "2-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-03T07:13+03:00"
+   "kayit": "2026-12-04T08:31+03:00"
   },
   "E0|2026-12-05|Leeds|Ipswich": {
    "lig": "Premier League",
@@ -6006,16 +6050,16 @@
    "saat": "18:00",
    "ev": "Leeds",
    "deplasman": "Ipswich",
-   "p_ev": 0.642,
-   "p_beraberlik": 0.2028,
-   "p_deplasman": 0.1551,
-   "xg_ev": 2.15,
-   "xg_deplasman": 0.95,
+   "p_ev": 0.6531,
+   "p_beraberlik": 0.2113,
+   "p_deplasman": 0.1356,
+   "xg_ev": 2.11,
+   "xg_deplasman": 0.85,
    "olasi_skor": "2-0",
    "en_olasi_skor": "2-0",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-03T07:13+03:00"
+   "kayit": "2026-12-04T08:31+03:00"
   },
   "E0|2026-12-05|Bournemouth|Hull": {
    "lig": "Premier League",
@@ -6024,16 +6068,16 @@
    "saat": "18:00",
    "ev": "Bournemouth",
    "deplasman": "Hull",
-   "p_ev": 0.5031,
-   "p_beraberlik": 0.2654,
-   "p_deplasman": 0.2315,
-   "xg_ev": 1.53,
-   "xg_deplasman": 0.94,
+   "p_ev": 0.5058,
+   "p_beraberlik": 0.2776,
+   "p_deplasman": 0.2166,
+   "xg_ev": 1.52,
+   "xg_deplasman": 0.9,
    "olasi_skor": "1-0",
-   "en_olasi_skor": "1-0",
+   "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-03T07:13+03:00"
+   "kayit": "2026-12-04T08:31+03:00"
   },
   "E0|2026-12-05|Aston Villa|Crystal Palace": {
    "lig": "Premier League",
@@ -6042,16 +6086,16 @@
    "saat": "18:00",
    "ev": "Aston Villa",
    "deplasman": "Crystal Palace",
-   "p_ev": 0.6365,
-   "p_beraberlik": 0.1846,
-   "p_deplasman": 0.179,
-   "xg_ev": 2.5,
-   "xg_deplasman": 1.26,
+   "p_ev": 0.6407,
+   "p_beraberlik": 0.19,
+   "p_deplasman": 0.1692,
+   "xg_ev": 2.51,
+   "xg_deplasman": 1.23,
    "olasi_skor": "2-1",
    "en_olasi_skor": "2-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-03T07:13+03:00"
+   "kayit": "2026-12-04T08:31+03:00"
   },
   "SP1|2026-12-05|Vallecano|Levante": {
    "lig": "La Liga",
@@ -6060,16 +6104,16 @@
    "saat": "18:15",
    "ev": "Vallecano",
    "deplasman": "Levante",
-   "p_ev": 0.5326,
-   "p_beraberlik": 0.2432,
-   "p_deplasman": 0.2242,
+   "p_ev": 0.5314,
+   "p_beraberlik": 0.2436,
+   "p_deplasman": 0.225,
    "xg_ev": 1.77,
-   "xg_deplasman": 1.07,
+   "xg_deplasman": 1.08,
    "olasi_skor": "1-0",
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-03T07:13+03:00"
+   "kayit": "2026-12-04T08:31+03:00"
   },
   "I1|2026-12-05|Frosinone|Inter": {
    "lig": "Serie A",
@@ -6091,7 +6135,7 @@
     "p_beraberlik": 0.1785,
     "p_deplasman": 0.6256
    },
-   "kayit": "2026-12-03T07:13+03:00"
+   "kayit": "2026-12-04T08:31+03:00"
   },
   "E0|2026-12-05|Nott'm Forest|Brighton": {
    "lig": "Premier League",
@@ -6100,16 +6144,16 @@
    "saat": "20:30",
    "ev": "Nott'm Forest",
    "deplasman": "Brighton",
-   "p_ev": 0.2462,
-   "p_beraberlik": 0.2703,
-   "p_deplasman": 0.4834,
-   "xg_ev": 0.98,
-   "xg_deplasman": 1.47,
+   "p_ev": 0.2387,
+   "p_beraberlik": 0.289,
+   "p_deplasman": 0.4723,
+   "xg_ev": 0.93,
+   "xg_deplasman": 1.41,
    "olasi_skor": "0-1",
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-03T07:13+03:00"
+   "kayit": "2026-12-04T08:31+03:00"
   },
   "SP1|2026-12-05|Villarreal|Sociedad": {
    "lig": "La Liga",
@@ -6118,16 +6162,16 @@
    "saat": "20:30",
    "ev": "Villarreal",
    "deplasman": "Sociedad",
-   "p_ev": 0.6106,
-   "p_beraberlik": 0.202,
-   "p_deplasman": 0.1874,
-   "xg_ev": 2.26,
-   "xg_deplasman": 1.2,
+   "p_ev": 0.6238,
+   "p_beraberlik": 0.1976,
+   "p_deplasman": 0.1787,
+   "xg_ev": 2.31,
+   "xg_deplasman": 1.18,
    "olasi_skor": "2-1",
    "en_olasi_skor": "2-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-03T07:13+03:00"
+   "kayit": "2026-12-04T08:31+03:00"
   },
   "I1|2026-12-05|Napoli|Lecce": {
    "lig": "Serie A",
@@ -6149,7 +6193,7 @@
     "p_beraberlik": 0.1904,
     "p_deplasman": 0.0981
    },
-   "kayit": "2026-12-03T07:13+03:00"
+   "kayit": "2026-12-04T08:31+03:00"
   },
   "E0|2026-12-05|Brentford|Man City": {
    "lig": "Premier League",
@@ -6158,16 +6202,16 @@
    "saat": "23:00",
    "ev": "Brentford",
    "deplasman": "Man City",
-   "p_ev": 0.4656,
-   "p_beraberlik": 0.2368,
-   "p_deplasman": 0.2976,
-   "xg_ev": 1.79,
-   "xg_deplasman": 1.38,
+   "p_ev": 0.4399,
+   "p_beraberlik": 0.2507,
+   "p_deplasman": 0.3094,
+   "xg_ev": 1.71,
+   "xg_deplasman": 1.39,
    "olasi_skor": "2-1",
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-03T07:13+03:00"
+   "kayit": "2026-12-04T08:31+03:00"
   },
   "SP1|2026-12-05|Barcelona|Celta": {
    "lig": "La Liga",
@@ -6176,16 +6220,16 @@
    "saat": "23:00",
    "ev": "Barcelona",
    "deplasman": "Celta",
-   "p_ev": 0.7512,
-   "p_beraberlik": 0.1509,
-   "p_deplasman": 0.0979,
-   "xg_ev": 2.74,
+   "p_ev": 0.7495,
+   "p_beraberlik": 0.152,
+   "p_deplasman": 0.0985,
+   "xg_ev": 2.72,
    "xg_deplasman": 0.92,
    "olasi_skor": "2-0",
    "en_olasi_skor": "2-0",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-03T07:13+03:00"
+   "kayit": "2026-12-04T08:31+03:00"
   },
   "I1|2026-12-06|Genoa|Torino": {
    "lig": "Serie A",
@@ -6207,7 +6251,7 @@
     "p_beraberlik": 0.2897,
     "p_deplasman": 0.3545
    },
-   "kayit": "2026-12-03T07:13+03:00"
+   "kayit": "2026-12-04T08:31+03:00"
   },
   "SP1|2026-12-06|Osasuna|Elche": {
    "lig": "La Liga",
@@ -6216,16 +6260,16 @@
    "saat": "16:00",
    "ev": "Osasuna",
    "deplasman": "Elche",
-   "p_ev": 0.4369,
-   "p_beraberlik": 0.2687,
-   "p_deplasman": 0.2944,
+   "p_ev": 0.4353,
+   "p_beraberlik": 0.2689,
+   "p_deplasman": 0.2958,
    "xg_ev": 1.47,
-   "xg_deplasman": 1.16,
+   "xg_deplasman": 1.17,
    "olasi_skor": "1-0",
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-03T07:13+03:00"
+   "kayit": "2026-12-04T08:31+03:00"
   },
   "E0|2026-12-06|Newcastle|Sunderland": {
    "lig": "Premier League",
@@ -6234,16 +6278,16 @@
    "saat": "17:00",
    "ev": "Newcastle",
    "deplasman": "Sunderland",
-   "p_ev": 0.5453,
-   "p_beraberlik": 0.264,
-   "p_deplasman": 0.1907,
-   "xg_ev": 1.55,
-   "xg_deplasman": 0.79,
+   "p_ev": 0.5429,
+   "p_beraberlik": 0.2709,
+   "p_deplasman": 0.1862,
+   "xg_ev": 1.58,
+   "xg_deplasman": 0.81,
    "olasi_skor": "1-0",
    "en_olasi_skor": "1-0",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-03T07:13+03:00"
+   "kayit": "2026-12-04T08:31+03:00"
   },
   "E0|2026-12-06|Everton|Fulham": {
    "lig": "Premier League",
@@ -6252,16 +6296,16 @@
    "saat": "17:00",
    "ev": "Everton",
    "deplasman": "Fulham",
-   "p_ev": 0.4072,
-   "p_beraberlik": 0.3075,
-   "p_deplasman": 0.2854,
-   "xg_ev": 1.16,
-   "xg_deplasman": 0.91,
+   "p_ev": 0.4032,
+   "p_beraberlik": 0.317,
+   "p_deplasman": 0.2798,
+   "xg_ev": 1.17,
+   "xg_deplasman": 0.92,
    "olasi_skor": "1-0",
-   "en_olasi_skor": "1-0",
+   "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-03T07:13+03:00"
+   "kayit": "2026-12-04T08:31+03:00"
   },
   "I1|2026-12-06|Lazio|Atalanta": {
    "lig": "Serie A",
@@ -6283,7 +6327,7 @@
     "p_beraberlik": 0.2491,
     "p_deplasman": 0.2837
    },
-   "kayit": "2026-12-03T07:13+03:00"
+   "kayit": "2026-12-04T08:31+03:00"
   },
   "SP1|2026-12-06|Ath Bilbao|Real Madrid": {
    "lig": "La Liga",
@@ -6292,16 +6336,16 @@
    "saat": "18:15",
    "ev": "Ath Bilbao",
    "deplasman": "Real Madrid",
-   "p_ev": 0.2424,
-   "p_beraberlik": 0.257,
-   "p_deplasman": 0.5006,
-   "xg_ev": 1.06,
-   "xg_deplasman": 1.63,
+   "p_ev": 0.2298,
+   "p_beraberlik": 0.2539,
+   "p_deplasman": 0.5163,
+   "xg_ev": 1.03,
+   "xg_deplasman": 1.66,
    "olasi_skor": "0-1",
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-03T07:13+03:00"
+   "kayit": "2026-12-04T08:31+03:00"
   },
   "E0|2026-12-06|Tottenham|Arsenal": {
    "lig": "Premier League",
@@ -6310,16 +6354,16 @@
    "saat": "19:30",
    "ev": "Tottenham",
    "deplasman": "Arsenal",
-   "p_ev": 0.2615,
-   "p_beraberlik": 0.3086,
+   "p_ev": 0.2504,
+   "p_beraberlik": 0.3198,
    "p_deplasman": 0.4298,
-   "xg_ev": 0.85,
-   "xg_deplasman": 1.17,
+   "xg_ev": 0.84,
+   "xg_deplasman": 1.18,
    "olasi_skor": "0-1",
    "en_olasi_skor": "0-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-03T07:13+03:00"
+   "kayit": "2026-12-04T08:31+03:00"
   },
   "I1|2026-12-06|Juventus|Udinese": {
    "lig": "Serie A",
@@ -6341,7 +6385,7 @@
     "p_beraberlik": 0.2092,
     "p_deplasman": 0.1472
    },
-   "kayit": "2026-12-03T07:13+03:00"
+   "kayit": "2026-12-04T08:31+03:00"
   },
   "SP1|2026-12-06|Getafe|Valencia": {
    "lig": "La Liga",
@@ -6350,16 +6394,16 @@
    "saat": "20:30",
    "ev": "Getafe",
    "deplasman": "Valencia",
-   "p_ev": 0.3173,
-   "p_beraberlik": 0.3459,
-   "p_deplasman": 0.3368,
-   "xg_ev": 0.86,
+   "p_ev": 0.3159,
+   "p_beraberlik": 0.346,
+   "p_deplasman": 0.3381,
+   "xg_ev": 0.85,
    "xg_deplasman": 0.89,
    "olasi_skor": "0-0",
    "en_olasi_skor": "0-0",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-03T07:13+03:00"
+   "kayit": "2026-12-04T08:31+03:00"
   },
   "I1|2026-12-06|Milan|Parma": {
    "lig": "Serie A",
@@ -6381,7 +6425,7 @@
     "p_beraberlik": 0.1755,
     "p_deplasman": 0.1011
    },
-   "kayit": "2026-12-03T07:13+03:00"
+   "kayit": "2026-12-04T08:31+03:00"
   },
   "SP1|2026-12-06|Ath Madrid|Betis": {
    "lig": "La Liga",
@@ -6390,16 +6434,16 @@
    "saat": "23:00",
    "ev": "Ath Madrid",
    "deplasman": "Betis",
-   "p_ev": 0.5739,
-   "p_beraberlik": 0.229,
-   "p_deplasman": 0.1971,
-   "xg_ev": 1.92,
+   "p_ev": 0.5723,
+   "p_beraberlik": 0.2302,
+   "p_deplasman": 0.1975,
+   "xg_ev": 1.91,
    "xg_deplasman": 1.04,
    "olasi_skor": "2-1",
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-03T07:13+03:00"
+   "kayit": "2026-12-04T08:31+03:00"
   },
   "I1|2026-12-07|Venezia|Sassuolo": {
    "lig": "Serie A",
@@ -6421,7 +6465,7 @@
     "p_beraberlik": 0.2629,
     "p_deplasman": 0.3631
    },
-   "kayit": "2026-12-03T07:13+03:00"
+   "kayit": "2026-12-04T08:31+03:00"
   },
   "I1|2026-12-07|Fiorentina|Cagliari": {
    "lig": "Serie A",
@@ -6443,7 +6487,7 @@
     "p_beraberlik": 0.2546,
     "p_deplasman": 0.2938
    },
-   "kayit": "2026-12-03T07:13+03:00"
+   "kayit": "2026-12-04T08:31+03:00"
   },
   "SP1|2026-12-07|Sevilla|Malaga": {
    "lig": "La Liga",
@@ -6452,16 +6496,16 @@
    "saat": "23:00",
    "ev": "Sevilla",
    "deplasman": "Malaga",
-   "p_ev": 0.634,
-   "p_beraberlik": 0.2164,
-   "p_deplasman": 0.1496,
-   "xg_ev": 1.99,
+   "p_ev": 0.632,
+   "p_beraberlik": 0.2174,
+   "p_deplasman": 0.1507,
+   "xg_ev": 1.98,
    "xg_deplasman": 0.86,
    "olasi_skor": "2-0",
    "en_olasi_skor": "2-0",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-03T07:13+03:00"
+   "kayit": "2026-12-04T08:31+03:00"
   },
   "SP1|2026-12-09|Vallecano|Ath Bilbao": {
    "lig": "La Liga",
@@ -6470,16 +6514,16 @@
    "saat": "22:00",
    "ev": "Vallecano",
    "deplasman": "Ath Bilbao",
-   "p_ev": 0.3987,
-   "p_beraberlik": 0.2832,
-   "p_deplasman": 0.3182,
-   "xg_ev": 1.31,
+   "p_ev": 0.397,
+   "p_beraberlik": 0.2835,
+   "p_deplasman": 0.3195,
+   "xg_ev": 1.3,
    "xg_deplasman": 1.14,
    "olasi_skor": "1-0",
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-03T07:13+03:00"
+   "kayit": "2026-12-04T08:31+03:00"
   },
   "I1|2026-12-11|Udinese|Frosinone": {
    "lig": "Serie A",
@@ -6501,7 +6545,7 @@
     "p_beraberlik": 0.2282,
     "p_deplasman": 0.4302
    },
-   "kayit": "2026-12-03T07:13+03:00"
+   "kayit": "2026-12-04T08:31+03:00"
   },
   "SP1|2026-12-11|Elche|Sevilla": {
    "lig": "La Liga",
@@ -6510,16 +6554,226 @@
    "saat": "23:00",
    "ev": "Elche",
    "deplasman": "Sevilla",
-   "p_ev": 0.4098,
-   "p_beraberlik": 0.2659,
-   "p_deplasman": 0.3243,
-   "xg_ev": 1.46,
+   "p_ev": 0.4079,
+   "p_beraberlik": 0.2663,
+   "p_deplasman": 0.3258,
+   "xg_ev": 1.45,
    "xg_deplasman": 1.27,
    "olasi_skor": "1-0",
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-03T07:13+03:00"
+   "kayit": "2026-12-04T08:31+03:00"
+  },
+  "SP1|2026-12-12|Levante|Alaves": {
+   "lig": "La Liga",
+   "lig_kodu": "SP1",
+   "tarih": "2026-12-12",
+   "saat": "16:00",
+   "ev": "Levante",
+   "deplasman": "Alaves",
+   "p_ev": 0.3764,
+   "p_beraberlik": 0.2689,
+   "p_deplasman": 0.3547,
+   "xg_ev": 1.37,
+   "xg_deplasman": 1.32,
+   "olasi_skor": "1-0",
+   "en_olasi_skor": "1-1",
+   "piyasa": null,
+   "golge": null,
+   "kayit": "2026-12-04T08:31+03:00"
+  },
+  "I1|2026-12-12|Cagliari|Venezia": {
+   "lig": "Serie A",
+   "lig_kodu": "I1",
+   "tarih": "2026-12-12",
+   "saat": "17:00",
+   "ev": "Cagliari",
+   "deplasman": "Venezia",
+   "p_ev": 0.4173,
+   "p_beraberlik": 0.2956,
+   "p_deplasman": 0.287,
+   "xg_ev": 1.2,
+   "xg_deplasman": 0.94,
+   "olasi_skor": "1-0",
+   "en_olasi_skor": "1-0",
+   "piyasa": null,
+   "golge": {
+    "p_ev": 0.4164,
+    "p_beraberlik": 0.2919,
+    "p_deplasman": 0.2917
+   },
+   "kayit": "2026-12-04T08:31+03:00"
+  },
+  "E0|2026-12-12|Ipswich|Newcastle": {
+   "lig": "Premier League",
+   "lig_kodu": "E0",
+   "tarih": "2026-12-12",
+   "saat": "18:00",
+   "ev": "Ipswich",
+   "deplasman": "Newcastle",
+   "p_ev": 0.2967,
+   "p_beraberlik": 0.2465,
+   "p_deplasman": 0.4568,
+   "xg_ev": 1.4,
+   "xg_deplasman": 1.76,
+   "olasi_skor": "1-2",
+   "en_olasi_skor": "1-1",
+   "piyasa": null,
+   "golge": null,
+   "kayit": "2026-12-04T08:31+03:00"
+  },
+  "E0|2026-12-12|Liverpool|Leeds": {
+   "lig": "Premier League",
+   "lig_kodu": "E0",
+   "tarih": "2026-12-12",
+   "saat": "18:00",
+   "ev": "Liverpool",
+   "deplasman": "Leeds",
+   "p_ev": 0.456,
+   "p_beraberlik": 0.2911,
+   "p_deplasman": 0.2528,
+   "xg_ev": 1.39,
+   "xg_deplasman": 0.96,
+   "olasi_skor": "1-0",
+   "en_olasi_skor": "1-1",
+   "piyasa": null,
+   "golge": null,
+   "kayit": "2026-12-04T08:31+03:00"
+  },
+  "E0|2026-12-12|Fulham|Brentford": {
+   "lig": "Premier League",
+   "lig_kodu": "E0",
+   "tarih": "2026-12-12",
+   "saat": "18:00",
+   "ev": "Fulham",
+   "deplasman": "Brentford",
+   "p_ev": 0.2535,
+   "p_beraberlik": 0.2836,
+   "p_deplasman": 0.4629,
+   "xg_ev": 1.01,
+   "xg_deplasman": 1.44,
+   "olasi_skor": "0-1",
+   "en_olasi_skor": "1-1",
+   "piyasa": null,
+   "golge": null,
+   "kayit": "2026-12-04T08:31+03:00"
+  },
+  "SP1|2026-12-12|Villarreal|Vallecano": {
+   "lig": "La Liga",
+   "lig_kodu": "SP1",
+   "tarih": "2026-12-12",
+   "saat": "18:15",
+   "ev": "Villarreal",
+   "deplasman": "Vallecano",
+   "p_ev": 0.5579,
+   "p_beraberlik": 0.2386,
+   "p_deplasman": 0.2035,
+   "xg_ev": 1.82,
+   "xg_deplasman": 1.01,
+   "olasi_skor": "1-0",
+   "en_olasi_skor": "1-1",
+   "piyasa": null,
+   "golge": null,
+   "kayit": "2026-12-04T08:31+03:00"
+  },
+  "I1|2026-12-12|Lecce|Sassuolo": {
+   "lig": "Serie A",
+   "lig_kodu": "I1",
+   "tarih": "2026-12-12",
+   "saat": "20:00",
+   "ev": "Lecce",
+   "deplasman": "Sassuolo",
+   "p_ev": 0.3199,
+   "p_beraberlik": 0.2684,
+   "p_deplasman": 0.4118,
+   "xg_ev": 1.18,
+   "xg_deplasman": 1.37,
+   "olasi_skor": "0-1",
+   "en_olasi_skor": "1-1",
+   "piyasa": null,
+   "golge": {
+    "p_ev": 0.3452,
+    "p_beraberlik": 0.2547,
+    "p_deplasman": 0.4
+   },
+   "kayit": "2026-12-04T08:31+03:00"
+  },
+  "E0|2026-12-12|Man City|Chelsea": {
+   "lig": "Premier League",
+   "lig_kodu": "E0",
+   "tarih": "2026-12-12",
+   "saat": "20:30",
+   "ev": "Man City",
+   "deplasman": "Chelsea",
+   "p_ev": 0.6226,
+   "p_beraberlik": 0.1932,
+   "p_deplasman": 0.1842,
+   "xg_ev": 2.49,
+   "xg_deplasman": 1.3,
+   "olasi_skor": "2-1",
+   "en_olasi_skor": "2-1",
+   "piyasa": null,
+   "golge": null,
+   "kayit": "2026-12-04T08:31+03:00"
+  },
+  "SP1|2026-12-12|Malaga|Barcelona": {
+   "lig": "La Liga",
+   "lig_kodu": "SP1",
+   "tarih": "2026-12-12",
+   "saat": "20:30",
+   "ev": "Malaga",
+   "deplasman": "Barcelona",
+   "p_ev": 0.0603,
+   "p_beraberlik": 0.1062,
+   "p_deplasman": 0.8335,
+   "xg_ev": 0.88,
+   "xg_deplasman": 3.34,
+   "olasi_skor": "0-3",
+   "en_olasi_skor": "0-3",
+   "piyasa": null,
+   "golge": null,
+   "kayit": "2026-12-04T08:31+03:00"
+  },
+  "I1|2026-12-12|Como|Bologna": {
+   "lig": "Serie A",
+   "lig_kodu": "I1",
+   "tarih": "2026-12-12",
+   "saat": "22:45",
+   "ev": "Como",
+   "deplasman": "Bologna",
+   "p_ev": 0.5356,
+   "p_beraberlik": 0.2613,
+   "p_deplasman": 0.2031,
+   "xg_ev": 1.53,
+   "xg_deplasman": 0.83,
+   "olasi_skor": "1-0",
+   "en_olasi_skor": "1-0",
+   "piyasa": null,
+   "golge": {
+    "p_ev": 0.515,
+    "p_beraberlik": 0.2697,
+    "p_deplasman": 0.2153
+   },
+   "kayit": "2026-12-04T08:31+03:00"
+  },
+  "SP1|2026-12-12|Betis|Santander": {
+   "lig": "La Liga",
+   "lig_kodu": "SP1",
+   "tarih": "2026-12-12",
+   "saat": "23:00",
+   "ev": "Betis",
+   "deplasman": "Santander",
+   "p_ev": 0.6584,
+   "p_beraberlik": 0.1774,
+   "p_deplasman": 0.1641,
+   "xg_ev": 2.61,
+   "xg_deplasman": 1.27,
+   "olasi_skor": "2-1",
+   "en_olasi_skor": "2-1",
+   "piyasa": null,
+   "golge": null,
+   "kayit": "2026-12-04T08:31+03:00"
   }
  }
 }
