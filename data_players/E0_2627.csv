@@ -3859,7 +3859,6 @@ sm_id,Date,Team,Side,player_id,player,pos,status,minutes
 19722121,2026-10-31,Brentford,home,37656906,,,OUT,0.0
 19722121,2026-10-31,Brentford,home,37575228,,,OUT,0.0
 19722121,2026-10-31,Brentford,home,37509395,,,OUT,0.0
-19722121,2026-10-31,Brentford,home,7993,,,OUT,0.0
 19722121,2026-10-31,Brentford,home,21412957,,,OUT,0.0
 19722123,2026-10-31,AFC Bournemouth,home,538472,Djordje Petrovic,G,XI,90.0
 19722123,2026-10-31,AFC Bournemouth,home,28543553,Adrien Truffert,D,XI,90.0
@@ -4503,7 +4502,6 @@ sm_id,Date,Team,Side,player_id,player,pos,status,minutes
 19722112,2026-11-08,Brighton & Hove Albion,home,21437534,,,OUT,0.0
 19722112,2026-11-08,Brentford,away,37656906,,,OUT,0.0
 19722112,2026-11-08,Brighton & Hove Albion,home,37974187,,,OUT,0.0
-19722112,2026-11-08,Brentford,away,7993,,,OUT,0.0
 19722112,2026-11-08,Brentford,away,21412957,,,OUT,0.0
 19722106,2026-11-08,Manchester United,home,23269670,Senne Lammens,G,XI,90.0
 19722106,2026-11-08,Manchester United,home,164061,Diogo Dalot,D,XI,66.0
@@ -5755,6 +5753,7 @@ sm_id,Date,Team,Side,player_id,player,pos,status,minutes
 19722081,2026-12-02,Brentford,home,37683527,Benjamin Fredrick,D,SUB,
 19722081,2026-12-02,Arsenal,away,16827155,,,OUT,0.0
 19722081,2026-12-02,Arsenal,away,530762,,,OUT,0.0
+19722081,2026-12-02,Brentford,home,7993,,,OUT,0.0
 19722082,2026-12-02,Everton,away,1826,Jordan Pickford,G,XI,90.0
 19722082,2026-12-02,Everton,away,4344,Ainsley Maitland-Niles,D,XI,67.0
 19722082,2026-12-02,Everton,away,32404895,Jarrad Branthwaite,D,XI,90.0
@@ -5887,3 +5886,306 @@ sm_id,Date,Team,Side,player_id,player,pos,status,minutes
 19722074,2026-12-03,Fulham,away,1494446,,,OUT,0.0
 19722074,2026-12-03,Fulham,away,25284,,,OUT,0.0
 19722074,2026-12-03,Fulham,away,37286732,,,OUT,0.0
+19722070,2026-12-05,Liverpool,away,129820,Alisson,G,XI,90.0
+19722070,2026-12-05,Liverpool,away,1453,Joe Gomez,D,SUB,7.0
+19722070,2026-12-05,Liverpool,away,1743,Virgil van Dijk,D,XI,90.0
+19722070,2026-12-05,Liverpool,away,37631909,Jérémy Jacquet,D,XI,90.0
+19722070,2026-12-05,Liverpool,away,37381778,Milos Kerkez,D,XI,90.0
+19722070,2026-12-05,Liverpool,away,37429246,Florian Wirtz,M,XI,83.0
+19722070,2026-12-05,Liverpool,away,785998,Dominik Szoboszlai,M,XI,90.0
+19722070,2026-12-05,Liverpool,away,34053,Alexander Isak,F,XI,64.0
+19722070,2026-12-05,Liverpool,away,216612,Alexis Mac Allister,M,XI,64.0
+19722070,2026-12-05,Liverpool,away,129836,Federico Chiesa,F,SUB,
+19722070,2026-12-05,Liverpool,away,84627,Konstantinos Tsimikas,D,SUB,
+19722070,2026-12-05,Liverpool,away,37595819,Víctor Muñoz,M,XI,90.0
+19722070,2026-12-05,Liverpool,away,14685650,Giorgi Mamardashvili,G,SUB,
+19722070,2026-12-05,Liverpool,away,37317369,Bradley Barcola,M,XI,60.0
+19722070,2026-12-05,Liverpool,away,469717,Ronald Araujo,D,XI,83.0
+19722070,2026-12-05,Liverpool,away,37669492,Trey Nyoni,M,SUB,26.0
+19722070,2026-12-05,Liverpool,away,37389552,Luke Chambers,D,SUB,
+19722070,2026-12-05,Liverpool,away,37543607,James McConnell,M,SUB,1.0
+19722070,2026-12-05,Liverpool,away,37657770,Lewis Koumas,F,SUB,26.0
+19722070,2026-12-05,Liverpool,away,37721333,Rio Ngumoha,F,SUB,7.0
+19722070,2026-12-05,Chelsea,home,1343,Emiliano Martínez,G,XI,90.0
+19722070,2026-12-05,Chelsea,home,37653289,Marco Palestra,D,XI,73.0
+19722070,2026-12-05,Chelsea,home,11311795,Wesley Fofana,D,SUB,
+19722070,2026-12-05,Chelsea,home,37577727,Valentín Barco,M,SUB,7.0
+19722070,2026-12-05,Chelsea,home,37259180,Levi Colwill,D,XI,90.0
+19722070,2026-12-05,Chelsea,home,496775,Pedro Neto,M,XI,83.0
+19722070,2026-12-05,Chelsea,home,28912747,Cole Palmer,M,XI,83.0
+19722070,2026-12-05,Chelsea,home,37316840,Jamie Gittens,F,SUB,
+19722070,2026-12-05,Chelsea,home,323,Jordan Henderson,M,SUB,
+19722070,2026-12-05,Chelsea,home,4592198,Morgan Rogers,M,XI,90.0
+19722070,2026-12-05,Chelsea,home,627,Danny Welbeck,F,XI,61.0
+19722070,2026-12-05,Chelsea,home,37400423,Emmanuel Emegha,F,SUB,29.0
+19722070,2026-12-05,Chelsea,home,37656652,Geovany Quenda,M,SUB,
+19722070,2026-12-05,Chelsea,home,37261500,M. Caicedo,M,XI,90.0
+19722070,2026-12-05,Chelsea,home,37317367,Malo Gusto,D,SUB,17.0
+19722070,2026-12-05,Chelsea,home,21803152,Pep Chavarría,D,XI,90.0
+19722070,2026-12-05,Chelsea,home,37631362,Joshua Kofi Acheampong,D,XI,90.0
+19722070,2026-12-05,Chelsea,home,37590621,Mike Penders,G,SUB,
+19722070,2026-12-05,Chelsea,home,37701999,Estêvão,F,SUB,7.0
+19722070,2026-12-05,Chelsea,home,37536874,Roméo Lavia,M,XI,90.0
+19722070,2026-12-05,Liverpool,away,37685025,,,OUT,0.0
+19722070,2026-12-05,Liverpool,away,9606060,,,OUT,0.0
+19722070,2026-12-05,Liverpool,away,37288979,,,OUT,0.0
+19722070,2026-12-05,Chelsea,home,581220,,,OUT,0.0
+19722070,2026-12-05,Chelsea,home,37600243,,,OUT,0.0
+19722070,2026-12-05,Chelsea,home,5666458,,,OUT,0.0
+19722070,2026-12-05,Liverpool,away,5270462,,,OUT,0.0
+19722070,2026-12-05,Liverpool,away,30062,,,OUT,0.0
+19722068,2026-12-05,Leeds United,home,28575686,James Trafford,G,XI,90.0
+19722068,2026-12-05,Leeds United,home,581158,Jayden Bogle,M,XI,90.0
+19722068,2026-12-05,Leeds United,home,193196,Gabriel Gudmundsson,M,XI,90.0
+19722068,2026-12-05,Leeds United,home,12542,Ethan Ampadu,M,XI,90.0
+19722068,2026-12-05,Leeds United,home,37529525,Tarik Muharemović,D,XI,90.0
+19722068,2026-12-05,Leeds United,home,339112,Joe Rodon,D,SUB,
+19722068,2026-12-05,Leeds United,home,173737,Sean Longstaff,F,XI,64.0
+19722068,2026-12-05,Leeds United,home,5141,Dominic Calvert-Lewin,F,XI,90.0
+19722068,2026-12-05,Leeds United,home,5403,Harry Wilson,F,SUB,14.0
+19722068,2026-12-05,Leeds United,home,4552689,Brenden Aaronson,M,SUB,45.0
+19722068,2026-12-05,Leeds United,home,537217,Lukas Nmecha,F,SUB,14.0
+19722068,2026-12-05,Leeds United,home,1548632,Jaka Bijol,D,SUB,1.0
+19722068,2026-12-05,Leeds United,home,32406,Michael Zetterer,G,SUB,
+19722068,2026-12-05,Leeds United,home,2178735,Anton Stach,M,SUB,26.0
+19722068,2026-12-05,Leeds United,home,4536529,Noah Okafor,F,XI,45.0
+19722068,2026-12-05,Leeds United,home,461027,Ao Tanaka,M,XI,76.0
+19722068,2026-12-05,Leeds United,home,12514,James Justin,D,XI,76.0
+19722068,2026-12-05,Leeds United,home,2206980,Melvin Bard,D,SUB,
+19722068,2026-12-05,Leeds United,home,32525,Nico Elvedi,D,XI,90.0
+19722068,2026-12-05,Leeds United,home,3861741,Ilia Gruev,M,SUB,
+19722068,2026-12-05,Ipswich Town,away,25567988,Leif Davis,M,XI,90.0
+19722068,2026-12-05,Ipswich Town,away,20216,Cédric Kipré,D,SUB,2.0
+19722068,2026-12-05,Ipswich Town,away,29495,Azor Matusiwa,M,SUB,15.0
+19722068,2026-12-05,Ipswich Town,away,96799,Issa Diop,D,XI,90.0
+19722068,2026-12-05,Ipswich Town,away,37560897,Abdul Fatawu,F,XI,64.0
+19722068,2026-12-05,Ipswich Town,away,537316,Zian Flemming,F,SUB,15.0
+19722068,2026-12-05,Ipswich Town,away,29419594,Julio Enciso,F,XI,64.0
+19722068,2026-12-05,Ipswich Town,away,33186827,Jaden Philogene,F,SUB,
+19722068,2026-12-05,Ipswich Town,away,163210,Florentino,M,XI,90.0
+19722068,2026-12-05,Ipswich Town,away,37577447,Emersonn,F,XI,75.0
+19722068,2026-12-05,Ipswich Town,away,130248,Saša Lukić,M,XI,75.0
+19722068,2026-12-05,Ipswich Town,away,37255841,Jacob Greaves,D,XI,90.0
+19722068,2026-12-05,Ipswich Town,away,581094,Dara O'Shea,D,XI,90.0
+19722068,2026-12-05,Ipswich Town,away,2965,Christian Walton,G,XI,90.0
+19722068,2026-12-05,Ipswich Town,away,1913,Chuba Akpom,F,SUB,
+19722068,2026-12-05,Ipswich Town,away,37405012,Marcelino Núñez,M,SUB,
+19722068,2026-12-05,Ipswich Town,away,29470,Kjell Scherpen,G,SUB,
+19722068,2026-12-05,Ipswich Town,away,319282,Daizen Maeda,F,SUB,26.0
+19722068,2026-12-05,Ipswich Town,away,37622174,Abdoul Ouattara,M,XI,88.0
+19722068,2026-12-05,Ipswich Town,away,10310765,Jack Clarke,F,SUB,26.0
+19722068,2026-12-05,Leeds United,home,37568967,,,OUT,0.0
+19722072,2026-12-05,Aston Villa,home,5666477,Zion Suzuki,G,XI,90.0
+19722072,2026-12-05,Aston Villa,home,6524,Matty Cash,D,XI,45.0
+19722072,2026-12-05,Aston Villa,home,160206,Victor Lindelöf,D,XI,90.0
+19722072,2026-12-05,Aston Villa,home,23278675,Taylor Harwood-Bellis,M,XI,90.0
+19722072,2026-12-05,Aston Villa,home,968,Ross Barkley,M,SUB,12.0
+19722072,2026-12-05,Aston Villa,home,172611,John McGinn,M,XI,78.0
+19722072,2026-12-05,Aston Villa,home,97626,Boubacar Kamara,M,SUB,
+19722072,2026-12-05,Aston Villa,home,186660,Emiliano Buendía,M,XI,90.0
+19722072,2026-12-05,Aston Villa,home,37540621,Nicolas Jackson,F,XI,60.0
+19722072,2026-12-05,Aston Villa,home,380970,Pau Torres,D,XI,90.0
+19722072,2026-12-05,Aston Villa,home,37726575,Ibrahim Mbaye,F,SUB,45.0
+19722072,2026-12-05,Aston Villa,home,23311159,Ian Maatsen,D,XI,90.0
+19722072,2026-12-05,Aston Villa,home,31824,Leon Goretzka,M,SUB,30.0
+19722072,2026-12-05,Aston Villa,home,5252,Aaron Wan-Bissaka,D,SUB,
+19722072,2026-12-05,Aston Villa,home,37402348,João Gomes,M,XI,60.0
+19722072,2026-12-05,Aston Villa,home,37921359,Brian Madjo,F,SUB,30.0
+19722072,2026-12-05,Aston Villa,home,24238,Marco Bizot,G,SUB,
+19722072,2026-12-05,Aston Villa,home,37681576,Johan Manzambi,M,XI,45.0
+19722072,2026-12-05,Aston Villa,home,37747533,Alysson,F,SUB,45.0
+19722072,2026-12-05,Aston Villa,home,37764605,Modou Kéba Cissé,D,SUB,
+19722072,2026-12-05,Crystal Palace,away,12647,Dean Henderson,G,XI,90.0
+19722072,2026-12-05,Crystal Palace,away,100385,Axel Disasi,D,XI,90.0
+19722072,2026-12-05,Crystal Palace,away,37688184,Jaydee Canvot,D,XI,90.0
+19722072,2026-12-05,Crystal Palace,away,186766,Jefferson Lerma,M,SUB,2.0
+19722072,2026-12-05,Crystal Palace,away,539961,Eddie Nketiah,F,SUB,
+19722072,2026-12-05,Crystal Palace,away,24468970,Yéremy Pino,F,XI,77.0
+19722072,2026-12-05,Crystal Palace,away,4598726,Dwight McNeil,F,SUB,21.0
+19722072,2026-12-05,Crystal Palace,away,37687021,Zavier Gozo,F,SUB,
+19722072,2026-12-05,Crystal Palace,away,96950,Jean-Philippe Mateta,F,XI,78.0
+19722072,2026-12-05,Crystal Palace,away,310131,Daichi Kamada,M,XI,90.0
+19722072,2026-12-05,Crystal Palace,away,2332,Will Hughes,M,SUB,
+19722072,2026-12-05,Crystal Palace,away,37350704,Adam Wharton,M,XI,88.0
+19722072,2026-12-05,Crystal Palace,away,458682,Jørgen Strand Larsen,F,SUB,12.0
+19722072,2026-12-05,Crystal Palace,away,6306068,Quinten Timber,M,SUB,13.0
+19722072,2026-12-05,Crystal Palace,away,37563833,Darío Osorio,F,XI,69.0
+19722072,2026-12-05,Crystal Palace,away,37595860,Anan Khalaili,D,SUB,13.0
+19722072,2026-12-05,Crystal Palace,away,18218609,Chris Richards,D,XI,90.0
+19722072,2026-12-05,Crystal Palace,away,537595,Óscar Mingueza,M,XI,90.0
+19722072,2026-12-05,Crystal Palace,away,1601,Ben Chilwell,M,XI,77.0
+19722072,2026-12-05,Crystal Palace,away,97383,Walter Benítez,G,SUB,
+19722072,2026-12-05,Aston Villa,home,22878573,,,OUT,0.0
+19722072,2026-12-05,Crystal Palace,away,37537937,,,OUT,0.0
+19722073,2026-12-05,Hull City,away,1462,Jack Butland,G,SUB,
+19722073,2026-12-05,Hull City,away,6572,Lewie Coyle,D,SUB,19.0
+19722073,2026-12-05,Hull City,away,14338473,Ryan Giles,D,XI,89.0
+19722073,2026-12-05,Hull City,away,37392977,Charlie Hughes,D,SUB,
+19722073,2026-12-05,Hull City,away,3066,Semi Ajayi,D,XI,90.0
+19722073,2026-12-05,Hull City,away,18226,Sorba Thomas,M,XI,71.0
+19722073,2026-12-05,Hull City,away,37555035,Mohamed Belloumi,F,SUB,26.0
+19722073,2026-12-05,Hull City,away,37612555,Jens Hjertø-Dahl,M,SUB,26.0
+19722073,2026-12-05,Hull City,away,3305,John Egan,D,XI,90.0
+19722073,2026-12-05,Hull City,away,1001,Paddy McNair,D,SUB,1.0
+19722073,2026-12-05,Hull City,away,37459070,Brooke Norton-Cuffy,D,XI,71.0
+19722073,2026-12-05,Hull City,away,27813909,Konstantinos Tzolakis,G,XI,90.0
+19722073,2026-12-05,Hull City,away,37664964,Lucas Herrington,D,SUB,
+19722073,2026-12-05,Hull City,away,3058,Matt Crooks,M,XI,90.0
+19722073,2026-12-05,Hull City,away,455410,Regan Slater,M,XI,90.0
+19722073,2026-12-05,Hull City,away,37645082,Ilyas Ansah,F,SUB,19.0
+19722073,2026-12-05,Hull City,away,37342617,Lucas Gourna-Douath,M,XI,64.0
+19722073,2026-12-05,Hull City,away,37622162,Nobel Mendy,D,XI,90.0
+19722073,2026-12-05,Hull City,away,37664291,Christos Mouzakitis,M,SUB,
+19722073,2026-12-05,Hull City,away,37530812,Mohamed-Ali Cho,F,XI,64.0
+19722073,2026-12-05,AFC Bournemouth,home,538472,Djordje Petrovic,G,XI,90.0
+19722073,2026-12-05,AFC Bournemouth,home,28543553,Adrien Truffert,D,XI,90.0
+19722073,2026-12-05,AFC Bournemouth,home,1834,Lewis Cook,M,SUB,27.0
+19722073,2026-12-05,AFC Bournemouth,home,22169325,James Hill,D,XI,90.0
+19722073,2026-12-05,AFC Bournemouth,home,37627749,Julio Soler,D,SUB,
+19722073,2026-12-05,AFC Bournemouth,home,9808,David Brooks,M,SUB,19.0
+19722073,2026-12-05,AFC Bournemouth,home,37550443,Alex Scott,M,XI,63.0
+19722073,2026-12-05,AFC Bournemouth,home,11298616,Evanilson,F,XI,90.0
+19722073,2026-12-05,AFC Bournemouth,home,172752,Ryan Christie,M,SUB,27.0
+19722073,2026-12-05,AFC Bournemouth,home,262324,Tyler Adams,M,XI,63.0
+19722073,2026-12-05,AFC Bournemouth,home,37354828,António Silva,D,XI,90.0
+19722073,2026-12-05,AFC Bournemouth,home,1095,Adam Smith,D,XI,71.0
+19722073,2026-12-05,AFC Bournemouth,home,537493,Marcus Tavernier,M,XI,76.0
+19722073,2026-12-05,AFC Bournemouth,home,22536030,Bafodé Diakité,D,SUB,
+19722073,2026-12-05,AFC Bournemouth,home,26803,Justin Kluivert,M,XI,90.0
+19722073,2026-12-05,AFC Bournemouth,home,752045,Michele Di Gregorio,G,SUB,
+19722073,2026-12-05,AFC Bournemouth,home,14004542,Amine Adli,F,SUB,14.0
+19722073,2026-12-05,AFC Bournemouth,home,37632336,Junior Kroupi,F,SUB,27.0
+19722073,2026-12-05,AFC Bournemouth,home,37601803,Álvaro Rodríguez,F,SUB,
+19722073,2026-12-05,AFC Bournemouth,home,37679567,Rayan,M,XI,63.0
+19722073,2026-12-05,Hull City,away,21412837,,,OUT,0.0
+19722073,2026-12-05,Hull City,away,1387,,,OUT,0.0
+19722073,2026-12-05,Hull City,away,4892,,,OUT,0.0
+19722073,2026-12-05,Hull City,away,37595365,,,OUT,0.0
+19722073,2026-12-05,AFC Bournemouth,home,37624325,,,OUT,0.0
+19722073,2026-12-05,AFC Bournemouth,home,37296353,,,OUT,0.0
+19722067,2026-12-05,Manchester United,home,23269670,Senne Lammens,G,XI,90.0
+19722067,2026-12-05,Manchester United,home,164061,Diogo Dalot,D,XI,90.0
+19722067,2026-12-05,Manchester United,home,28716,Noussair Mazraoui,D,SUB,14.0
+19722067,2026-12-05,Manchester United,home,26768,Matthijs de Ligt,D,SUB,86.0
+19722067,2026-12-05,Manchester United,home,2884,Harry Maguire,D,XI,76.0
+19722067,2026-12-05,Manchester United,home,537121,Mason Mount,M,XI,90.0
+19722067,2026-12-05,Manchester United,home,129602,Bruno Fernandes,M,XI,90.0
+19722067,2026-12-05,Manchester United,home,1846739,Matheus Cunha,F,XI,69.0
+19722067,2026-12-05,Manchester United,home,9605680,Joshua Zirkzee,F,SUB,14.0
+19722067,2026-12-05,Manchester United,home,1397,Karl Darlow,G,SUB,
+19722067,2026-12-05,Manchester United,home,37653176,Patrick Dorgu,D,SUB,21.0
+19722067,2026-12-05,Manchester United,home,37600357,Leny Yoro,D,XI,4.0
+19722067,2026-12-05,Manchester United,home,37317015,Amad Diallo,F,SUB,
+19722067,2026-12-05,Manchester United,home,37562129,Andrey Santos,M,XI,90.0
+19722067,2026-12-05,Manchester United,home,62342,Youri Tielemans,M,XI,90.0
+19722067,2026-12-05,Manchester United,home,529689,Bryan Mbeumo,M,XI,76.0
+19722067,2026-12-05,Manchester United,home,955,Luke Shaw,D,XI,45.0
+19722067,2026-12-05,Manchester United,home,37676786,Ayden Heaven,D,SUB,45.0
+19722067,2026-12-05,Manchester United,home,37665753,Shea Lacey,F,SUB,
+19722067,2026-12-05,Manchester United,home,37678829,Tyler Fletcher,M,SUB,
+19722067,2026-12-05,Coventry City,away,15665,Ethan Pinnock,D,XI,90.0
+19722067,2026-12-05,Coventry City,away,10496,Jay Dasilva,D,SUB,45.0
+19722067,2026-12-05,Coventry City,away,37518832,Bobby Thomas,D,XI,90.0
+19722067,2026-12-05,Coventry City,away,32404898,Jack Rudoni,M,XI,90.0
+19722067,2026-12-05,Coventry City,away,4441,Matt Grimes,M,XI,62.0
+19722067,2026-12-05,Coventry City,away,30979492,Tatsuhiro Sakamoto,M,XI,90.0
+19722067,2026-12-05,Coventry City,away,15076357,Ellis Simms,F,SUB,
+19722067,2026-12-05,Coventry City,away,13425,Ephron Mason-Clark,M,SUB,28.0
+19722067,2026-12-05,Coventry City,away,37652995,Stephen Mfuni,D,XI,90.0
+19722067,2026-12-05,Coventry City,away,537108,Frank Onyeka,M,SUB,
+19722067,2026-12-05,Coventry City,away,37337041,Loum Tchaouna,F,SUB,
+19722067,2026-12-05,Coventry City,away,28912807,Carl Rushworth,G,XI,90.0
+19722067,2026-12-05,Coventry City,away,538042,Joel Latibeaudiere,D,SUB,
+19722067,2026-12-05,Coventry City,away,9543,Brandon Thomas-Asante,F,XI,79.0
+19722067,2026-12-05,Coventry City,away,3301,Daniel Bentley,G,SUB,
+19722067,2026-12-05,Coventry City,away,17177173,Milan van Ewijk,D,XI,62.0
+19722067,2026-12-05,Coventry City,away,537721,Victor Torp,M,XI,90.0
+19722067,2026-12-05,Coventry City,away,17168898,Yann Gboho,M,XI,45.0
+19722067,2026-12-05,Coventry City,away,26813,Gustavo Hamer,M,SUB,28.0
+19722067,2026-12-05,Coventry City,away,37699171,Sidiki Chérif,F,SUB,11.0
+19722067,2026-12-05,Manchester United,home,893705,,,OUT,0.0
+19722067,2026-12-05,Coventry City,away,37328095,,,OUT,0.0
+19722067,2026-12-05,Manchester United,home,24818280,,,OUT,0.0
+19722065,2026-12-05,Nottingham Forest,home,37618570,Ousmane Diomande,D,XI,90.0
+19722065,2026-12-05,Nottingham Forest,home,11720838,Neco Williams,M,XI,69.0
+19722065,2026-12-05,Nottingham Forest,home,37627036,Murillo,D,XI,90.0
+19722065,2026-12-05,Nottingham Forest,home,96943,Ibrahim Sangaré,M,SUB,33.0
+19722065,2026-12-05,Nottingham Forest,home,2875858,Callum Hudson-Odoi,F,SUB,11.0
+19722065,2026-12-05,Nottingham Forest,home,914,Chris Wood,F,SUB,33.0
+19722065,2026-12-05,Nottingham Forest,home,7926,Morgan Gibbs-White,F,XI,90.0
+19722065,2026-12-05,Nottingham Forest,home,29328429,Igor Jesus,F,XI,79.0
+19722065,2026-12-05,Nottingham Forest,home,219900,John Victor,G,SUB,
+19722065,2026-12-05,Nottingham Forest,home,19978623,Dan Ndoye,F,XI,57.0
+19722065,2026-12-05,Nottingham Forest,home,23269650,Arnaud Kalimuendo,F,SUB,
+19722065,2026-12-05,Nottingham Forest,home,52867,Xaver Schlager,M,XI,90.0
+19722065,2026-12-05,Nottingham Forest,home,10831,Ryan Yates,M,XI,57.0
+19722065,2026-12-05,Nottingham Forest,home,37627298,Jair Cunha,D,XI,90.0
+19722065,2026-12-05,Nottingham Forest,home,23707367,Luca Netz,D,SUB,21.0
+19722065,2026-12-05,Nottingham Forest,home,2975,Matz Sels,G,XI,90.0
+19722065,2026-12-05,Nottingham Forest,home,524045,Daniel Muñoz,M,XI,90.0
+19722065,2026-12-05,Nottingham Forest,home,178032,Nikola Milenković,D,SUB,
+19722065,2026-12-05,Nottingham Forest,home,1956,Ola Aina,D,SUB,
+19722065,2026-12-05,Nottingham Forest,home,37723836,Grady McDonnell,M,SUB,
+19722065,2026-12-05,Brighton & Hove Albion,away,37257596,Bart Verbruggen,G,XI,90.0
+19722065,2026-12-05,Brighton & Hove Albion,away,37530791,Jaouen Hadjam,D,SUB,22.0
+19722065,2026-12-05,Brighton & Hove Albion,away,29478,Pascal Struijk,D,XI,90.0
+19722065,2026-12-05,Brighton & Hove Albion,away,37561625,Jack Hinshelwood,M,SUB,11.0
+19722065,2026-12-05,Brighton & Hove Albion,away,21782390,Georginio Rutter,F,XI,79.0
+19722065,2026-12-05,Brighton & Hove Albion,away,37655226,Yankuba Minteh,F,SUB,22.0
+19722065,2026-12-05,Brighton & Hove Albion,away,31504,Pascal Groß,M,XI,90.0
+19722065,2026-12-05,Brighton & Hove Albion,away,37656783,Chema Andrés,M,XI,90.0
+19722065,2026-12-05,Brighton & Hove Albion,away,37664293,Charalampos Kostoulas,F,SUB,11.0
+19722065,2026-12-05,Brighton & Hove Albion,away,19606968,Costinha,D,XI,90.0
+19722065,2026-12-05,Brighton & Hove Albion,away,96513,Olivier Boscagli,D,SUB,
+19722065,2026-12-05,Brighton & Hove Albion,away,2683,Jason Steele,G,SUB,
+19722065,2026-12-05,Brighton & Hove Albion,away,25738,Ferdi Kadıoğlu,D,XI,68.0
+19722065,2026-12-05,Brighton & Hove Albion,away,37563876,Diego Gómez,M,XI,79.0
+19722065,2026-12-05,Brighton & Hove Albion,away,37526157,Yasin Ayari,M,XI,90.0
+19722065,2026-12-05,Brighton & Hove Albion,away,24082563,Mats Wieffer,M,SUB,
+19722065,2026-12-05,Brighton & Hove Albion,away,23269659,Maxim De Cuyper,M,XI,68.0
+19722065,2026-12-05,Brighton & Hove Albion,away,1491407,Michael Svoboda,D,SUB,
+19722065,2026-12-05,Brighton & Hove Albion,away,26715260,Femi Azeez,F,SUB,
+19722065,2026-12-05,Brighton & Hove Albion,away,37657587,Luka Vuskovic,D,XI,90.0
+19722065,2026-12-05,Nottingham Forest,home,335653,,,OUT,0.0
+19722065,2026-12-05,Brighton & Hove Albion,away,37682332,,,OUT,0.0
+19722071,2026-12-05,Manchester City,away,129771,Gianluigi Donnarumma,G,XI,90.0
+19722071,2026-12-05,Manchester City,away,162536,Rúben Dias,D,XI,90.0
+19722071,2026-12-05,Manchester City,away,332047,Elliot Anderson,M,XI,90.0
+19722071,2026-12-05,Manchester City,away,4536500,Marc Guéhi,D,XI,90.0
+19722071,2026-12-05,Manchester City,away,23661272,Iliman Ndiaye,M,XI,55.0
+19722071,2026-12-05,Manchester City,away,73147,Mateo Kovacic,M,XI,55.0
+19722071,2026-12-05,Manchester City,away,154421,Erling Haaland,F,XI,90.0
+19722071,2026-12-05,Manchester City,away,21072805,Rayan Cherki,M,SUB,13.0
+19722071,2026-12-05,Manchester City,away,23697990,Jérémy Doku,F,SUB,24.0
+19722071,2026-12-05,Manchester City,away,29709995,Enzo Fernández,M,XI,66.0
+19722071,2026-12-05,Manchester City,away,37689559,Vitor Reis,D,SUB,
+19722071,2026-12-05,Manchester City,away,24838191,Josko Gvardiol,D,SUB,24.0
+19722071,2026-12-05,Manchester City,away,21781428,Matheus Nunes,D,XI,90.0
+19722071,2026-12-05,Manchester City,away,186418,Gerónimo Rulli,G,SUB,
+19722071,2026-12-05,Manchester City,away,37717176,Ayyoub Bouaddi,M,SUB,35.0
+19722071,2026-12-05,Manchester City,away,37562487,Nico O'Reilly,D,XI,77.0
+19722071,2026-12-05,Manchester City,away,37702000,Allan,F,SUB,
+19722071,2026-12-05,Manchester City,away,10990678,Antoine Semenyo,M,XI,66.0
+19722071,2026-12-05,Manchester City,away,37623459,Abdukodir Khusanov,D,SUB,
+19722071,2026-12-05,Manchester City,away,336133,Phil Foden,M,SUB,35.0
+19722071,2026-12-05,Brentford,home,896225,Caoimhín Kelleher,G,XI,90.0
+19722071,2026-12-05,Brentford,home,11658171,Sepp van den Berg,D,XI,90.0
+19722071,2026-12-05,Brentford,home,37509395,Yegor Yarmolyuk,M,SUB,23.0
+19722071,2026-12-05,Brentford,home,27067062,Kevin Schade,M,SUB,23.0
+19722071,2026-12-05,Brentford,home,84426,Mathias Jensen,M,SUB,10.0
+19722071,2026-12-05,Brentford,home,37407204,Igor Thiago,F,XI,90.0
+19722071,2026-12-05,Brentford,home,339093,Josh Dasilva,M,SUB,
+19722071,2026-12-05,Brentford,home,37543248,Dango Ouattara,M,XI,90.0
+19722071,2026-12-05,Brentford,home,531971,Hákon Valdimarsson,G,SUB,
+19722071,2026-12-05,Brentford,home,21412957,Fábio Carvalho,M,SUB,5.0
+19722071,2026-12-05,Brentford,home,37536953,Mamadou Sangaré,M,XI,67.0
+19722071,2026-12-05,Brentford,home,37392849,Jaidon Anthony,M,XI,67.0
+19722071,2026-12-05,Brentford,home,151418,Kristoffer Ajer,D,XI,90.0
+19722071,2026-12-05,Brentford,home,28552845,Keane Lewis-Potter,D,XI,67.0
+19722071,2026-12-05,Brentford,home,8449373,Mikkel Damsgaard,M,XI,85.0
+19722071,2026-12-05,Brentford,home,37685630,El Hadji Malick Diouf,D,SUB,23.0
+19722071,2026-12-05,Brentford,home,36633,Vitaly Janelt,M,XI,80.0
+19722071,2026-12-05,Brentford,home,37600942,Michael Kayode,D,XI,90.0
+19722071,2026-12-05,Brentford,home,37704861,Gustavo Nunes,F,SUB,
+19722071,2026-12-05,Brentford,home,37633890,Jannik Schuster,D,SUB,
+19722071,2026-12-05,Brentford,home,7993,,,OUT,0.0
