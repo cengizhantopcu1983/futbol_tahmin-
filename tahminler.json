@@ -1,283 +1,7 @@
 {
-  "olusturulma": "2026-12-08T18:50+03:00",
+  "olusturulma": "2026-12-09T21:19+03:00",
   "model": "dixon-coles-v1",
   "maclar": [
-    {
-      "lig": "La Liga",
-      "lig_kodu": "SP1",
-      "tarih": "2026-12-09",
-      "saat": "22:00",
-      "ev": "Vallecano",
-      "deplasman": "Ath Bilbao",
-      "p_ev": 0.3937,
-      "p_beraberlik": 0.2859,
-      "p_deplasman": 0.3204,
-      "xg_ev": 1.29,
-      "xg_deplasman": 1.13,
-      "ust_2_5": 0.4358,
-      "kg_var": 0.4969,
-      "olasi_skorlar": [
-        {
-          "skor": "1-1",
-          "p": 0.1355
-        },
-        {
-          "skor": "1-0",
-          "p": 0.1084
-        },
-        {
-          "skor": "0-1",
-          "p": 0.0949
-        },
-        {
-          "skor": "0-0",
-          "p": 0.0947
-        },
-        {
-          "skor": "2-1",
-          "p": 0.0834
-        }
-      ],
-      "tutarli_skor": {
-        "sonuc": "1",
-        "skor": "1-0",
-        "p": 0.1084
-      },
-      "form_ev": "G M M G G",
-      "form_deplasman": "G B M G B",
-      "elo_ev": 1484,
-      "elo_deplasman": 1488,
-      "piyasa": null,
-      "skor_matrisi": [
-        [
-          0.0947,
-          0.0949,
-          0.0572,
-          0.0216,
-          0.0061,
-          0.0014
-        ],
-        [
-          0.1084,
-          0.1355,
-          0.0736,
-          0.0278,
-          0.0079,
-          0.0018
-        ],
-        [
-          0.0735,
-          0.0834,
-          0.0473,
-          0.0179,
-          0.0051,
-          0.0012
-        ],
-        [
-          0.0315,
-          0.0358,
-          0.0203,
-          0.0077,
-          0.0022,
-          0.0005
-        ],
-        [
-          0.0101,
-          0.0115,
-          0.0065,
-          0.0025,
-          0.0007,
-          0.0002
-        ],
-        [
-          0.0026,
-          0.003,
-          0.0017,
-          0.0006,
-          0.0002,
-          0.0
-        ]
-      ],
-      "az_veri": [],
-      "ilk_yari": {
-        "p_ev": 0.2919,
-        "p_beraberlik": 0.4593,
-        "p_deplasman": 0.2488,
-        "xg_ev": 0.55,
-        "xg_deplasman": 0.49,
-        "ust_0_5": 0.645,
-        "ust_1_5": 0.2774,
-        "ilk_yari_gol_payi": 0.428
-      },
-      "iy_ms": [
-        {
-          "kod": "1/1",
-          "p": 0.2228
-        },
-        {
-          "kod": "X/X",
-          "p": 0.1831
-        },
-        {
-          "kod": "2/2",
-          "p": 0.1766
-        },
-        {
-          "kod": "X/1",
-          "p": 0.1501
-        },
-        {
-          "kod": "X/2",
-          "p": 0.1261
-        },
-        {
-          "kod": "1/X",
-          "p": 0.0514
-        },
-        {
-          "kod": "2/X",
-          "p": 0.0514
-        },
-        {
-          "kod": "2/1",
-          "p": 0.0208
-        },
-        {
-          "kod": "1/2",
-          "p": 0.0177
-        }
-      ],
-      "gol_dakika": {
-        "araliklar": [
-          {
-            "aralik": "0-15",
-            "p_gol": 0.2549
-          },
-          {
-            "aralik": "16-30",
-            "p_gol": 0.2892
-          },
-          {
-            "aralik": "31-45+",
-            "p_gol": 0.3298
-          },
-          {
-            "aralik": "46-60",
-            "p_gol": 0.3269
-          },
-          {
-            "aralik": "61-75",
-            "p_gol": 0.3433
-          },
-          {
-            "aralik": "76-90+",
-            "p_gol": 0.4339
-          }
-        ],
-        "ilk_gol_30_once": 0.4704,
-        "golsuz": 0.0947,
-        "ilk_golu_ev": 0.481,
-        "ilk_golu_deplasman": 0.4243
-      },
-      "istatistikler": {
-        "sari_kart": {
-          "ev": 2.18,
-          "deplasman": 2.19,
-          "toplam": 4.37,
-          "cizgiler": [
-            {
-              "cizgi": 3.5,
-              "ust": 0.6338
-            },
-            {
-              "cizgi": 4.5,
-              "ust": 0.4424
-            },
-            {
-              "cizgi": 5.5,
-              "ust": 0.2753
-            }
-          ]
-        },
-        "korner": {
-          "ev": 5.44,
-          "deplasman": 5.89,
-          "toplam": 11.33,
-          "cizgiler": [
-            {
-              "cizgi": 8.5,
-              "ust": 0.7804
-            },
-            {
-              "cizgi": 9.5,
-              "ust": 0.6806
-            },
-            {
-              "cizgi": 10.5,
-              "ust": 0.57
-            }
-          ]
-        },
-        "sut": {
-          "ev": 12.97,
-          "deplasman": 12.75,
-          "toplam": 25.72
-        },
-        "isabetli_sut": {
-          "ev": 4.89,
-          "deplasman": 3.84,
-          "toplam": 8.73
-        },
-        "kirmizi_kart": {
-          "ev": 0.13,
-          "deplasman": 0.12,
-          "toplam": 0.25,
-          "p_en_az_bir": 0.2208,
-          "dusuk_guven": true
-        }
-      },
-      "yorgunluk": {
-        "ev_dinlenme": 4,
-        "dep_dinlenme": 3,
-        "ev_avrupa": false,
-        "dep_avrupa": false,
-        "ev_yorgun": true,
-        "dep_yorgun": true,
-        "etki_uygulandi": false
-      },
-      "xg_modeli": null,
-      "eslesme": {
-        "mac": 3,
-        "ev_gol": 2,
-        "dep_gol": 4,
-        "beklenen_ev": 3.86,
-        "beklenen_dep": 3.4,
-        "carpan_ev": 0.839,
-        "carpan_dep": 1.058,
-        "son": [
-          {
-            "tarih": "2024-05-25",
-            "skor": "0-1"
-          },
-          {
-            "tarih": "2024-12-01",
-            "skor": "1-2"
-          },
-          {
-            "tarih": "2026-02-28",
-            "skor": "1-1"
-          }
-        ],
-        "uygulandi": false
-      },
-      "topla_oynama_farki": null,
-      "kadro": {
-        "lam": 1.2865,
-        "mu": 1.1348,
-        "uygulandi": false,
-        "girilen": null
-      }
-    },
     {
       "lig": "Serie A",
       "lig_kodu": "I1",
@@ -2456,11 +2180,11 @@
       },
       "yorgunluk": {
         "ev_dinlenme": 4,
-        "dep_dinlenme": 3,
+        "dep_dinlenme": 7,
         "ev_avrupa": true,
         "dep_avrupa": false,
         "ev_yorgun": true,
-        "dep_yorgun": true,
+        "dep_yorgun": false,
         "etki_uygulandi": false
       },
       "xg_modeli": null,
@@ -5848,11 +5572,11 @@
       },
       "yorgunluk": {
         "ev_dinlenme": 8,
-        "dep_dinlenme": 4,
+        "dep_dinlenme": 7,
         "ev_avrupa": false,
         "dep_avrupa": false,
         "ev_yorgun": false,
-        "dep_yorgun": true,
+        "dep_yorgun": false,
         "etki_uygulandi": false
       },
       "xg_modeli": null,
