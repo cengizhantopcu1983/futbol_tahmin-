@@ -1,5 +1,5 @@
 {
- "olusturulma": "2026-12-09T21:19+03:00",
+ "olusturulma": "2026-12-10T23:04+03:00",
  "sezon": "2627",
  "ligler": [
   {
@@ -4328,6 +4328,16 @@
     },
     {
      "tarih": "2026-10-10",
+     "ev": "Vallecano",
+     "deplasman": "Ath Bilbao",
+     "skor": "0-5",
+     "veri": {
+      "ev_is": 6.0,
+      "dep_is": 6.0
+     }
+    },
+    {
+     "tarih": "2026-10-10",
      "ev": "Real Madrid",
      "deplasman": "Villarreal",
      "skor": "1-0",
@@ -4548,6 +4558,20 @@
     },
     {
      "tarih": "2026-09-16",
+     "ev": "Barcelona",
+     "deplasman": "Santander",
+     "skor": "7-2",
+     "veri": {
+      "ev_is": 9.0,
+      "dep_is": 3.0,
+      "ev_bs": 13.0,
+      "dep_bs": 3.0,
+      "ev_top": 69.0,
+      "dep_top": 31.0
+     }
+    },
+    {
+     "tarih": "2026-09-16",
      "ev": "La Coruna",
      "deplasman": "Sevilla",
      "skor": "0-1",
@@ -4571,17 +4595,17 @@
      }
     },
     {
-     "tarih": "2026-09-16",
-     "ev": "Barcelona",
-     "deplasman": "Santander",
-     "skor": "7-2",
+     "tarih": "2026-09-15",
+     "ev": "Elche",
+     "deplasman": "Real Madrid",
+     "skor": "2-3",
      "veri": {
-      "ev_is": 9.0,
-      "dep_is": 3.0,
-      "ev_bs": 13.0,
-      "dep_bs": 3.0,
-      "ev_top": 69.0,
-      "dep_top": 31.0
+      "ev_is": 3.0,
+      "dep_is": 4.0,
+      "ev_bs": 1.0,
+      "dep_bs": 5.0,
+      "ev_top": 56.0,
+      "dep_top": 44.0
      }
     },
     {
@@ -4613,20 +4637,6 @@
      }
     },
     {
-     "tarih": "2026-09-15",
-     "ev": "Elche",
-     "deplasman": "Real Madrid",
-     "skor": "2-3",
-     "veri": {
-      "ev_is": 3.0,
-      "dep_is": 4.0,
-      "ev_bs": 1.0,
-      "dep_bs": 5.0,
-      "ev_top": 56.0,
-      "dep_top": 44.0
-     }
-    },
-    {
      "tarih": "2026-09-14",
      "ev": "Villarreal",
      "deplasman": "Betis",
@@ -4638,6 +4648,20 @@
       "dep_bs": 7.0,
       "ev_top": 62.0,
       "dep_top": 38.0
+     }
+    },
+    {
+     "tarih": "2026-09-13",
+     "ev": "Levante",
+     "deplasman": "Barcelona",
+     "skor": "2-4",
+     "veri": {
+      "ev_is": 7.0,
+      "dep_is": 6.0,
+      "ev_bs": 5.0,
+      "dep_bs": 3.0,
+      "ev_top": 25.0,
+      "dep_top": 75.0
      }
     },
     {
@@ -4676,20 +4700,6 @@
      "veri": {
       "ev_is": 4.0,
       "dep_is": 3.0
-     }
-    },
-    {
-     "tarih": "2026-09-13",
-     "ev": "Levante",
-     "deplasman": "Barcelona",
-     "skor": "2-4",
-     "veri": {
-      "ev_is": 7.0,
-      "dep_is": 6.0,
-      "ev_bs": 5.0,
-      "dep_bs": 3.0,
-      "ev_top": 25.0,
-      "dep_top": 75.0
      }
     },
     {

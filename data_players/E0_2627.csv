@@ -4595,7 +4595,6 @@ sm_id,Date,Team,Side,player_id,player,pos,status,minutes
 19722096,2026-11-21,Fulham,away,37675642,Dino Kaiser,G,SUB,
 19722096,2026-11-21,Manchester City,home,10990678,,,OUT,0.0
 19722096,2026-11-21,Fulham,away,95093,,,OUT,0.0
-19722096,2026-11-21,Fulham,away,1494446,,,OUT,0.0
 19722094,2026-11-21,Tottenham Hotspur,home,1078,Andrew Robertson,D,SUB,11.0
 19722094,2026-11-21,Tottenham Hotspur,home,333989,Marcos Senesi,D,XI,90.0
 19722094,2026-11-21,Tottenham Hotspur,home,24818803,Jan Paul van Hecke,D,XI,90.0
@@ -5312,7 +5311,6 @@ sm_id,Date,Team,Side,player_id,player,pos,status,minutes
 19722089,2026-11-29,AFC Bournemouth,away,37624325,,,OUT,0.0
 19722089,2026-11-29,AFC Bournemouth,away,37296353,,,OUT,0.0
 19722089,2026-11-29,Fulham,home,95093,,,OUT,0.0
-19722089,2026-11-29,Fulham,home,1494446,,,OUT,0.0
 19722089,2026-11-29,Fulham,home,25284,,,OUT,0.0
 19722089,2026-11-29,Fulham,home,37286732,,,OUT,0.0
 19722091,2026-11-29,Hull City,away,1462,Jack Butland,G,SUB,
@@ -5885,7 +5883,6 @@ sm_id,Date,Team,Side,player_id,player,pos,status,minutes
 19722074,2026-12-03,Tottenham Hotspur,home,9938919,,,OUT,0.0
 19722074,2026-12-03,Tottenham Hotspur,home,37531504,,,OUT,0.0
 19722074,2026-12-03,Fulham,away,95093,,,OUT,0.0
-19722074,2026-12-03,Fulham,away,1494446,,,OUT,0.0
 19722074,2026-12-03,Fulham,away,25284,,,OUT,0.0
 19722074,2026-12-03,Fulham,away,37286732,,,OUT,0.0
 19722070,2026-12-05,Liverpool,away,129820,Alisson,G,XI,90.0
@@ -6279,8 +6276,8 @@ sm_id,Date,Team,Side,player_id,player,pos,status,minutes
 19722069,2026-12-06,Everton,home,4536524,James Garner,M,XI,90.0
 19722069,2026-12-06,Everton,home,37680389,Harrison Armstrong,M,SUB,4.0
 19722069,2026-12-06,Everton,home,37689514,Braiden Graham,F,SUB,
-19722069,2026-12-06,Fulham,away,95093,,,OUT,0.0
 19722069,2026-12-06,Fulham,away,1494446,,,OUT,0.0
+19722069,2026-12-06,Fulham,away,95093,,,OUT,0.0
 19722069,2026-12-06,Fulham,away,25284,,,OUT,0.0
 19722069,2026-12-06,Fulham,away,37286732,,,OUT,0.0
 19722064,2026-12-06,Tottenham Hotspur,home,1078,Andrew Robertson,D,XI,90.0
