@@ -6587,7 +6587,9 @@ sm_id,Date,Team,Side,player_id,player,pos,status,minutes
 19722062,2026-12-13,Brighton & Hove Albion,home,1494712,Matt O'Riley,M,SUB,
 19722062,2026-12-13,Brighton & Hove Albion,home,26715260,Femi Azeez,F,SUB,
 19722062,2026-12-13,Brighton & Hove Albion,home,37657587,Luka Vuskovic,D,XI,90.0
+19722062,2026-12-13,Brighton & Hove Albion,home,21437534,,,OUT,0.0
 19722062,2026-12-13,Brighton & Hove Albion,home,37682332,,,OUT,0.0
+19722062,2026-12-13,Brighton & Hove Albion,home,2461,,,OUT,0.0
 19722063,2026-12-13,Arsenal,home,3130,David Raya,G,XI,90.0
 19722063,2026-12-13,Arsenal,home,17544737,William Saliba,D,XI,90.0
 19722063,2026-12-13,Arsenal,home,3259,Ben White,D,XI,90.0
@@ -6720,3 +6722,53 @@ sm_id,Date,Team,Side,player_id,player,pos,status,minutes
 19722060,2026-12-13,Crystal Palace,home,37537937,,,OUT,0.0
 19722060,2026-12-13,Manchester United,away,24818280,,,OUT,0.0
 19722060,2026-12-13,Manchester United,away,37588823,,,OUT,0.0
+19722060,2026-12-13,Manchester United,away,2206665,,,OUT,0.0
+19722060,2026-12-13,Manchester United,away,37600357,,,OUT,0.0
+19722058,2026-12-14,Tottenham Hotspur,away,1078,Andrew Robertson,D,XI,71.0
+19722058,2026-12-14,Tottenham Hotspur,away,5241,Tosin Adarabioyo,D,XI,45.0
+19722058,2026-12-14,Tottenham Hotspur,away,333989,Marcos Senesi,D,SUB,45.0
+19722058,2026-12-14,Tottenham Hotspur,away,1494245,Conor Gallagher,M,SUB,
+19722058,2026-12-14,Tottenham Hotspur,away,6838,James Maddison,M,XI,80.0
+19722058,2026-12-14,Tottenham Hotspur,away,37531504,Mathys Tel,F,SUB,18.0
+19722058,2026-12-14,Tottenham Hotspur,away,32777506,Destiny Udogie,D,SUB,19.0
+19722058,2026-12-14,Tottenham Hotspur,away,37581741,Archie Gray,M,XI,80.0
+19722058,2026-12-14,Tottenham Hotspur,away,37607151,Lucas Bergvall,M,SUB,
+19722058,2026-12-14,Tottenham Hotspur,away,37593153,Mateus Fernandes,M,SUB,
+19722058,2026-12-14,Tottenham Hotspur,away,4203,Dominic Solanke,F,XI,90.0
+19722058,2026-12-14,Tottenham Hotspur,away,5640849,Mohammed Kudus,M,XI,90.0
+19722058,2026-12-14,Tottenham Hotspur,away,14338024,Dejan Kulusevski,M,SUB,10.0
+19722058,2026-12-14,Tottenham Hotspur,away,294000,Omar Marmoush,F,SUB,10.0
+19722058,2026-12-14,Tottenham Hotspur,away,8456257,Pedro Porro,D,XI,90.0
+19722058,2026-12-14,Tottenham Hotspur,away,333797,Rodrigo Bentancur,M,XI,90.0
+19722058,2026-12-14,Tottenham Hotspur,away,37430162,Antonín Kinský,G,XI,90.0
+19722058,2026-12-14,Tottenham Hotspur,away,37296248,Micky van de Ven,D,XI,90.0
+19722058,2026-12-14,Tottenham Hotspur,away,37586706,Luca Gunter,G,SUB,
+19722058,2026-12-14,Tottenham Hotspur,away,37728388,Luca Williams-Barnett,M,XI,72.0
+19722058,2026-12-14,Hull City,home,1462,Jack Butland,G,SUB,
+19722058,2026-12-14,Hull City,home,6572,Lewie Coyle,D,XI,78.0
+19722058,2026-12-14,Hull City,home,14338473,Ryan Giles,D,XI,68.0
+19722058,2026-12-14,Hull City,home,37392977,Charlie Hughes,D,SUB,
+19722058,2026-12-14,Hull City,home,3066,Semi Ajayi,D,XI,90.0
+19722058,2026-12-14,Hull City,home,18226,Sorba Thomas,F,XI,69.0
+19722058,2026-12-14,Hull City,home,4746,Oli McBurnie,F,XI,56.0
+19722058,2026-12-14,Hull City,home,37555035,Mohamed Belloumi,F,SUB,22.0
+19722058,2026-12-14,Hull City,home,21762788,Joe Gelhardt,F,SUB,
+19722058,2026-12-14,Hull City,home,37612555,Jens Hjertø-Dahl,M,SUB,12.0
+19722058,2026-12-14,Hull City,home,3305,John Egan,D,XI,90.0
+19722058,2026-12-14,Hull City,home,37459070,Brooke Norton-Cuffy,D,SUB,21.0
+19722058,2026-12-14,Hull City,home,27813909,Konstantinos Tzolakis,G,XI,90.0
+19722058,2026-12-14,Hull City,home,37664964,Lucas Herrington,D,SUB,12.0
+19722058,2026-12-14,Hull City,home,3058,Matt Crooks,M,XI,78.0
+19722058,2026-12-14,Hull City,home,455410,Regan Slater,M,XI,90.0
+19722058,2026-12-14,Hull City,home,37645082,Ilyas Ansah,F,SUB,34.0
+19722058,2026-12-14,Hull City,home,37342617,Lucas Gourna-Douath,M,XI,90.0
+19722058,2026-12-14,Hull City,home,37622162,Nobel Mendy,D,XI,90.0
+19722058,2026-12-14,Hull City,home,37530812,Mohamed-Ali Cho,F,SUB,
+19722058,2026-12-14,Tottenham Hotspur,away,37593240,,,OUT,0.0
+19722058,2026-12-14,Hull City,home,21412837,,,OUT,0.0
+19722058,2026-12-14,Tottenham Hotspur,away,37317392,,,OUT,0.0
+19722058,2026-12-14,Tottenham Hotspur,away,9938919,,,OUT,0.0
+19722058,2026-12-14,Hull City,home,1387,,,OUT,0.0
+19722058,2026-12-14,Hull City,home,4892,,,OUT,0.0
+19722058,2026-12-14,Hull City,home,37595365,,,OUT,0.0
+19722058,2026-12-14,Tottenham Hotspur,away,37527169,,,OUT,0.0
