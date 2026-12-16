@@ -6590,6 +6590,7 @@ sm_id,Date,Team,Side,player_id,player,pos,status,minutes
 19722062,2026-12-13,Brighton & Hove Albion,home,21437534,,,OUT,0.0
 19722062,2026-12-13,Brighton & Hove Albion,home,37682332,,,OUT,0.0
 19722062,2026-12-13,Brighton & Hove Albion,home,2461,,,OUT,0.0
+19722062,2026-12-13,Brighton & Hove Albion,home,37656783,,,OUT,0.0
 19722063,2026-12-13,Arsenal,home,3130,David Raya,G,XI,90.0
 19722063,2026-12-13,Arsenal,home,17544737,William Saliba,D,XI,90.0
 19722063,2026-12-13,Arsenal,home,3259,Ben White,D,XI,90.0
@@ -6772,3 +6773,4 @@ sm_id,Date,Team,Side,player_id,player,pos,status,minutes
 19722058,2026-12-14,Hull City,home,4892,,,OUT,0.0
 19722058,2026-12-14,Hull City,home,37595365,,,OUT,0.0
 19722058,2026-12-14,Tottenham Hotspur,away,37527169,,,OUT,0.0
+19722058,2026-12-14,Hull City,home,11022894,,,OUT,0.0
