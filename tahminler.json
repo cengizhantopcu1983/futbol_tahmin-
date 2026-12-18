@@ -1,5 +1,5 @@
 {
-  "olusturulma": "2026-12-17T21:37+03:00",
+  "olusturulma": "2026-12-18T13:46+03:00",
   "model": "dixon-coles-v1",
   "maclar": [
     {
@@ -8436,6 +8436,1894 @@
       "kadro": {
         "lam": 1.5457,
         "mu": 1.2186,
+        "uygulandi": false,
+        "girilen": null
+      }
+    },
+    {
+      "lig": "Premier League",
+      "lig_kodu": "E0",
+      "tarih": "2026-12-26",
+      "saat": "15:30",
+      "ev": "Aston Villa",
+      "deplasman": "Leeds",
+      "p_ev": 0.3932,
+      "p_beraberlik": 0.2892,
+      "p_deplasman": 0.3176,
+      "xg_ev": 1.4,
+      "xg_deplasman": 1.23,
+      "ust_2_5": 0.4867,
+      "kg_var": 0.5431,
+      "olasi_skorlar": [
+        {
+          "skor": "1-1",
+          "p": 0.1374
+        },
+        {
+          "skor": "0-0",
+          "p": 0.0879
+        },
+        {
+          "skor": "1-0",
+          "p": 0.0872
+        },
+        {
+          "skor": "2-1",
+          "p": 0.0855
+        },
+        {
+          "skor": "1-2",
+          "p": 0.0756
+        }
+      ],
+      "tutarli_skor": {
+        "sonuc": "1",
+        "skor": "1-0",
+        "p": 0.0872
+      },
+      "form_ev": "B B G B G",
+      "form_deplasman": "G G M G B",
+      "elo_ev": 1540,
+      "elo_deplasman": 1527,
+      "piyasa": null,
+      "skor_matrisi": [
+        [
+          0.0879,
+          0.0754,
+          0.055,
+          0.0227,
+          0.0071,
+          0.0018
+        ],
+        [
+          0.0872,
+          0.1374,
+          0.0756,
+          0.0313,
+          0.0098,
+          0.0025
+        ],
+        [
+          0.0704,
+          0.0855,
+          0.0525,
+          0.0217,
+          0.0068,
+          0.0017
+        ],
+        [
+          0.0329,
+          0.04,
+          0.0245,
+          0.0101,
+          0.0032,
+          0.0008
+        ],
+        [
+          0.0116,
+          0.0142,
+          0.0087,
+          0.0036,
+          0.0011,
+          0.0003
+        ],
+        [
+          0.0033,
+          0.004,
+          0.0025,
+          0.001,
+          0.0003,
+          0.0001
+        ]
+      ],
+      "az_veri": [],
+      "ilk_yari": {
+        "p_ev": 0.3065,
+        "p_beraberlik": 0.4333,
+        "p_deplasman": 0.2602,
+        "xg_ev": 0.62,
+        "xg_deplasman": 0.54,
+        "ust_0_5": 0.6884,
+        "ust_1_5": 0.3251,
+        "ilk_yari_gol_payi": 0.443
+      },
+      "iy_ms": [
+        {
+          "kod": "1/1",
+          "p": 0.2308
+        },
+        {
+          "kod": "2/2",
+          "p": 0.1811
+        },
+        {
+          "kod": "X/X",
+          "p": 0.1758
+        },
+        {
+          "kod": "X/1",
+          "p": 0.1401
+        },
+        {
+          "kod": "X/2",
+          "p": 0.1175
+        },
+        {
+          "kod": "1/X",
+          "p": 0.0567
+        },
+        {
+          "kod": "2/X",
+          "p": 0.0567
+        },
+        {
+          "kod": "2/1",
+          "p": 0.0223
+        },
+        {
+          "kod": "1/2",
+          "p": 0.019
+        }
+      ],
+      "gol_dakika": {
+        "araliklar": [
+          {
+            "aralik": "0-15",
+            "p_gol": 0.282
+          },
+          {
+            "aralik": "16-30",
+            "p_gol": 0.3191
+          },
+          {
+            "aralik": "31-45+",
+            "p_gol": 0.3627
+          },
+          {
+            "aralik": "46-60",
+            "p_gol": 0.3422
+          },
+          {
+            "aralik": "61-75",
+            "p_gol": 0.3592
+          },
+          {
+            "aralik": "76-90+",
+            "p_gol": 0.4524
+          }
+        ],
+        "ilk_gol_30_once": 0.5111,
+        "golsuz": 0.0879,
+        "ilk_golu_ev": 0.4864,
+        "ilk_golu_deplasman": 0.4256
+      },
+      "istatistikler": {
+        "sari_kart": {
+          "ev": 1.68,
+          "deplasman": 2.51,
+          "toplam": 4.19,
+          "cizgiler": [
+            {
+              "cizgi": 3.5,
+              "ust": 0.6037
+            },
+            {
+              "cizgi": 4.5,
+              "ust": 0.4092
+            },
+            {
+              "cizgi": 5.5,
+              "ust": 0.246
+            }
+          ]
+        },
+        "korner": {
+          "ev": 5.37,
+          "deplasman": 3.94,
+          "toplam": 9.31,
+          "cizgiler": [
+            {
+              "cizgi": 8.5,
+              "ust": 0.5849
+            },
+            {
+              "cizgi": 9.5,
+              "ust": 0.4538
+            },
+            {
+              "cizgi": 10.5,
+              "ust": 0.3318
+            }
+          ]
+        },
+        "sut": {
+          "ev": 13.8,
+          "deplasman": 12.38,
+          "toplam": 26.17
+        },
+        "isabetli_sut": {
+          "ev": 4.78,
+          "deplasman": 3.46,
+          "toplam": 8.24
+        },
+        "kirmizi_kart": {
+          "ev": 0.06,
+          "deplasman": 0.08,
+          "toplam": 0.14,
+          "p_en_az_bir": 0.1343,
+          "dusuk_guven": true
+        }
+      },
+      "yorgunluk": {
+        "ev_dinlenme": 5,
+        "dep_dinlenme": 7,
+        "ev_avrupa": false,
+        "dep_avrupa": false,
+        "ev_yorgun": false,
+        "dep_yorgun": false,
+        "etki_uygulandi": false
+      },
+      "xg_modeli": null,
+      "eslesme": {
+        "mac": 1,
+        "ev_gol": 1,
+        "dep_gol": 1,
+        "beklenen_ev": 1.4,
+        "beklenen_dep": 1.23,
+        "carpan_ev": 0.959,
+        "carpan_dep": 0.973,
+        "son": [
+          {
+            "tarih": "2026-02-21",
+            "skor": "1-1"
+          }
+        ],
+        "uygulandi": false
+      },
+      "topla_oynama_farki": null,
+      "kadro": {
+        "lam": 1.4038,
+        "mu": 1.2283,
+        "uygulandi": false,
+        "girilen": null
+      }
+    },
+    {
+      "lig": "Premier League",
+      "lig_kodu": "E0",
+      "tarih": "2026-12-26",
+      "saat": "18:00",
+      "ev": "Everton",
+      "deplasman": "Sunderland",
+      "p_ev": 0.4439,
+      "p_beraberlik": 0.3154,
+      "p_deplasman": 0.2408,
+      "xg_ev": 1.3,
+      "xg_deplasman": 0.88,
+      "ust_2_5": 0.3682,
+      "kg_var": 0.436,
+      "olasi_skorlar": [
+        {
+          "skor": "1-1",
+          "p": 0.1433
+        },
+        {
+          "skor": "1-0",
+          "p": 0.1324
+        },
+        {
+          "skor": "0-0",
+          "p": 0.1307
+        },
+        {
+          "skor": "2-0",
+          "p": 0.0945
+        },
+        {
+          "skor": "0-1",
+          "p": 0.0863
+        }
+      ],
+      "tutarli_skor": {
+        "sonuc": "1",
+        "skor": "1-0",
+        "p": 0.1324
+      },
+      "form_ev": "M B M B M",
+      "form_deplasman": "B M M G B",
+      "elo_ev": 1471,
+      "elo_deplasman": 1431,
+      "piyasa": null,
+      "skor_matrisi": [
+        [
+          0.1307,
+          0.0863,
+          0.0446,
+          0.0132,
+          0.003,
+          0.0005
+        ],
+        [
+          0.1324,
+          0.1433,
+          0.0566,
+          0.0168,
+          0.0038,
+          0.0007
+        ],
+        [
+          0.0945,
+          0.0824,
+          0.0363,
+          0.0108,
+          0.0024,
+          0.0004
+        ],
+        [
+          0.0408,
+          0.0356,
+          0.0157,
+          0.0047,
+          0.001,
+          0.0002
+        ],
+        [
+          0.0133,
+          0.0116,
+          0.0051,
+          0.0015,
+          0.0003,
+          0.0001
+        ],
+        [
+          0.0035,
+          0.0031,
+          0.0014,
+          0.0004,
+          0.0001,
+          0.0
+        ]
+      ],
+      "az_veri": [],
+      "ilk_yari": {
+        "p_ev": 0.3205,
+        "p_beraberlik": 0.4807,
+        "p_deplasman": 0.1988,
+        "xg_ev": 0.57,
+        "xg_deplasman": 0.39,
+        "ust_0_5": 0.6184,
+        "ust_1_5": 0.2508,
+        "ilk_yari_gol_payi": 0.443
+      },
+      "iy_ms": [
+        {
+          "kod": "1/1",
+          "p": 0.2591
+        },
+        {
+          "kod": "X/X",
+          "p": 0.2155
+        },
+        {
+          "kod": "X/1",
+          "p": 0.1663
+        },
+        {
+          "kod": "2/2",
+          "p": 0.1303
+        },
+        {
+          "kod": "X/2",
+          "p": 0.099
+        },
+        {
+          "kod": "1/X",
+          "p": 0.0499
+        },
+        {
+          "kod": "2/X",
+          "p": 0.0499
+        },
+        {
+          "kod": "2/1",
+          "p": 0.0185
+        },
+        {
+          "kod": "1/2",
+          "p": 0.0115
+        }
+      ],
+      "gol_dakika": {
+        "araliklar": [
+          {
+            "aralik": "0-15",
+            "p_gol": 0.2394
+          },
+          {
+            "aralik": "16-30",
+            "p_gol": 0.272
+          },
+          {
+            "aralik": "31-45+",
+            "p_gol": 0.3108
+          },
+          {
+            "aralik": "46-60",
+            "p_gol": 0.2925
+          },
+          {
+            "aralik": "61-75",
+            "p_gol": 0.3077
+          },
+          {
+            "aralik": "76-90+",
+            "p_gol": 0.3919
+          }
+        ],
+        "ilk_gol_30_once": 0.4463,
+        "golsuz": 0.1307,
+        "ilk_golu_ev": 0.5181,
+        "ilk_golu_deplasman": 0.3512
+      },
+      "istatistikler": {
+        "sari_kart": {
+          "ev": 1.72,
+          "deplasman": 1.99,
+          "toplam": 3.7,
+          "cizgiler": [
+            {
+              "cizgi": 3.5,
+              "ust": 0.5066
+            },
+            {
+              "cizgi": 4.5,
+              "ust": 0.3135
+            },
+            {
+              "cizgi": 5.5,
+              "ust": 0.1704
+            }
+          ]
+        },
+        "korner": {
+          "ev": 5.89,
+          "deplasman": 3.42,
+          "toplam": 9.31,
+          "cizgiler": [
+            {
+              "cizgi": 8.5,
+              "ust": 0.5847
+            },
+            {
+              "cizgi": 9.5,
+              "ust": 0.4537
+            },
+            {
+              "cizgi": 10.5,
+              "ust": 0.3316
+            }
+          ]
+        },
+        "sut": {
+          "ev": 15.02,
+          "deplasman": 11.27,
+          "toplam": 26.29
+        },
+        "isabetli_sut": {
+          "ev": 4.77,
+          "deplasman": 2.88,
+          "toplam": 7.65
+        },
+        "kirmizi_kart": {
+          "ev": 0.06,
+          "deplasman": 0.09,
+          "toplam": 0.15,
+          "p_en_az_bir": 0.1421,
+          "dusuk_guven": true
+        }
+      },
+      "yorgunluk": {
+        "ev_dinlenme": 6,
+        "dep_dinlenme": 6,
+        "ev_avrupa": false,
+        "dep_avrupa": false,
+        "ev_yorgun": false,
+        "dep_yorgun": false,
+        "etki_uygulandi": false
+      },
+      "xg_modeli": null,
+      "eslesme": {
+        "mac": 1,
+        "ev_gol": 1,
+        "dep_gol": 3,
+        "beklenen_ev": 1.3,
+        "beklenen_dep": 0.88,
+        "carpan_ev": 0.967,
+        "carpan_dep": 1.345,
+        "son": [
+          {
+            "tarih": "2026-05-17",
+            "skor": "1-3"
+          }
+        ],
+        "uygulandi": false
+      },
+      "topla_oynama_farki": null,
+      "kadro": {
+        "lam": 1.2959,
+        "mu": 0.8786,
+        "uygulandi": false,
+        "girilen": null
+      }
+    },
+    {
+      "lig": "Premier League",
+      "lig_kodu": "E0",
+      "tarih": "2026-12-26",
+      "saat": "18:00",
+      "ev": "Fulham",
+      "deplasman": "Brighton",
+      "p_ev": 0.2072,
+      "p_beraberlik": 0.3093,
+      "p_deplasman": 0.4835,
+      "xg_ev": 0.8,
+      "xg_deplasman": 1.35,
+      "ust_2_5": 0.3627,
+      "kg_var": 0.4187,
+      "olasi_skorlar": [
+        {
+          "skor": "0-1",
+          "p": 0.1433
+        },
+        {
+          "skor": "1-1",
+          "p": 0.1389
+        },
+        {
+          "skor": "0-0",
+          "p": 0.1327
+        },
+        {
+          "skor": "0-2",
+          "p": 0.1061
+        },
+        {
+          "skor": "1-2",
+          "p": 0.0838
+        }
+      ],
+      "tutarli_skor": {
+        "sonuc": "2",
+        "skor": "0-1",
+        "p": 0.1433
+      },
+      "form_ev": "B M B B M",
+      "form_deplasman": "M M B B G",
+      "elo_ev": 1460,
+      "elo_deplasman": 1564,
+      "piyasa": null,
+      "skor_matrisi": [
+        [
+          0.1327,
+          0.1433,
+          0.1061,
+          0.0481,
+          0.0165,
+          0.0046
+        ],
+        [
+          0.0791,
+          0.1389,
+          0.0838,
+          0.038,
+          0.013,
+          0.0036
+        ],
+        [
+          0.0373,
+          0.0497,
+          0.0334,
+          0.0151,
+          0.0052,
+          0.0014
+        ],
+        [
+          0.01,
+          0.0133,
+          0.009,
+          0.0041,
+          0.0014,
+          0.0004
+        ],
+        [
+          0.002,
+          0.0027,
+          0.0018,
+          0.0008,
+          0.0003,
+          0.0001
+        ],
+        [
+          0.0003,
+          0.0004,
+          0.0003,
+          0.0001,
+          0.0,
+          0.0
+        ]
+      ],
+      "az_veri": [],
+      "ilk_yari": {
+        "p_ev": 0.1771,
+        "p_beraberlik": 0.4805,
+        "p_deplasman": 0.3424,
+        "xg_ev": 0.36,
+        "xg_deplasman": 0.6,
+        "ust_0_5": 0.6142,
+        "ust_1_5": 0.2467,
+        "ilk_yari_gol_payi": 0.443
+      },
+      "iy_ms": [
+        {
+          "kod": "2/2",
+          "p": 0.2851
+        },
+        {
+          "kod": "X/X",
+          "p": 0.2143
+        },
+        {
+          "kod": "X/2",
+          "p": 0.1793
+        },
+        {
+          "kod": "1/1",
+          "p": 0.1106
+        },
+        {
+          "kod": "X/1",
+          "p": 0.0869
+        },
+        {
+          "kod": "1/X",
+          "p": 0.0475
+        },
+        {
+          "kod": "2/X",
+          "p": 0.0475
+        },
+        {
+          "kod": "1/2",
+          "p": 0.019
+        },
+        {
+          "kod": "2/1",
+          "p": 0.0097
+        }
+      ],
+      "gol_dakika": {
+        "araliklar": [
+          {
+            "aralik": "0-15",
+            "p_gol": 0.2371
+          },
+          {
+            "aralik": "16-30",
+            "p_gol": 0.2694
+          },
+          {
+            "aralik": "31-45+",
+            "p_gol": 0.3079
+          },
+          {
+            "aralik": "46-60",
+            "p_gol": 0.2897
+          },
+          {
+            "aralik": "61-75",
+            "p_gol": 0.3048
+          },
+          {
+            "aralik": "76-90+",
+            "p_gol": 0.3885
+          }
+        ],
+        "ilk_gol_30_once": 0.4426,
+        "golsuz": 0.1327,
+        "ilk_golu_ev": 0.3235,
+        "ilk_golu_deplasman": 0.5438
+      },
+      "istatistikler": {
+        "sari_kart": {
+          "ev": 1.47,
+          "deplasman": 2.01,
+          "toplam": 3.48,
+          "cizgiler": [
+            {
+              "cizgi": 3.5,
+              "ust": 0.4585
+            },
+            {
+              "cizgi": 4.5,
+              "ust": 0.2703
+            },
+            {
+              "cizgi": 5.5,
+              "ust": 0.1394
+            }
+          ]
+        },
+        "korner": {
+          "ev": 5.49,
+          "deplasman": 4.16,
+          "toplam": 9.65,
+          "cizgiler": [
+            {
+              "cizgi": 8.5,
+              "ust": 0.6267
+            },
+            {
+              "cizgi": 9.5,
+              "ust": 0.4979
+            },
+            {
+              "cizgi": 10.5,
+              "ust": 0.3735
+            }
+          ]
+        },
+        "sut": {
+          "ev": 12.18,
+          "deplasman": 13.61,
+          "toplam": 25.8
+        },
+        "isabetli_sut": {
+          "ev": 3.69,
+          "deplasman": 3.97,
+          "toplam": 7.67
+        },
+        "kirmizi_kart": {
+          "ev": 0.06,
+          "deplasman": 0.09,
+          "toplam": 0.15,
+          "p_en_az_bir": 0.1397,
+          "dusuk_guven": true
+        }
+      },
+      "yorgunluk": {
+        "ev_dinlenme": 7,
+        "dep_dinlenme": 6,
+        "ev_avrupa": false,
+        "dep_avrupa": false,
+        "ev_yorgun": false,
+        "dep_yorgun": false,
+        "etki_uygulandi": false
+      },
+      "xg_modeli": null,
+      "eslesme": {
+        "mac": 3,
+        "ev_gol": 8,
+        "dep_gol": 2,
+        "beklenen_ev": 2.41,
+        "beklenen_dep": 4.04,
+        "carpan_ev": 1.775,
+        "carpan_dep": 0.832,
+        "son": [
+          {
+            "tarih": "2024-03-02",
+            "skor": "3-0"
+          },
+          {
+            "tarih": "2024-12-05",
+            "skor": "3-1"
+          },
+          {
+            "tarih": "2026-01-24",
+            "skor": "2-1"
+          }
+        ],
+        "uygulandi": false
+      },
+      "topla_oynama_farki": null,
+      "kadro": {
+        "lam": 0.8018,
+        "mu": 1.348,
+        "uygulandi": false,
+        "girilen": null
+      }
+    },
+    {
+      "lig": "Premier League",
+      "lig_kodu": "E0",
+      "tarih": "2026-12-26",
+      "saat": "18:00",
+      "ev": "Tottenham",
+      "deplasman": "Bournemouth",
+      "p_ev": 0.3727,
+      "p_beraberlik": 0.3089,
+      "p_deplasman": 0.3184,
+      "xg_ev": 1.24,
+      "xg_deplasman": 1.12,
+      "ust_2_5": 0.4172,
+      "kg_var": 0.4894,
+      "olasi_skorlar": [
+        {
+          "skor": "1-1",
+          "p": 0.1451
+        },
+        {
+          "skor": "0-0",
+          "p": 0.1115
+        },
+        {
+          "skor": "1-0",
+          "p": 0.1024
+        },
+        {
+          "skor": "0-1",
+          "p": 0.0919
+        },
+        {
+          "skor": "2-1",
+          "p": 0.08
+        }
+      ],
+      "tutarli_skor": {
+        "sonuc": "1",
+        "skor": "1-0",
+        "p": 0.1024
+      },
+      "form_ev": "G G B B M",
+      "form_deplasman": "G G B M M",
+      "elo_ev": 1473,
+      "elo_deplasman": 1538,
+      "piyasa": null,
+      "skor_matrisi": [
+        [
+          0.1115,
+          0.0919,
+          0.0598,
+          0.0225,
+          0.0064,
+          0.0015
+        ],
+        [
+          0.1024,
+          0.1451,
+          0.0728,
+          0.0274,
+          0.0078,
+          0.0018
+        ],
+        [
+          0.0722,
+          0.08,
+          0.0447,
+          0.0168,
+          0.0048,
+          0.0011
+        ],
+        [
+          0.0299,
+          0.0331,
+          0.0185,
+          0.007,
+          0.002,
+          0.0005
+        ],
+        [
+          0.0094,
+          0.0104,
+          0.0058,
+          0.0022,
+          0.0006,
+          0.0001
+        ],
+        [
+          0.0024,
+          0.0026,
+          0.0015,
+          0.0006,
+          0.0002,
+          0.0
+        ]
+      ],
+      "az_veri": [],
+      "ilk_yari": {
+        "p_ev": 0.2854,
+        "p_beraberlik": 0.4622,
+        "p_deplasman": 0.2524,
+        "xg_ev": 0.55,
+        "xg_deplasman": 0.5,
+        "ust_0_5": 0.6484,
+        "ust_1_5": 0.2808,
+        "ilk_yari_gol_payi": 0.443
+      },
+      "iy_ms": [
+        {
+          "kod": "1/1",
+          "p": 0.2144
+        },
+        {
+          "kod": "X/X",
+          "p": 0.2
+        },
+        {
+          "kod": "2/2",
+          "p": 0.1793
+        },
+        {
+          "kod": "X/1",
+          "p": 0.1397
+        },
+        {
+          "kod": "X/2",
+          "p": 0.1225
+        },
+        {
+          "kod": "1/X",
+          "p": 0.0544
+        },
+        {
+          "kod": "2/X",
+          "p": 0.0544
+        },
+        {
+          "kod": "2/1",
+          "p": 0.0187
+        },
+        {
+          "kod": "1/2",
+          "p": 0.0166
+        }
+      ],
+      "gol_dakika": {
+        "araliklar": [
+          {
+            "aralik": "0-15",
+            "p_gol": 0.2569
+          },
+          {
+            "aralik": "16-30",
+            "p_gol": 0.2914
+          },
+          {
+            "aralik": "31-45+",
+            "p_gol": 0.3322
+          },
+          {
+            "aralik": "46-60",
+            "p_gol": 0.313
+          },
+          {
+            "aralik": "61-75",
+            "p_gol": 0.3289
+          },
+          {
+            "aralik": "76-90+",
+            "p_gol": 0.417
+          }
+        ],
+        "ilk_gol_30_once": 0.4734,
+        "golsuz": 0.1115,
+        "ilk_golu_ev": 0.4674,
+        "ilk_golu_deplasman": 0.4212
+      },
+      "istatistikler": {
+        "sari_kart": {
+          "ev": 1.73,
+          "deplasman": 2.6,
+          "toplam": 4.33,
+          "cizgiler": [
+            {
+              "cizgi": 3.5,
+              "ust": 0.6288
+            },
+            {
+              "cizgi": 4.5,
+              "ust": 0.436
+            },
+            {
+              "cizgi": 5.5,
+              "ust": 0.2689
+            }
+          ]
+        },
+        "korner": {
+          "ev": 6.35,
+          "deplasman": 4.05,
+          "toplam": 10.4,
+          "cizgiler": [
+            {
+              "cizgi": 8.5,
+              "ust": 0.7105
+            },
+            {
+              "cizgi": 9.5,
+              "ust": 0.5911
+            },
+            {
+              "cizgi": 10.5,
+              "ust": 0.467
+            }
+          ]
+        },
+        "sut": {
+          "ev": 13.09,
+          "deplasman": 11.89,
+          "toplam": 24.99
+        },
+        "isabetli_sut": {
+          "ev": 4.06,
+          "deplasman": 3.74,
+          "toplam": 7.8
+        },
+        "kirmizi_kart": {
+          "ev": 0.06,
+          "deplasman": 0.09,
+          "toplam": 0.15,
+          "p_en_az_bir": 0.1404,
+          "dusuk_guven": true
+        }
+      },
+      "yorgunluk": {
+        "ev_dinlenme": 7,
+        "dep_dinlenme": 7,
+        "ev_avrupa": false,
+        "dep_avrupa": false,
+        "ev_yorgun": false,
+        "dep_yorgun": false,
+        "etki_uygulandi": false
+      },
+      "xg_modeli": null,
+      "eslesme": {
+        "mac": 3,
+        "ev_gol": 5,
+        "dep_gol": 4,
+        "beklenen_ev": 3.72,
+        "beklenen_dep": 3.35,
+        "carpan_ev": 1.114,
+        "carpan_dep": 1.064,
+        "son": [
+          {
+            "tarih": "2023-12-31",
+            "skor": "3-1"
+          },
+          {
+            "tarih": "2025-03-09",
+            "skor": "2-2"
+          },
+          {
+            "tarih": "2025-08-30",
+            "skor": "0-1"
+          }
+        ],
+        "uygulandi": false
+      },
+      "topla_oynama_farki": null,
+      "kadro": {
+        "lam": 1.2408,
+        "mu": 1.1182,
+        "uygulandi": false,
+        "girilen": null
+      }
+    },
+    {
+      "lig": "Premier League",
+      "lig_kodu": "E0",
+      "tarih": "2026-12-26",
+      "saat": "18:00",
+      "ev": "Ipswich",
+      "deplasman": "Brentford",
+      "p_ev": 0.1375,
+      "p_beraberlik": 0.2027,
+      "p_deplasman": 0.6598,
+      "xg_ev": 0.99,
+      "xg_deplasman": 2.31,
+      "ust_2_5": 0.6373,
+      "kg_var": 0.5703,
+      "olasi_skorlar": [
+        {
+          "skor": "0-2",
+          "p": 0.0986
+        },
+        {
+          "skor": "1-2",
+          "p": 0.096
+        },
+        {
+          "skor": "1-1",
+          "p": 0.0937
+        },
+        {
+          "skor": "0-1",
+          "p": 0.0767
+        },
+        {
+          "skor": "0-3",
+          "p": 0.0758
+        }
+      ],
+      "tutarli_skor": {
+        "sonuc": "2",
+        "skor": "0-2",
+        "p": 0.0986
+      },
+      "form_ev": "M B M M M",
+      "form_deplasman": "G G B B G",
+      "elo_ev": 1363,
+      "elo_deplasman": 1572,
+      "piyasa": null,
+      "skor_matrisi": [
+        [
+          0.0479,
+          0.0767,
+          0.0986,
+          0.0758,
+          0.0441,
+          0.0208
+        ],
+        [
+          0.0275,
+          0.0937,
+          0.096,
+          0.0738,
+          0.043,
+          0.0202
+        ],
+        [
+          0.0183,
+          0.0413,
+          0.0472,
+          0.0363,
+          0.0211,
+          0.0099
+        ],
+        [
+          0.006,
+          0.0137,
+          0.0156,
+          0.012,
+          0.007,
+          0.0033
+        ],
+        [
+          0.0015,
+          0.0034,
+          0.0039,
+          0.003,
+          0.0018,
+          0.0008
+        ],
+        [
+          0.0003,
+          0.0007,
+          0.0008,
+          0.0006,
+          0.0004,
+          0.0002
+        ]
+      ],
+      "az_veri": [],
+      "ilk_yari": {
+        "p_ev": 0.1546,
+        "p_beraberlik": 0.3525,
+        "p_deplasman": 0.4929,
+        "xg_ev": 0.44,
+        "xg_deplasman": 1.02,
+        "ust_0_5": 0.7681,
+        "ust_1_5": 0.4292,
+        "ilk_yari_gol_payi": 0.443
+      },
+      "iy_ms": [
+        {
+          "kod": "2/2",
+          "p": 0.4371
+        },
+        {
+          "kod": "X/2",
+          "p": 0.1877
+        },
+        {
+          "kod": "X/X",
+          "p": 0.1129
+        },
+        {
+          "kod": "1/1",
+          "p": 0.0748
+        },
+        {
+          "kod": "X/1",
+          "p": 0.0518
+        },
+        {
+          "kod": "1/X",
+          "p": 0.0449
+        },
+        {
+          "kod": "2/X",
+          "p": 0.0449
+        },
+        {
+          "kod": "1/2",
+          "p": 0.0349
+        },
+        {
+          "kod": "2/1",
+          "p": 0.0109
+        }
+      ],
+      "gol_dakika": {
+        "araliklar": [
+          {
+            "aralik": "0-15",
+            "p_gol": 0.3398
+          },
+          {
+            "aralik": "16-30",
+            "p_gol": 0.3822
+          },
+          {
+            "aralik": "31-45+",
+            "p_gol": 0.4315
+          },
+          {
+            "aralik": "46-60",
+            "p_gol": 0.4084
+          },
+          {
+            "aralik": "61-75",
+            "p_gol": 0.4275
+          },
+          {
+            "aralik": "76-90+",
+            "p_gol": 0.5298
+          }
+        ],
+        "ilk_gol_30_once": 0.5922,
+        "golsuz": 0.0479,
+        "ilk_golu_ev": 0.2856,
+        "ilk_golu_deplasman": 0.6665
+      },
+      "istatistikler": {
+        "sari_kart": {
+          "ev": 1.9,
+          "deplasman": 2.23,
+          "toplam": 4.13,
+          "cizgiler": [
+            {
+              "cizgi": 3.5,
+              "ust": 0.5921
+            },
+            {
+              "cizgi": 4.5,
+              "ust": 0.3972
+            },
+            {
+              "cizgi": 5.5,
+              "ust": 0.236
+            }
+          ]
+        },
+        "korner": {
+          "ev": 4.1,
+          "deplasman": 4.09,
+          "toplam": 8.19,
+          "cizgiler": [
+            {
+              "cizgi": 8.5,
+              "ust": 0.4339
+            },
+            {
+              "cizgi": 9.5,
+              "ust": 0.3071
+            },
+            {
+              "cizgi": 10.5,
+              "ust": 0.2033
+            }
+          ]
+        },
+        "sut": {
+          "ev": 13.62,
+          "deplasman": 13.75,
+          "toplam": 27.36
+        },
+        "isabetli_sut": {
+          "ev": 3.99,
+          "deplasman": 4.54,
+          "toplam": 8.53
+        },
+        "kirmizi_kart": {
+          "ev": 0.06,
+          "deplasman": 0.09,
+          "toplam": 0.15,
+          "p_en_az_bir": 0.1388,
+          "dusuk_guven": true
+        }
+      },
+      "yorgunluk": {
+        "ev_dinlenme": 6,
+        "dep_dinlenme": 7,
+        "ev_avrupa": false,
+        "dep_avrupa": false,
+        "ev_yorgun": false,
+        "dep_yorgun": false,
+        "etki_uygulandi": false
+      },
+      "xg_modeli": null,
+      "eslesme": {
+        "mac": 1,
+        "ev_gol": 0,
+        "dep_gol": 1,
+        "beklenen_ev": 0.99,
+        "beklenen_dep": 2.31,
+        "carpan_ev": 0.857,
+        "carpan_dep": 0.919,
+        "son": [
+          {
+            "tarih": "2025-05-10",
+            "skor": "0-1"
+          }
+        ],
+        "uygulandi": false
+      },
+      "topla_oynama_farki": null,
+      "kadro": {
+        "lam": 0.9897,
+        "mu": 2.3093,
+        "uygulandi": false,
+        "girilen": null
+      }
+    },
+    {
+      "lig": "Premier League",
+      "lig_kodu": "E0",
+      "tarih": "2026-12-26",
+      "saat": "20:30",
+      "ev": "Hull",
+      "deplasman": "Liverpool",
+      "p_ev": 0.3787,
+      "p_beraberlik": 0.3112,
+      "p_deplasman": 0.3101,
+      "xg_ev": 1.24,
+      "xg_deplasman": 1.09,
+      "ust_2_5": 0.4081,
+      "kg_var": 0.4814,
+      "olasi_skorlar": [
+        {
+          "skor": "1-1",
+          "p": 0.1456
+        },
+        {
+          "skor": "0-0",
+          "p": 0.1149
+        },
+        {
+          "skor": "1-0",
+          "p": 0.1062
+        },
+        {
+          "skor": "0-1",
+          "p": 0.0925
+        },
+        {
+          "skor": "2-1",
+          "p": 0.08
+        }
+      ],
+      "tutarli_skor": {
+        "sonuc": "1",
+        "skor": "1-0",
+        "p": 0.1062
+      },
+      "form_ev": "G G B G G",
+      "form_deplasman": "G B G M B",
+      "elo_ev": 1488,
+      "elo_deplasman": 1565,
+      "piyasa": null,
+      "skor_matrisi": [
+        [
+          0.1149,
+          0.0925,
+          0.0585,
+          0.0214,
+          0.0059,
+          0.0013
+        ],
+        [
+          0.1062,
+          0.1456,
+          0.071,
+          0.026,
+          0.0072,
+          0.0016
+        ],
+        [
+          0.0743,
+          0.08,
+          0.0435,
+          0.0159,
+          0.0044,
+          0.001
+        ],
+        [
+          0.0307,
+          0.033,
+          0.018,
+          0.0066,
+          0.0018,
+          0.0004
+        ],
+        [
+          0.0096,
+          0.0103,
+          0.0056,
+          0.0021,
+          0.0006,
+          0.0001
+        ],
+        [
+          0.0024,
+          0.0026,
+          0.0014,
+          0.0005,
+          0.0001,
+          0.0
+        ]
+      ],
+      "az_veri": [],
+      "ilk_yari": {
+        "p_ev": 0.2877,
+        "p_beraberlik": 0.466,
+        "p_deplasman": 0.2462,
+        "xg_ev": 0.55,
+        "xg_deplasman": 0.48,
+        "ust_0_5": 0.6429,
+        "ust_1_5": 0.2751,
+        "ilk_yari_gol_payi": 0.443
+      },
+      "iy_ms": [
+        {
+          "kod": "1/1",
+          "p": 0.2179
+        },
+        {
+          "kod": "X/X",
+          "p": 0.2033
+        },
+        {
+          "kod": "2/2",
+          "p": 0.1738
+        },
+        {
+          "kod": "X/1",
+          "p": 0.1423
+        },
+        {
+          "kod": "X/2",
+          "p": 0.1204
+        },
+        {
+          "kod": "1/X",
+          "p": 0.054
+        },
+        {
+          "kod": "2/X",
+          "p": 0.054
+        },
+        {
+          "kod": "2/1",
+          "p": 0.0185
+        },
+        {
+          "kod": "1/2",
+          "p": 0.0159
+        }
+      ],
+      "gol_dakika": {
+        "araliklar": [
+          {
+            "aralik": "0-15",
+            "p_gol": 0.2536
+          },
+          {
+            "aralik": "16-30",
+            "p_gol": 0.2877
+          },
+          {
+            "aralik": "31-45+",
+            "p_gol": 0.3282
+          },
+          {
+            "aralik": "46-60",
+            "p_gol": 0.3092
+          },
+          {
+            "aralik": "61-75",
+            "p_gol": 0.3249
+          },
+          {
+            "aralik": "76-90+",
+            "p_gol": 0.4124
+          }
+        ],
+        "ilk_gol_30_once": 0.4684,
+        "golsuz": 0.1149,
+        "ilk_golu_ev": 0.4713,
+        "ilk_golu_deplasman": 0.4138
+      },
+      "istatistikler": {
+        "sari_kart": {
+          "ev": 2.49,
+          "deplasman": 1.83,
+          "toplam": 4.32,
+          "cizgiler": [
+            {
+              "cizgi": 3.5,
+              "ust": 0.6261
+            },
+            {
+              "cizgi": 4.5,
+              "ust": 0.433
+            },
+            {
+              "cizgi": 5.5,
+              "ust": 0.2663
+            }
+          ]
+        },
+        "korner": {
+          "ev": 4.24,
+          "deplasman": 8.36,
+          "toplam": 12.6,
+          "cizgiler": [
+            {
+              "cizgi": 8.5,
+              "ust": 0.8805
+            },
+            {
+              "cizgi": 9.5,
+              "ust": 0.8062
+            },
+            {
+              "cizgi": 10.5,
+              "ust": 0.7124
+            }
+          ]
+        },
+        "sut": {
+          "ev": 11.13,
+          "deplasman": 18.29,
+          "toplam": 29.43
+        },
+        "isabetli_sut": {
+          "ev": 3.85,
+          "deplasman": 5.91,
+          "toplam": 9.77
+        },
+        "kirmizi_kart": {
+          "ev": 0.06,
+          "deplasman": 0.09,
+          "toplam": 0.15,
+          "p_en_az_bir": 0.1406,
+          "dusuk_guven": true
+        }
+      },
+      "yorgunluk": {
+        "ev_dinlenme": 7,
+        "dep_dinlenme": 7,
+        "ev_avrupa": false,
+        "dep_avrupa": false,
+        "ev_yorgun": false,
+        "dep_yorgun": false,
+        "etki_uygulandi": false
+      },
+      "xg_modeli": null,
+      "eslesme": {
+        "mac": 0,
+        "uygulandi": false
+      },
+      "topla_oynama_farki": null,
+      "kadro": {
+        "lam": 1.2376,
+        "mu": 1.0865,
+        "uygulandi": false,
+        "girilen": null
+      }
+    },
+    {
+      "lig": "Premier League",
+      "lig_kodu": "E0",
+      "tarih": "2026-12-26",
+      "saat": "23:00",
+      "ev": "Newcastle",
+      "deplasman": "Man City",
+      "p_ev": 0.2966,
+      "p_beraberlik": 0.2693,
+      "p_deplasman": 0.4341,
+      "xg_ev": 1.31,
+      "xg_deplasman": 1.61,
+      "ust_2_5": 0.555,
+      "kg_var": 0.5915,
+      "olasi_skorlar": [
+        {
+          "skor": "1-1",
+          "p": 0.1261
+        },
+        {
+          "skor": "1-2",
+          "p": 0.0906
+        },
+        {
+          "skor": "0-1",
+          "p": 0.0751
+        },
+        {
+          "skor": "2-1",
+          "p": 0.0733
+        },
+        {
+          "skor": "0-2",
+          "p": 0.0706
+        }
+      ],
+      "tutarli_skor": {
+        "sonuc": "2",
+        "skor": "1-2",
+        "p": 0.0906
+      },
+      "form_ev": "B G G M G",
+      "form_deplasman": "B B G B B",
+      "elo_ev": 1504,
+      "elo_deplasman": 1625,
+      "piyasa": null,
+      "skor_matrisi": [
+        [
+          0.0686,
+          0.0751,
+          0.0706,
+          0.0381,
+          0.0155,
+          0.0051
+        ],
+        [
+          0.0583,
+          0.1261,
+          0.0906,
+          0.0488,
+          0.0199,
+          0.0066
+        ],
+        [
+          0.0462,
+          0.0733,
+          0.0587,
+          0.0316,
+          0.0129,
+          0.0043
+        ],
+        [
+          0.0201,
+          0.032,
+          0.0256,
+          0.0138,
+          0.0056,
+          0.0019
+        ],
+        [
+          0.0067,
+          0.0106,
+          0.0085,
+          0.0046,
+          0.0019,
+          0.0006
+        ],
+        [
+          0.0018,
+          0.0028,
+          0.0023,
+          0.0012,
+          0.0005,
+          0.0002
+        ]
+      ],
+      "az_veri": [],
+      "ilk_yari": {
+        "p_ev": 0.255,
+        "p_beraberlik": 0.406,
+        "p_deplasman": 0.339,
+        "xg_ev": 0.58,
+        "xg_deplasman": 0.71,
+        "ust_0_5": 0.7254,
+        "ust_1_5": 0.3705,
+        "ilk_yari_gol_payi": 0.443
+      },
+      "iy_ms": [
+        {
+          "kod": "2/2",
+          "p": 0.2611
+        },
+        {
+          "kod": "1/1",
+          "p": 0.1702
+        },
+        {
+          "kod": "X/X",
+          "p": 0.1539
+        },
+        {
+          "kod": "X/2",
+          "p": 0.1459
+        },
+        {
+          "kod": "X/1",
+          "p": 0.1061
+        },
+        {
+          "kod": "1/X",
+          "p": 0.0577
+        },
+        {
+          "kod": "2/X",
+          "p": 0.0577
+        },
+        {
+          "kod": "1/2",
+          "p": 0.0271
+        },
+        {
+          "kod": "2/1",
+          "p": 0.0202
+        }
+      ],
+      "gol_dakika": {
+        "araliklar": [
+          {
+            "aralik": "0-15",
+            "p_gol": 0.3073
+          },
+          {
+            "aralik": "16-30",
+            "p_gol": 0.3468
+          },
+          {
+            "aralik": "31-45+",
+            "p_gol": 0.3931
+          },
+          {
+            "aralik": "46-60",
+            "p_gol": 0.3714
+          },
+          {
+            "aralik": "61-75",
+            "p_gol": 0.3894
+          },
+          {
+            "aralik": "76-90+",
+            "p_gol": 0.4869
+          }
+        ],
+        "ilk_gol_30_once": 0.5476,
+        "golsuz": 0.0686,
+        "ilk_golu_ev": 0.4178,
+        "ilk_golu_deplasman": 0.5136
+      },
+      "istatistikler": {
+        "sari_kart": {
+          "ev": 2.54,
+          "deplasman": 2.17,
+          "toplam": 4.71,
+          "cizgiler": [
+            {
+              "cizgi": 3.5,
+              "ust": 0.6913
+            },
+            {
+              "cizgi": 4.5,
+              "ust": 0.5065
+            },
+            {
+              "cizgi": 5.5,
+              "ust": 0.3326
+            }
+          ]
+        },
+        "korner": {
+          "ev": 5.34,
+          "deplasman": 5.48,
+          "toplam": 10.83,
+          "cizgiler": [
+            {
+              "cizgi": 8.5,
+              "ust": 0.7525
+            },
+            {
+              "cizgi": 9.5,
+              "ust": 0.6406
+            },
+            {
+              "cizgi": 10.5,
+              "ust": 0.5195
+            }
+          ]
+        },
+        "sut": {
+          "ev": 10.2,
+          "deplasman": 15.02,
+          "toplam": 25.22
+        },
+        "isabetli_sut": {
+          "ev": 3.49,
+          "deplasman": 5.0,
+          "toplam": 8.5
+        },
+        "kirmizi_kart": {
+          "ev": 0.06,
+          "deplasman": 0.08,
+          "toplam": 0.15,
+          "p_en_az_bir": 0.1367,
+          "dusuk_guven": true
+        }
+      },
+      "yorgunluk": {
+        "ev_dinlenme": 7,
+        "dep_dinlenme": 7,
+        "ev_avrupa": false,
+        "dep_avrupa": false,
+        "ev_yorgun": false,
+        "dep_yorgun": false,
+        "etki_uygulandi": false
+      },
+      "xg_modeli": null,
+      "eslesme": {
+        "mac": 3,
+        "ev_gol": 5,
+        "dep_gol": 5,
+        "beklenen_ev": 3.93,
+        "beklenen_dep": 4.83,
+        "carpan_ev": 1.091,
+        "carpan_dep": 1.012,
+        "son": [
+          {
+            "tarih": "2024-01-13",
+            "skor": "2-3"
+          },
+          {
+            "tarih": "2024-09-28",
+            "skor": "1-1"
+          },
+          {
+            "tarih": "2025-11-22",
+            "skor": "2-1"
+          }
+        ],
+        "uygulandi": false
+      },
+      "topla_oynama_farki": null,
+      "kadro": {
+        "lam": 1.3087,
+        "mu": 1.6086,
         "uygulandi": false,
         "girilen": null
       }
