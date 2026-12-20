@@ -6773,7 +6773,6 @@ sm_id,Date,Team,Side,player_id,player,pos,status,minutes
 19722058,2026-12-14,Hull City,home,4892,,,OUT,0.0
 19722058,2026-12-14,Hull City,home,37595365,,,OUT,0.0
 19722058,2026-12-14,Tottenham Hotspur,away,37527169,,,OUT,0.0
-19722058,2026-12-14,Hull City,home,11022894,,,OUT,0.0
 19722051,2026-12-19,Newcastle United,away,2763,Nick Pope,G,SUB,
 19722051,2026-12-19,Newcastle United,away,37459072,Lewis Hall,D,XI,90.0
 19722051,2026-12-19,Newcastle United,away,5270468,Sven Botman,D,SUB,31.0
@@ -6823,7 +6822,7 @@ sm_id,Date,Team,Side,player_id,player,pos,status,minutes
 19722046,2026-12-19,Manchester City,home,4536500,Marc Guéhi,D,XI,90.0
 19722046,2026-12-19,Manchester City,home,23661272,Iliman Ndiaye,M,XI,78.0
 19722046,2026-12-19,Manchester City,home,154421,Erling Haaland,F,XI,90.0
-19722046,2026-12-19,Manchester City,home,21072805,Rayan Cherki,M,XI,83.0
+19722046,2026-12-19,Manchester City,home,21072805,Rayan Cherki,M,XI,84.0
 19722046,2026-12-19,Manchester City,home,23697990,Jérémy Doku,M,XI,90.0
 19722046,2026-12-19,Manchester City,home,29709995,Enzo Fernández,M,XI,78.0
 19722046,2026-12-19,Manchester City,home,37689559,Vitor Reis,D,SUB,
@@ -6835,7 +6834,7 @@ sm_id,Date,Team,Side,player_id,player,pos,status,minutes
 19722046,2026-12-19,Manchester City,home,37702000,Allan,F,SUB,
 19722046,2026-12-19,Manchester City,home,10990678,Antoine Semenyo,F,SUB,12.0
 19722046,2026-12-19,Manchester City,home,37623459,Abdukodir Khusanov,D,XI,90.0
-19722046,2026-12-19,Manchester City,home,336133,Phil Foden,M,SUB,7.0
+19722046,2026-12-19,Manchester City,home,336133,Phil Foden,M,SUB,6.0
 19722046,2026-12-19,Manchester City,home,37459073,Rico Lewis,D,SUB,
 19722046,2026-12-19,Hull City,away,1462,Jack Butland,G,SUB,
 19722046,2026-12-19,Hull City,away,6572,Lewie Coyle,D,XI,45.0
@@ -6860,7 +6859,6 @@ sm_id,Date,Team,Side,player_id,player,pos,status,minutes
 19722046,2026-12-19,Hull City,away,21412837,,,OUT,0.0
 19722046,2026-12-19,Hull City,away,4892,,,OUT,0.0
 19722046,2026-12-19,Hull City,away,37595365,,,OUT,0.0
-19722046,2026-12-19,Hull City,away,11022894,,,OUT,0.0
 19722048,2026-12-19,Fulham,away,31342,Bernd Leno,G,XI,90.0
 19722048,2026-12-19,Fulham,away,25400,Kenny Tete,D,XI,90.0
 19722048,2026-12-19,Fulham,away,540027,Calvin Bassey,D,XI,90.0
@@ -6883,14 +6881,14 @@ sm_id,Date,Team,Side,player_id,player,pos,status,minutes
 19722048,2026-12-19,Fulham,away,37708952,Dan Casey,M,SUB,
 19722048,2026-12-19,Leeds United,home,28575686,James Trafford,G,XI,90.0
 19722048,2026-12-19,Leeds United,home,581158,Jayden Bogle,M,XI,90.0
-19722048,2026-12-19,Leeds United,home,193196,Gabriel Gudmundsson,D,XI,62.0
+19722048,2026-12-19,Leeds United,home,193196,Gabriel Gudmundsson,M,XI,62.0
 19722048,2026-12-19,Leeds United,home,12542,Ethan Ampadu,M,XI,90.0
 19722048,2026-12-19,Leeds United,home,37529525,Tarik Muharemović,D,XI,90.0
 19722048,2026-12-19,Leeds United,home,339112,Joe Rodon,D,SUB,
 19722048,2026-12-19,Leeds United,home,5149,Daniel James,F,SUB,28.0
-19722048,2026-12-19,Leeds United,home,173737,Sean Longstaff,M,XI,90.0
+19722048,2026-12-19,Leeds United,home,173737,Sean Longstaff,F,XI,90.0
 19722048,2026-12-19,Leeds United,home,5141,Dominic Calvert-Lewin,F,XI,90.0
-19722048,2026-12-19,Leeds United,home,5403,Harry Wilson,M,XI,88.0
+19722048,2026-12-19,Leeds United,home,5403,Harry Wilson,F,XI,88.0
 19722048,2026-12-19,Leeds United,home,537217,Lukas Nmecha,F,SUB,2.0
 19722048,2026-12-19,Leeds United,home,1548632,Jaka Bijol,D,SUB,
 19722048,2026-12-19,Leeds United,home,32406,Michael Zetterer,G,SUB,
@@ -6950,3 +6948,53 @@ sm_id,Date,Team,Side,player_id,player,pos,status,minutes
 19722053,2026-12-19,AFC Bournemouth,home,37296353,,,OUT,0.0
 19722053,2026-12-19,Coventry City,away,23223363,,,OUT,0.0
 19722053,2026-12-19,Coventry City,away,26506,,,OUT,0.0
+19722047,2026-12-19,Tottenham Hotspur,away,1078,Andrew Robertson,D,XI,71.0
+19722047,2026-12-19,Tottenham Hotspur,away,333989,Marcos Senesi,D,SUB,
+19722047,2026-12-19,Tottenham Hotspur,away,24818803,Jan Paul van Hecke,D,XI,90.0
+19722047,2026-12-19,Tottenham Hotspur,away,1494245,Conor Gallagher,M,SUB,
+19722047,2026-12-19,Tottenham Hotspur,away,6838,James Maddison,M,XI,90.0
+19722047,2026-12-19,Tottenham Hotspur,away,37531504,Mathys Tel,M,XI,71.0
+19722047,2026-12-19,Tottenham Hotspur,away,32777506,Destiny Udogie,D,SUB,19.0
+19722047,2026-12-19,Tottenham Hotspur,away,37581741,Archie Gray,M,SUB,
+19722047,2026-12-19,Tottenham Hotspur,away,37607151,Lucas Bergvall,M,SUB,1.0
+19722047,2026-12-19,Tottenham Hotspur,away,2823228,Sandro Tonali,M,XI,90.0
+19722047,2026-12-19,Tottenham Hotspur,away,37593153,Mateus Fernandes,M,XI,90.0
+19722047,2026-12-19,Tottenham Hotspur,away,4203,Dominic Solanke,F,XI,89.0
+19722047,2026-12-19,Tottenham Hotspur,away,5640849,Mohammed Kudus,M,XI,90.0
+19722047,2026-12-19,Tottenham Hotspur,away,14338024,Dejan Kulusevski,M,SUB,1.0
+19722047,2026-12-19,Tottenham Hotspur,away,294000,Omar Marmoush,F,SUB,19.0
+19722047,2026-12-19,Tottenham Hotspur,away,8456257,Pedro Porro,D,XI,89.0
+19722047,2026-12-19,Tottenham Hotspur,away,333797,Rodrigo Bentancur,M,SUB,
+19722047,2026-12-19,Tottenham Hotspur,away,37430162,Antonín Kinský,G,XI,90.0
+19722047,2026-12-19,Tottenham Hotspur,away,37296248,Micky van de Ven,D,XI,90.0
+19722047,2026-12-19,Tottenham Hotspur,away,37586706,Luca Gunter,G,SUB,
+19722047,2026-12-19,Liverpool,home,129820,Alisson,G,XI,90.0
+19722047,2026-12-19,Liverpool,home,1453,Joe Gomez,D,SUB,2.0
+19722047,2026-12-19,Liverpool,home,37631909,Jérémy Jacquet,D,XI,90.0
+19722047,2026-12-19,Liverpool,home,37381778,Milos Kerkez,D,XI,90.0
+19722047,2026-12-19,Liverpool,home,37429246,Florian Wirtz,M,XI,90.0
+19722047,2026-12-19,Liverpool,home,785998,Dominik Szoboszlai,D,XI,78.0
+19722047,2026-12-19,Liverpool,home,34053,Alexander Isak,F,XI,77.0
+19722047,2026-12-19,Liverpool,home,216612,Alexis Mac Allister,M,XI,90.0
+19722047,2026-12-19,Liverpool,home,129836,Federico Chiesa,F,SUB,
+19722047,2026-12-19,Liverpool,home,30062,Cody Gakpo,M,XI,88.0
+19722047,2026-12-19,Liverpool,home,84627,Konstantinos Tsimikas,D,SUB,
+19722047,2026-12-19,Liverpool,home,37595819,Víctor Muñoz,F,SUB,13.0
+19722047,2026-12-19,Liverpool,home,14685650,Giorgi Mamardashvili,G,SUB,
+19722047,2026-12-19,Liverpool,home,37317369,Bradley Barcola,M,XI,88.0
+19722047,2026-12-19,Liverpool,home,8403182,Jeremie Frimpong,D,SUB,12.0
+19722047,2026-12-19,Liverpool,home,469717,Ronald Araujo,D,XI,90.0
+19722047,2026-12-19,Liverpool,home,37669492,Trey Nyoni,M,XI,90.0
+19722047,2026-12-19,Liverpool,home,37543607,James McConnell,M,SUB,1.0
+19722047,2026-12-19,Liverpool,home,37657770,Lewis Koumas,F,SUB,
+19722047,2026-12-19,Liverpool,home,37721333,Rio Ngumoha,F,SUB,2.0
+19722047,2026-12-19,Liverpool,home,37685025,,,OUT,0.0
+19722047,2026-12-19,Liverpool,home,37316835,,,OUT,0.0
+19722047,2026-12-19,Tottenham Hotspur,away,37593240,,,OUT,0.0
+19722047,2026-12-19,Liverpool,home,9606060,,,OUT,0.0
+19722047,2026-12-19,Liverpool,home,37288979,,,OUT,0.0
+19722047,2026-12-19,Tottenham Hotspur,away,37317392,,,OUT,0.0
+19722047,2026-12-19,Tottenham Hotspur,away,9938919,,,OUT,0.0
+19722047,2026-12-19,Liverpool,home,5270462,,,OUT,0.0
+19722047,2026-12-19,Tottenham Hotspur,away,37527169,,,OUT,0.0
+19722047,2026-12-19,Liverpool,home,1743,,,OUT,0.0
