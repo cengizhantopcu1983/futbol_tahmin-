@@ -8725,7 +8725,7 @@
     "deplasman": 0.2758
    },
    "golge": null,
-   "kayit": "2026-12-20T20:55+03:00"
+   "kayit": "2026-12-21T15:15+03:00"
   },
   "SP1|2026-12-21|Ath Bilbao|Betis": {
    "lig": "La Liga",
@@ -8747,7 +8747,7 @@
     "deplasman": 0.2569
    },
    "golge": null,
-   "kayit": "2026-12-20T20:55+03:00"
+   "kayit": "2026-12-21T15:15+03:00"
   },
   "E0|2026-12-26|Aston Villa|Leeds": {
    "lig": "Premier League",
@@ -8765,7 +8765,7 @@
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-20T20:55+03:00"
+   "kayit": "2026-12-21T15:15+03:00"
   },
   "E0|2026-12-26|Everton|Sunderland": {
    "lig": "Premier League",
@@ -8783,7 +8783,7 @@
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-20T20:55+03:00"
+   "kayit": "2026-12-21T15:15+03:00"
   },
   "E0|2026-12-26|Fulham|Brighton": {
    "lig": "Premier League",
@@ -8801,7 +8801,7 @@
    "en_olasi_skor": "0-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-20T20:55+03:00"
+   "kayit": "2026-12-21T15:15+03:00"
   },
   "E0|2026-12-26|Tottenham|Bournemouth": {
    "lig": "Premier League",
@@ -8819,7 +8819,7 @@
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-20T20:55+03:00"
+   "kayit": "2026-12-21T15:15+03:00"
   },
   "E0|2026-12-26|Ipswich|Brentford": {
    "lig": "Premier League",
@@ -8837,7 +8837,7 @@
    "en_olasi_skor": "0-2",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-20T20:55+03:00"
+   "kayit": "2026-12-21T15:15+03:00"
   },
   "E0|2026-12-26|Hull|Liverpool": {
    "lig": "Premier League",
@@ -8855,7 +8855,7 @@
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-20T20:55+03:00"
+   "kayit": "2026-12-21T15:15+03:00"
   },
   "E0|2026-12-26|Newcastle|Man City": {
    "lig": "Premier League",
@@ -8873,7 +8873,7 @@
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-20T20:55+03:00"
+   "kayit": "2026-12-21T15:15+03:00"
   },
   "T1|2026-12-19|Konyaspor|Eyupspor": {
    "lig": "Süper Lig",
@@ -9055,7 +9055,7 @@
     "p_beraberlik": 0.1988,
     "p_deplasman": 0.1262
    },
-   "kayit": "2026-12-20T20:55+03:00"
+   "kayit": "2026-12-21T15:15+03:00"
   },
   "E0|2026-12-27|Coventry|Chelsea": {
    "lig": "Premier League",
@@ -9073,7 +9073,7 @@
    "en_olasi_skor": "1-2",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-20T20:55+03:00"
+   "kayit": "2026-12-21T15:15+03:00"
   },
   "E0|2026-12-27|Man United|Nott'm Forest": {
    "lig": "Premier League",
@@ -9091,7 +9091,7 @@
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-20T20:55+03:00"
+   "kayit": "2026-12-21T15:15+03:00"
   },
   "E0|2026-12-27|Crystal Palace|Arsenal": {
    "lig": "Premier League",
@@ -9109,7 +9109,61 @@
    "en_olasi_skor": "0-2",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-20T20:55+03:00"
+   "kayit": "2026-12-21T15:15+03:00"
+  },
+  "E0|2026-12-29|Hull|Leeds": {
+   "lig": "Premier League",
+   "lig_kodu": "E0",
+   "tarih": "2026-12-29",
+   "saat": "22:30",
+   "ev": "Hull",
+   "deplasman": "Leeds",
+   "p_ev": 0.3793,
+   "p_beraberlik": 0.3382,
+   "p_deplasman": 0.2825,
+   "xg_ev": 1.1,
+   "xg_deplasman": 0.9,
+   "olasi_skor": "1-0",
+   "en_olasi_skor": "0-0",
+   "piyasa": null,
+   "golge": null,
+   "kayit": "2026-12-21T15:15+03:00"
+  },
+  "E0|2026-12-29|Tottenham|Brighton": {
+   "lig": "Premier League",
+   "lig_kodu": "E0",
+   "tarih": "2026-12-29",
+   "saat": "22:30",
+   "ev": "Tottenham",
+   "deplasman": "Brighton",
+   "p_ev": 0.258,
+   "p_beraberlik": 0.3286,
+   "p_deplasman": 0.4134,
+   "xg_ev": 0.88,
+   "xg_deplasman": 1.18,
+   "olasi_skor": "0-1",
+   "en_olasi_skor": "1-1",
+   "piyasa": null,
+   "golge": null,
+   "kayit": "2026-12-21T15:15+03:00"
+  },
+  "E0|2026-12-29|Everton|Man City": {
+   "lig": "Premier League",
+   "lig_kodu": "E0",
+   "tarih": "2026-12-29",
+   "saat": "23:15",
+   "ev": "Everton",
+   "deplasman": "Man City",
+   "p_ev": 0.2523,
+   "p_beraberlik": 0.2681,
+   "p_deplasman": 0.4796,
+   "xg_ev": 1.16,
+   "xg_deplasman": 1.67,
+   "olasi_skor": "1-2",
+   "en_olasi_skor": "1-1",
+   "piyasa": null,
+   "golge": null,
+   "kayit": "2026-12-21T15:15+03:00"
   }
  }
 }

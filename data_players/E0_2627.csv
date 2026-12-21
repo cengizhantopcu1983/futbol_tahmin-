@@ -6773,7 +6773,6 @@ sm_id,Date,Team,Side,player_id,player,pos,status,minutes
 19722058,2026-12-14,Hull City,home,4892,,,OUT,0.0
 19722058,2026-12-14,Hull City,home,37595365,,,OUT,0.0
 19722058,2026-12-14,Tottenham Hotspur,away,37527169,,,OUT,0.0
-19722058,2026-12-14,Hull City,home,11022894,,,OUT,0.0
 19722051,2026-12-19,Newcastle United,away,2763,Nick Pope,G,SUB,
 19722051,2026-12-19,Newcastle United,away,37459072,Lewis Hall,D,XI,90.0
 19722051,2026-12-19,Newcastle United,away,5270468,Sven Botman,D,SUB,31.0
@@ -6860,7 +6859,6 @@ sm_id,Date,Team,Side,player_id,player,pos,status,minutes
 19722046,2026-12-19,Hull City,away,21412837,,,OUT,0.0
 19722046,2026-12-19,Hull City,away,4892,,,OUT,0.0
 19722046,2026-12-19,Hull City,away,37595365,,,OUT,0.0
-19722046,2026-12-19,Hull City,away,11022894,,,OUT,0.0
 19722048,2026-12-19,Fulham,away,31342,Bernd Leno,G,XI,90.0
 19722048,2026-12-19,Fulham,away,25400,Kenny Tete,D,XI,90.0
 19722048,2026-12-19,Fulham,away,540027,Calvin Bassey,D,XI,90.0
@@ -6905,6 +6903,7 @@ sm_id,Date,Team,Side,player_id,player,pos,status,minutes
 19722048,2026-12-19,Fulham,away,95093,,,OUT,0.0
 19722048,2026-12-19,Fulham,away,37286732,,,OUT,0.0
 19722048,2026-12-19,Fulham,away,6610,,,OUT,0.0
+19722048,2026-12-19,Fulham,away,37592738,,,OUT,0.0
 19722048,2026-12-19,Fulham,away,37656924,,,OUT,0.0
 19722053,2026-12-19,AFC Bournemouth,home,538472,Djordje Petrovic,G,XI,90.0
 19722053,2026-12-19,AFC Bournemouth,home,28543553,Adrien Truffert,D,XI,90.0
@@ -7132,3 +7131,47 @@ sm_id,Date,Team,Side,player_id,player,pos,status,minutes
 19722050,2026-12-20,Brighton & Hove Albion,home,21437534,,,OUT,0.0
 19722050,2026-12-20,Brighton & Hove Albion,home,37682332,,,OUT,0.0
 19722050,2026-12-20,Brighton & Hove Albion,home,2461,,,OUT,0.0
+19722052,2026-12-20,Manchester United,away,23269670,Senne Lammens,G,XI,90.0
+19722052,2026-12-20,Manchester United,away,164061,Diogo Dalot,D,XI,90.0
+19722052,2026-12-20,Manchester United,away,28716,Noussair Mazraoui,D,XI,89.0
+19722052,2026-12-20,Manchester United,away,2884,Harry Maguire,D,XI,90.0
+19722052,2026-12-20,Manchester United,away,537121,Mason Mount,M,XI,45.0
+19722052,2026-12-20,Manchester United,away,129602,Bruno Fernandes,M,XI,90.0
+19722052,2026-12-20,Manchester United,away,1878,Marcus Rashford,F,XI,90.0
+19722052,2026-12-20,Manchester United,away,1846739,Matheus Cunha,F,SUB,11.0
+19722052,2026-12-20,Manchester United,away,9605680,Joshua Zirkzee,F,SUB,1.0
+19722052,2026-12-20,Manchester United,away,1397,Karl Darlow,G,SUB,
+19722052,2026-12-20,Manchester United,away,37653176,Patrick Dorgu,D,SUB,45.0
+19722052,2026-12-20,Manchester United,away,37317015,Amad Diallo,F,SUB,
+19722052,2026-12-20,Manchester United,away,37562129,Andrey Santos,M,XI,66.0
+19722052,2026-12-20,Manchester United,away,62342,Youri Tielemans,M,SUB,24.0
+19722052,2026-12-20,Manchester United,away,529689,Bryan Mbeumo,M,XI,78.0
+19722052,2026-12-20,Manchester United,away,955,Luke Shaw,D,XI,90.0
+19722052,2026-12-20,Manchester United,away,37676786,Ayden Heaven,D,SUB,
+19722052,2026-12-20,Manchester United,away,37665753,Shea Lacey,F,SUB,12.0
+19722052,2026-12-20,Manchester United,away,37540234,Kobbie Mainoo,M,XI,79.0
+19722052,2026-12-20,Manchester United,away,37676809,Reece Munro,D,SUB,
+19722052,2026-12-20,Arsenal,home,3130,David Raya,G,XI,90.0
+19722052,2026-12-20,Arsenal,home,17544737,William Saliba,D,SUB,
+19722052,2026-12-20,Arsenal,home,3259,Ben White,D,XI,75.0
+19722052,2026-12-20,Arsenal,home,37261496,Piero Hincapié,D,XI,90.0
+19722052,2026-12-20,Arsenal,home,97811,Gabriel,D,XI,90.0
+19722052,2026-12-20,Arsenal,home,26823,Martin Ødegaard,M,XI,83.0
+19722052,2026-12-20,Arsenal,home,7643,Eberechi Eze,M,SUB,15.0
+19722052,2026-12-20,Arsenal,home,5270466,Jurriën Timber,D,SUB,15.0
+19722052,2026-12-20,Arsenal,home,186606,Kepa Arrizabalaga,G,SUB,
+19722052,2026-12-20,Arsenal,home,194167,Viktor Gyökeres,F,SUB,
+19722052,2026-12-20,Arsenal,home,7124,Ezri Konsa,D,XI,90.0
+19722052,2026-12-20,Arsenal,home,24817182,Christos Tzolis,M,XI,90.0
+19722052,2026-12-20,Arsenal,home,25217662,Noni Madueke,M,XI,75.0
+19722052,2026-12-20,Arsenal,home,32710,Mikel Merino,M,SUB,7.0
+19722052,2026-12-20,Arsenal,home,32612,Kai Havertz,F,XI,90.0
+19722052,2026-12-20,Arsenal,home,23278684,Riccardo Calafiori,D,SUB,
+19722052,2026-12-20,Arsenal,home,530762,Martín Zubimendi,M,SUB,7.0
+19722052,2026-12-20,Arsenal,home,459145,Bruno Guimarães,M,XI,83.0
+19722052,2026-12-20,Arsenal,home,5273,Declan Rice,M,XI,90.0
+19722052,2026-12-20,Arsenal,home,37720618,Max Dowman,F,SUB,
+19722052,2026-12-20,Manchester United,away,893705,,,OUT,0.0
+19722052,2026-12-20,Manchester United,away,24818280,,,OUT,0.0
+19722052,2026-12-20,Manchester United,away,2206665,,,OUT,0.0
+19722052,2026-12-20,Manchester United,away,37600357,,,OUT,0.0
