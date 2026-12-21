@@ -6060,6 +6060,8 @@ sm_id,Date,Team,Side,player_id,player,pos,status,minutes
 19722073,2026-12-05,Hull City,away,37595365,,,OUT,0.0
 19722073,2026-12-05,AFC Bournemouth,home,37624325,,,OUT,0.0
 19722073,2026-12-05,AFC Bournemouth,home,37296353,,,OUT,0.0
+19722073,2026-12-05,Hull City,away,11022894,,,OUT,0.0
+19722073,2026-12-05,Hull City,away,32796077,,,OUT,0.0
 19722067,2026-12-05,Manchester United,home,23269670,Senne Lammens,G,XI,90.0
 19722067,2026-12-05,Manchester United,home,164061,Diogo Dalot,D,XI,90.0
 19722067,2026-12-05,Manchester United,home,28716,Noussair Mazraoui,D,SUB,14.0
@@ -6773,6 +6775,7 @@ sm_id,Date,Team,Side,player_id,player,pos,status,minutes
 19722058,2026-12-14,Hull City,home,4892,,,OUT,0.0
 19722058,2026-12-14,Hull City,home,37595365,,,OUT,0.0
 19722058,2026-12-14,Tottenham Hotspur,away,37527169,,,OUT,0.0
+19722058,2026-12-14,Hull City,home,11022894,,,OUT,0.0
 19722051,2026-12-19,Newcastle United,away,2763,Nick Pope,G,SUB,
 19722051,2026-12-19,Newcastle United,away,37459072,Lewis Hall,D,XI,90.0
 19722051,2026-12-19,Newcastle United,away,5270468,Sven Botman,D,SUB,31.0
@@ -6859,6 +6862,7 @@ sm_id,Date,Team,Side,player_id,player,pos,status,minutes
 19722046,2026-12-19,Hull City,away,21412837,,,OUT,0.0
 19722046,2026-12-19,Hull City,away,4892,,,OUT,0.0
 19722046,2026-12-19,Hull City,away,37595365,,,OUT,0.0
+19722046,2026-12-19,Hull City,away,11022894,,,OUT,0.0
 19722048,2026-12-19,Fulham,away,31342,Bernd Leno,G,XI,90.0
 19722048,2026-12-19,Fulham,away,25400,Kenny Tete,D,XI,90.0
 19722048,2026-12-19,Fulham,away,540027,Calvin Bassey,D,XI,90.0
@@ -7087,6 +7091,7 @@ sm_id,Date,Team,Side,player_id,player,pos,status,minutes
 19722045,2026-12-20,Nottingham Forest,home,335653,,,OUT,0.0
 19722045,2026-12-20,Nottingham Forest,home,28575676,,,OUT,0.0
 19722045,2026-12-20,Nottingham Forest,home,914,,,OUT,0.0
+19722045,2026-12-20,Nottingham Forest,home,37627036,,,OUT,0.0
 19722050,2026-12-20,Brighton & Hove Albion,home,37257596,Bart Verbruggen,G,XI,90.0
 19722050,2026-12-20,Brighton & Hove Albion,home,37530791,Jaouen Hadjam,D,SUB,
 19722050,2026-12-20,Brighton & Hove Albion,home,29478,Pascal Struijk,D,XI,90.0

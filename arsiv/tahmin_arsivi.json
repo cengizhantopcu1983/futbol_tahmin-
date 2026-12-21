@@ -8765,7 +8765,7 @@
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-21T15:15+03:00"
+   "kayit": "2026-12-22T00:48+03:00"
   },
   "E0|2026-12-26|Everton|Sunderland": {
    "lig": "Premier League",
@@ -8783,7 +8783,7 @@
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-21T15:15+03:00"
+   "kayit": "2026-12-22T00:48+03:00"
   },
   "E0|2026-12-26|Fulham|Brighton": {
    "lig": "Premier League",
@@ -8801,7 +8801,7 @@
    "en_olasi_skor": "0-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-21T15:15+03:00"
+   "kayit": "2026-12-22T00:48+03:00"
   },
   "E0|2026-12-26|Tottenham|Bournemouth": {
    "lig": "Premier League",
@@ -8819,7 +8819,7 @@
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-21T15:15+03:00"
+   "kayit": "2026-12-22T00:48+03:00"
   },
   "E0|2026-12-26|Ipswich|Brentford": {
    "lig": "Premier League",
@@ -8837,7 +8837,7 @@
    "en_olasi_skor": "0-2",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-21T15:15+03:00"
+   "kayit": "2026-12-22T00:48+03:00"
   },
   "E0|2026-12-26|Hull|Liverpool": {
    "lig": "Premier League",
@@ -8855,7 +8855,7 @@
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-21T15:15+03:00"
+   "kayit": "2026-12-22T00:48+03:00"
   },
   "E0|2026-12-26|Newcastle|Man City": {
    "lig": "Premier League",
@@ -8873,7 +8873,7 @@
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-21T15:15+03:00"
+   "kayit": "2026-12-22T00:48+03:00"
   },
   "T1|2026-12-19|Konyaspor|Eyupspor": {
    "lig": "Süper Lig",
@@ -9073,7 +9073,7 @@
    "en_olasi_skor": "1-2",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-21T15:15+03:00"
+   "kayit": "2026-12-22T00:48+03:00"
   },
   "E0|2026-12-27|Man United|Nott'm Forest": {
    "lig": "Premier League",
@@ -9091,7 +9091,7 @@
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-21T15:15+03:00"
+   "kayit": "2026-12-22T00:48+03:00"
   },
   "E0|2026-12-27|Crystal Palace|Arsenal": {
    "lig": "Premier League",
@@ -9109,7 +9109,7 @@
    "en_olasi_skor": "0-2",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-21T15:15+03:00"
+   "kayit": "2026-12-22T00:48+03:00"
   },
   "E0|2026-12-29|Hull|Leeds": {
    "lig": "Premier League",
@@ -9127,7 +9127,7 @@
    "en_olasi_skor": "0-0",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-21T15:15+03:00"
+   "kayit": "2026-12-22T00:48+03:00"
   },
   "E0|2026-12-29|Tottenham|Brighton": {
    "lig": "Premier League",
@@ -9145,7 +9145,7 @@
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-21T15:15+03:00"
+   "kayit": "2026-12-22T00:48+03:00"
   },
   "E0|2026-12-29|Everton|Man City": {
    "lig": "Premier League",
@@ -9163,7 +9163,133 @@
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-21T15:15+03:00"
+   "kayit": "2026-12-22T00:48+03:00"
+  },
+  "E0|2026-12-30|Fulham|Arsenal": {
+   "lig": "Premier League",
+   "lig_kodu": "E0",
+   "tarih": "2026-12-30",
+   "saat": "22:30",
+   "ev": "Fulham",
+   "deplasman": "Arsenal",
+   "p_ev": 0.1679,
+   "p_beraberlik": 0.287,
+   "p_deplasman": 0.5451,
+   "xg_ev": 0.74,
+   "xg_deplasman": 1.51,
+   "olasi_skor": "0-1",
+   "en_olasi_skor": "0-1",
+   "piyasa": null,
+   "golge": null,
+   "kayit": "2026-12-22T00:48+03:00"
+  },
+  "E0|2026-12-30|Coventry|Brentford": {
+   "lig": "Premier League",
+   "lig_kodu": "E0",
+   "tarih": "2026-12-30",
+   "saat": "22:30",
+   "ev": "Coventry",
+   "deplasman": "Brentford",
+   "p_ev": 0.1224,
+   "p_beraberlik": 0.1849,
+   "p_deplasman": 0.6926,
+   "xg_ev": 1.0,
+   "xg_deplasman": 2.51,
+   "olasi_skor": "0-2",
+   "en_olasi_skor": "0-2",
+   "piyasa": null,
+   "golge": null,
+   "kayit": "2026-12-22T00:48+03:00"
+  },
+  "E0|2026-12-30|Newcastle|Nott'm Forest": {
+   "lig": "Premier League",
+   "lig_kodu": "E0",
+   "tarih": "2026-12-30",
+   "saat": "22:30",
+   "ev": "Newcastle",
+   "deplasman": "Nott'm Forest",
+   "p_ev": 0.4272,
+   "p_beraberlik": 0.3002,
+   "p_deplasman": 0.2726,
+   "xg_ev": 1.38,
+   "xg_deplasman": 1.04,
+   "olasi_skor": "1-0",
+   "en_olasi_skor": "1-1",
+   "piyasa": null,
+   "golge": null,
+   "kayit": "2026-12-22T00:48+03:00"
+  },
+  "E0|2026-12-30|Man United|Sunderland": {
+   "lig": "Premier League",
+   "lig_kodu": "E0",
+   "tarih": "2026-12-30",
+   "saat": "22:30",
+   "ev": "Man United",
+   "deplasman": "Sunderland",
+   "p_ev": 0.467,
+   "p_beraberlik": 0.2788,
+   "p_deplasman": 0.2542,
+   "xg_ev": 1.58,
+   "xg_deplasman": 1.1,
+   "olasi_skor": "1-0",
+   "en_olasi_skor": "1-1",
+   "piyasa": null,
+   "golge": null,
+   "kayit": "2026-12-22T00:48+03:00"
+  },
+  "E0|2026-12-30|Crystal Palace|Bournemouth": {
+   "lig": "Premier League",
+   "lig_kodu": "E0",
+   "tarih": "2026-12-30",
+   "saat": "22:30",
+   "ev": "Crystal Palace",
+   "deplasman": "Bournemouth",
+   "p_ev": 0.2689,
+   "p_beraberlik": 0.2391,
+   "p_deplasman": 0.492,
+   "xg_ev": 1.44,
+   "xg_deplasman": 1.97,
+   "olasi_skor": "1-2",
+   "en_olasi_skor": "1-1",
+   "piyasa": null,
+   "golge": null,
+   "kayit": "2026-12-22T00:48+03:00"
+  },
+  "E0|2026-12-30|Aston Villa|Liverpool": {
+   "lig": "Premier League",
+   "lig_kodu": "E0",
+   "tarih": "2026-12-30",
+   "saat": "23:15",
+   "ev": "Aston Villa",
+   "deplasman": "Liverpool",
+   "p_ev": 0.3864,
+   "p_beraberlik": 0.2643,
+   "p_deplasman": 0.3492,
+   "xg_ev": 1.58,
+   "xg_deplasman": 1.48,
+   "olasi_skor": "2-1",
+   "en_olasi_skor": "1-1",
+   "piyasa": null,
+   "golge": null,
+   "kayit": "2026-12-22T00:48+03:00"
+  },
+  "E0|2026-12-30|Ipswich|Chelsea": {
+   "lig": "Premier League",
+   "lig_kodu": "E0",
+   "tarih": "2026-12-30",
+   "saat": "23:15",
+   "ev": "Ipswich",
+   "deplasman": "Chelsea",
+   "p_ev": 0.2094,
+   "p_beraberlik": 0.2049,
+   "p_deplasman": 0.5857,
+   "xg_ev": 1.44,
+   "xg_deplasman": 2.43,
+   "olasi_skor": "1-2",
+   "en_olasi_skor": "1-2",
+   "piyasa": null,
+   "golge": null,
+   "kayit": "2026-12-22T00:48+03:00"
   }
  }
 }
