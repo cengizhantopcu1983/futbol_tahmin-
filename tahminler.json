@@ -1,5 +1,5 @@
 {
-  "olusturulma": "2026-12-23T22:41+03:00",
+  "olusturulma": "2026-12-24T14:53+03:00",
   "model": "dixon-coles-v1",
   "maclar": [
     {
@@ -5401,6 +5401,274 @@
         "uygulandi": false,
         "girilen": null
       }
+    },
+    {
+      "lig": "Premier League",
+      "lig_kodu": "E0",
+      "tarih": "2027-01-01",
+      "saat": "23:00",
+      "ev": "Leeds",
+      "deplasman": "Everton",
+      "p_ev": 0.5229,
+      "p_beraberlik": 0.2953,
+      "p_deplasman": 0.1819,
+      "xg_ev": 1.47,
+      "xg_deplasman": 0.76,
+      "ust_2_5": 0.3842,
+      "kg_var": 0.4224,
+      "olasi_skorlar": [
+        {
+          "skor": "1-0",
+          "p": 0.1433
+        },
+        {
+          "skor": "1-1",
+          "p": 0.1338
+        },
+        {
+          "skor": "0-0",
+          "p": 0.1236
+        },
+        {
+          "skor": "2-0",
+          "p": 0.1149
+        },
+        {
+          "skor": "2-1",
+          "p": 0.087
+        }
+      ],
+      "tutarli_skor": {
+        "sonuc": "1",
+        "skor": "1-0",
+        "p": 0.1433
+      },
+      "form_ev": "G M G B G",
+      "form_deplasman": "B M B M M",
+      "elo_ev": 1538,
+      "elo_deplasman": 1463,
+      "piyasa": null,
+      "skor_matrisi": [
+        [
+          0.1236,
+          0.0684,
+          0.0317,
+          0.0082,
+          0.0016,
+          0.0003
+        ],
+        [
+          0.1433,
+          0.1338,
+          0.0457,
+          0.0118,
+          0.0023,
+          0.0004
+        ],
+        [
+          0.1149,
+          0.087,
+          0.0333,
+          0.0086,
+          0.0017,
+          0.0003
+        ],
+        [
+          0.0564,
+          0.0427,
+          0.0163,
+          0.0042,
+          0.0008,
+          0.0001
+        ],
+        [
+          0.0209,
+          0.0159,
+          0.0061,
+          0.0016,
+          0.0003,
+          0.0
+        ],
+        [
+          0.0063,
+          0.0048,
+          0.0018,
+          0.0005,
+          0.0001,
+          0.0
+        ]
+      ],
+      "az_veri": [],
+      "ilk_yari": {
+        "p_ev": 0.3691,
+        "p_beraberlik": 0.4681,
+        "p_deplasman": 0.1627,
+        "xg_ev": 0.65,
+        "xg_deplasman": 0.34,
+        "ust_0_5": 0.627,
+        "ust_1_5": 0.2591,
+        "ilk_yari_gol_payi": 0.441
+      },
+      "iy_ms": [
+        {
+          "kod": "1/1",
+          "p": 0.3138
+        },
+        {
+          "kod": "X/X",
+          "p": 0.2026
+        },
+        {
+          "kod": "X/1",
+          "p": 0.1886
+        },
+        {
+          "kod": "2/2",
+          "p": 0.096
+        },
+        {
+          "kod": "X/2",
+          "p": 0.077
+        },
+        {
+          "kod": "1/X",
+          "p": 0.0464
+        },
+        {
+          "kod": "2/X",
+          "p": 0.0464
+        },
+        {
+          "kod": "2/1",
+          "p": 0.0204
+        },
+        {
+          "kod": "1/2",
+          "p": 0.0089
+        }
+      ],
+      "gol_dakika": {
+        "araliklar": [
+          {
+            "aralik": "0-15",
+            "p_gol": 0.2443
+          },
+          {
+            "aralik": "16-30",
+            "p_gol": 0.2775
+          },
+          {
+            "aralik": "31-45+",
+            "p_gol": 0.3168
+          },
+          {
+            "aralik": "46-60",
+            "p_gol": 0.3004
+          },
+          {
+            "aralik": "61-75",
+            "p_gol": 0.3158
+          },
+          {
+            "aralik": "76-90+",
+            "p_gol": 0.4016
+          }
+        ],
+        "ilk_gol_30_once": 0.454,
+        "golsuz": 0.1236,
+        "ilk_golu_ev": 0.5778,
+        "ilk_golu_deplasman": 0.2986
+      },
+      "istatistikler": {
+        "sari_kart": {
+          "ev": 1.37,
+          "deplasman": 2.04,
+          "toplam": 3.41,
+          "cizgiler": [
+            {
+              "cizgi": 3.5,
+              "ust": 0.443
+            },
+            {
+              "cizgi": 4.5,
+              "ust": 0.2569
+            },
+            {
+              "cizgi": 5.5,
+              "ust": 0.1302
+            }
+          ]
+        },
+        "korner": {
+          "ev": 5.25,
+          "deplasman": 3.89,
+          "toplam": 9.13,
+          "cizgiler": [
+            {
+              "cizgi": 8.5,
+              "ust": 0.5617
+            },
+            {
+              "cizgi": 9.5,
+              "ust": 0.4303
+            },
+            {
+              "cizgi": 10.5,
+              "ust": 0.3103
+            }
+          ]
+        },
+        "sut": {
+          "ev": 16.44,
+          "deplasman": 9.72,
+          "toplam": 26.16
+        },
+        "isabetli_sut": {
+          "ev": 4.38,
+          "deplasman": 3.43,
+          "toplam": 7.81
+        },
+        "kirmizi_kart": {
+          "ev": 0.06,
+          "deplasman": 0.09,
+          "toplam": 0.16,
+          "p_en_az_bir": 0.1448,
+          "dusuk_guven": true
+        }
+      },
+      "yorgunluk": {
+        "ev_dinlenme": 3,
+        "dep_dinlenme": 3,
+        "ev_avrupa": false,
+        "dep_avrupa": false,
+        "ev_yorgun": true,
+        "dep_yorgun": true,
+        "etki_uygulandi": false
+      },
+      "xg_modeli": null,
+      "eslesme": {
+        "mac": 1,
+        "ev_gol": 1,
+        "dep_gol": 0,
+        "beklenen_ev": 1.47,
+        "beklenen_dep": 0.76,
+        "carpan_ev": 0.954,
+        "carpan_dep": 0.857,
+        "son": [
+          {
+            "tarih": "2025-08-18",
+            "skor": "1-0"
+          }
+        ],
+        "uygulandi": false
+      },
+      "topla_oynama_farki": null,
+      "kadro": {
+        "lam": 1.4745,
+        "mu": 0.7619,
+        "uygulandi": false,
+        "girilen": null
+      }
     }
   ],
   "kadro_ligler": {
@@ -5550,7 +5818,7 @@
           {
             "id": "37568815",
             "ad": "Myles Lewis-Skelly",
-            "mevki": "M",
+            "mevki": "D",
             "no": 49,
             "onem": 0.188
           },
@@ -5664,7 +5932,7 @@
           {
             "id": "37747533",
             "ad": "Alysson",
-            "mevki": "F",
+            "mevki": "M",
             "no": 47,
             "onem": 0.641
           },
@@ -5706,7 +5974,7 @@
           {
             "id": "37726575",
             "ad": "Ibrahim Mbaye",
-            "mevki": "M",
+            "mevki": "F",
             "no": 19,
             "onem": 0.31
           },
@@ -5883,7 +6151,7 @@
           {
             "id": "37679567",
             "ad": "Rayan",
-            "mevki": "M",
+            "mevki": "F",
             "no": 37,
             "onem": 0.853
           },
@@ -5925,7 +6193,7 @@
           {
             "id": "14004542",
             "ad": "Amine Adli",
-            "mevki": "F",
+            "mevki": "M",
             "no": 21,
             "onem": 0.207
           },
@@ -6060,7 +6328,7 @@
           {
             "id": "36633",
             "ad": "Vitaly Janelt",
-            "mevki": "D",
+            "mevki": "M",
             "no": 27,
             "onem": 0.88
           },
@@ -6397,7 +6665,7 @@
           },
           {
             "id": "581004",
-            "ad": "T. McGill",
+            "ad": "Thomas McGill",
             "mevki": "G",
             "no": 38,
             "onem": 0.0
@@ -6439,7 +6707,7 @@
           },
           {
             "id": "37253456",
-            "ad": "E. Ferguson",
+            "ad": "Evan Ferguson",
             "mevki": "F",
             "no": null,
             "onem": 0.0
@@ -6490,7 +6758,7 @@
           },
           {
             "id": "37261500",
-            "ad": "M. Caicedo",
+            "ad": "Moisés Caicedo",
             "mevki": "M",
             "no": 25,
             "onem": 0.906
@@ -6547,7 +6815,7 @@
           {
             "id": "37701999",
             "ad": "Estêvão",
-            "mevki": "F",
+            "mevki": "M",
             "no": 41,
             "onem": 0.392
           },
@@ -6724,14 +6992,14 @@
           {
             "id": "30979492",
             "ad": "Tatsuhiro Sakamoto",
-            "mevki": "F",
+            "mevki": "M",
             "no": 7,
             "onem": 0.859
           },
           {
             "id": "37652995",
             "ad": "Stephen Mfuni",
-            "mevki": "D",
+            "mevki": "M",
             "no": 12,
             "onem": 0.833
           },
@@ -6752,7 +7020,7 @@
           {
             "id": "10496",
             "ad": "Jay Dasilva",
-            "mevki": "M",
+            "mevki": "D",
             "no": 3,
             "onem": 0.622
           },
@@ -6780,7 +7048,7 @@
           {
             "id": "37762150",
             "ad": "Caleb Yirenkyi",
-            "mevki": "M",
+            "mevki": "F",
             "no": 8,
             "onem": 0.41
           },
@@ -6922,7 +7190,7 @@
           {
             "id": "310131",
             "ad": "Daichi Kamada",
-            "mevki": "F",
+            "mevki": "M",
             "no": 18,
             "onem": 0.968
           },
@@ -6971,14 +7239,14 @@
           {
             "id": "537595",
             "ad": "Óscar Mingueza",
-            "mevki": "D",
+            "mevki": "M",
             "no": 30,
             "onem": 0.522
           },
           {
             "id": "37595860",
             "ad": "Anan Khalaili",
-            "mevki": "M",
+            "mevki": "D",
             "no": 25,
             "onem": 0.484
           },
@@ -6992,7 +7260,7 @@
           {
             "id": "186766",
             "ad": "Jefferson Lerma",
-            "mevki": "M",
+            "mevki": "D",
             "no": 8,
             "onem": 0.429
           },
@@ -7013,7 +7281,7 @@
           {
             "id": "37563833",
             "ad": "Darío Osorio",
-            "mevki": "M",
+            "mevki": "F",
             "no": 24,
             "onem": 0.311
           },
@@ -7041,7 +7309,7 @@
           {
             "id": "21782219",
             "ad": "Evann Guessand",
-            "mevki": "M",
+            "mevki": "F",
             "no": 29,
             "onem": 0.114
           },
@@ -7065,6 +7333,13 @@
             "mevki": "F",
             "no": 12,
             "onem": 0.009
+          },
+          {
+            "id": "37947538",
+            "ad": "Lucca Benetton",
+            "mevki": "G",
+            "no": 81,
+            "onem": 0.0
           },
           {
             "id": "9278",
@@ -7197,7 +7472,7 @@
           {
             "id": "37592037",
             "ad": "Tyrique George",
-            "mevki": "F",
+            "mevki": "M",
             "no": 19,
             "onem": 0.544
           },
@@ -7346,14 +7621,14 @@
           {
             "id": "581067",
             "ad": "Antonee Robinson",
-            "mevki": "D",
+            "mevki": "M",
             "no": 33,
             "onem": 0.806
           },
           {
             "id": "1881",
             "ad": "Alex Iwobi",
-            "mevki": "M",
+            "mevki": "F",
             "no": 17,
             "onem": 0.793
           },
@@ -7374,7 +7649,7 @@
           {
             "id": "62337",
             "ad": "Timothy Castagne",
-            "mevki": "D",
+            "mevki": "M",
             "no": 21,
             "onem": 0.57
           },
@@ -7423,14 +7698,14 @@
           {
             "id": "37430894",
             "ad": "Kevin",
-            "mevki": "M",
+            "mevki": "F",
             "no": 11,
             "onem": 0.179
           },
           {
             "id": "2285",
             "ad": "Tom Cairney",
-            "mevki": "M",
+            "mevki": "F",
             "no": 10,
             "onem": 0.177
           },
@@ -7565,7 +7840,7 @@
           {
             "id": "37555035",
             "ad": "Mohamed Belloumi",
-            "mevki": "M",
+            "mevki": "F",
             "no": 10,
             "onem": 0.727
           },
@@ -7875,7 +8150,7 @@
           {
             "id": "33186827",
             "ad": "Jaden Philogene",
-            "mevki": "M",
+            "mevki": "F",
             "no": 11,
             "onem": 0.286
           },
@@ -8059,7 +8334,7 @@
           {
             "id": "2178735",
             "ad": "Anton Stach",
-            "mevki": "F",
+            "mevki": "M",
             "no": 18,
             "onem": 0.291
           },
@@ -8257,14 +8532,14 @@
           {
             "id": "37595819",
             "ad": "Víctor Muñoz",
-            "mevki": "F",
+            "mevki": "M",
             "no": 23,
             "onem": 0.43
           },
           {
             "id": "37721333",
             "ad": "Rio Ngumoha",
-            "mevki": "M",
+            "mevki": "F",
             "no": 73,
             "onem": 0.36
           },
@@ -8476,7 +8751,7 @@
           {
             "id": "21781428",
             "ad": "Matheus Nunes",
-            "mevki": "D",
+            "mevki": "M",
             "no": 27,
             "onem": 0.542
           },
@@ -8639,7 +8914,7 @@
           {
             "id": "529689",
             "ad": "Bryan Mbeumo",
-            "mevki": "F",
+            "mevki": "M",
             "no": 19,
             "onem": 0.788
           },
@@ -8674,7 +8949,7 @@
           {
             "id": "37317015",
             "ad": "Amad Diallo",
-            "mevki": "M",
+            "mevki": "F",
             "no": 16,
             "onem": 0.467
           },
@@ -8709,7 +8984,7 @@
           {
             "id": "37653176",
             "ad": "Patrick Dorgu",
-            "mevki": "M",
+            "mevki": "D",
             "no": 13,
             "onem": 0.33
           },
@@ -8791,6 +9066,13 @@
             "onem": 0.0
           },
           {
+            "id": "37676809",
+            "ad": "Reece Munro",
+            "mevki": "D",
+            "no": 55,
+            "onem": 0.0
+          },
+          {
             "id": "37675777",
             "ad": "Harry Amass",
             "mevki": "D",
@@ -8865,7 +9147,7 @@
           {
             "id": "37581796",
             "ad": "Lewis Miley",
-            "mevki": "M",
+            "mevki": "D",
             "no": 67,
             "onem": 0.732
           },
@@ -8914,7 +9196,7 @@
           {
             "id": "28912805",
             "ad": "Anthony Elanga",
-            "mevki": "M",
+            "mevki": "F",
             "no": 19,
             "onem": 0.451
           },
@@ -9105,7 +9387,7 @@
           {
             "id": "11720838",
             "ad": "Neco Williams",
-            "mevki": "M",
+            "mevki": "D",
             "no": 3,
             "onem": 0.857
           },
@@ -9168,7 +9450,7 @@
           {
             "id": "23707367",
             "ad": "Luca Netz",
-            "mevki": "D",
+            "mevki": "M",
             "no": 25,
             "onem": 0.171
           },
@@ -9254,7 +9536,7 @@
           {
             "id": "163108",
             "ad": "Reinildo Mandava",
-            "mevki": "D",
+            "mevki": "M",
             "no": 17,
             "onem": 1.0
           },
@@ -9268,7 +9550,7 @@
           {
             "id": "5999",
             "ad": "Luke O'Nien",
-            "mevki": "M",
+            "mevki": "D",
             "no": 13,
             "onem": 0.934
           },
@@ -9331,7 +9613,7 @@
           {
             "id": "37567350",
             "ad": "Nilson Angulo",
-            "mevki": "M",
+            "mevki": "F",
             "no": 10,
             "onem": 0.417
           },
@@ -9441,6 +9723,13 @@
             "onem": 0.0
           },
           {
+            "id": "37625184",
+            "ad": "Jack Whittaker",
+            "mevki": "M",
+            "no": 40,
+            "onem": 0.0
+          },
+          {
             "id": "37342615",
             "ad": "Abdoullah Ba",
             "mevki": "M",
@@ -9480,7 +9769,7 @@
           {
             "id": "5640849",
             "ad": "Mohammed Kudus",
-            "mevki": "F",
+            "mevki": "M",
             "no": 20,
             "onem": 0.921
           },
@@ -9522,7 +9811,7 @@
           {
             "id": "37581741",
             "ad": "Archie Gray",
-            "mevki": "D",
+            "mevki": "M",
             "no": 14,
             "onem": 0.641
           },
