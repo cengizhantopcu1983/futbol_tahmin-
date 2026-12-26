@@ -2298,15 +2298,15 @@ sm_id,Date,Team,Side,player_id,player,pos,status,minutes
 19722144,2026-10-10,Sunderland,home,1887,Granit Xhaka,M,XI,90.0
 19722144,2026-10-10,Sunderland,home,37781519,Jocelin Ta Bi,F,SUB,17.0
 19722144,2026-10-10,Sunderland,home,37590635,Malick Fofana,F,SUB,56.0
-19722144,2026-10-10,Sunderland,home,37761771,Juan Riquelme Angulo Caiced,F,SUB,9.0
+19722144,2026-10-10,Sunderland,home,37761771,Juan Riquelme Angulo Caicedo,F,SUB,9.0
 19722144,2026-10-10,Brighton & Hove Albion,away,37257596,Bart Verbruggen,G,XI,90.0
 19722144,2026-10-10,Brighton & Hove Albion,away,37530791,Jaouen Hadjam,D,SUB,2.0
 19722144,2026-10-10,Brighton & Hove Albion,away,29478,Pascal Struijk,D,XI,57.0
-19722144,2026-10-10,Brighton & Hove Albion,away,2461,Ivaylo Ivanov,D,SUB,30.0
+19722144,2026-10-10,Brighton & Hove Albion,away,2461,Lewis Dunk,D,SUB,30.0
 19722144,2026-10-10,Brighton & Hove Albion,away,21782390,Georginio Rutter,F,SUB,2.0
 19722144,2026-10-10,Brighton & Hove Albion,away,37569765,Promise David,F,SUB,
 19722144,2026-10-10,Brighton & Hove Albion,away,31504,Pascal Groß,M,XI,90.0
-19722144,2026-10-10,Brighton & Hove Albion,away,37656783,José María Andrés Baixauli,M,XI,90.0
+19722144,2026-10-10,Brighton & Hove Albion,away,37656783,Chema Andrés,M,XI,90.0
 19722144,2026-10-10,Brighton & Hove Albion,away,37549513,Ibrahim Osman,F,SUB,
 19722144,2026-10-10,Brighton & Hove Albion,away,37664293,Charalampos Kostoulas,F,XI,60.0
 19722144,2026-10-10,Brighton & Hove Albion,away,19606968,Costinha,D,SUB,22.0
@@ -2321,13 +2321,15 @@ sm_id,Date,Team,Side,player_id,player,pos,status,minutes
 19722144,2026-10-10,Brighton & Hove Albion,away,37657587,Luka Vuskovic,D,XI,90.0
 19722144,2026-10-10,Brighton & Hove Albion,away,37601748,,,OUT,0.0
 19722144,2026-10-10,Brighton & Hove Albion,away,37253456,,,OUT,0.0
+19722144,2026-10-10,Brighton & Hove Albion,away,21437534,,,OUT,0.0
 19722144,2026-10-10,Brighton & Hove Albion,away,24082563,,,OUT,0.0
 19722144,2026-10-10,Sunderland,home,37581992,,,OUT,0.0
-19722144,2026-10-10,Sunderland,home,37259208,,,OUT,0.0
 19722144,2026-10-10,Sunderland,home,7330507,,,OUT,0.0
 19722144,2026-10-10,Brighton & Hove Albion,away,37655226,,,OUT,0.0
 19722144,2026-10-10,Brighton & Hove Albion,away,37974187,,,OUT,0.0
 19722144,2026-10-10,Brighton & Hove Albion,away,26715260,,,OUT,0.0
+19722144,2026-10-10,Sunderland,home,12433171,,,OUT,0.0
+19722144,2026-10-10,Sunderland,home,37259208,,,OUT,0.0
 19722147,2026-10-10,Fulham,away,31342,Bernd Leno,G,XI,90.0
 19722147,2026-10-10,Fulham,away,25400,Kenny Tete,D,XI,90.0
 19722147,2026-10-10,Fulham,away,540027,Calvin Bassey,D,XI,90.0

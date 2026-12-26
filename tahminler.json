@@ -1,5 +1,5 @@
 {
-  "olusturulma": "2026-12-25T22:26+03:00",
+  "olusturulma": "2026-12-26T14:14+03:00",
   "model": "dixon-coles-v1",
   "maclar": [
     {
@@ -10225,6 +10225,3416 @@
         "uygulandi": false,
         "girilen": null
       }
+    },
+    {
+      "lig": "Serie A",
+      "lig_kodu": "I1",
+      "tarih": "2027-01-03",
+      "saat": "14:30",
+      "ev": "Inter",
+      "deplasman": "Sassuolo",
+      "p_ev": 0.7793,
+      "p_beraberlik": 0.1304,
+      "p_deplasman": 0.0904,
+      "xg_ev": 2.95,
+      "xg_deplasman": 0.95,
+      "ust_2_5": 0.7464,
+      "kg_var": 0.5794,
+      "olasi_skorlar": [
+        {
+          "skor": "2-0",
+          "p": 0.0884
+        },
+        {
+          "skor": "3-0",
+          "p": 0.0869
+        },
+        {
+          "skor": "2-1",
+          "p": 0.0836
+        },
+        {
+          "skor": "3-1",
+          "p": 0.0823
+        },
+        {
+          "skor": "4-0",
+          "p": 0.0641
+        }
+      ],
+      "tutarli_skor": {
+        "sonuc": "1",
+        "skor": "2-0",
+        "p": 0.0884
+      },
+      "form_ev": "B G B B G",
+      "form_deplasman": "M B M G G",
+      "elo_ev": 1689,
+      "elo_deplasman": 1424,
+      "piyasa": null,
+      "skor_matrisi": [
+        [
+          0.0198,
+          0.0197,
+          0.0091,
+          0.0029,
+          0.0007,
+          0.0001
+        ],
+        [
+          0.0604,
+          0.0562,
+          0.0268,
+          0.0085,
+          0.002,
+          0.0004
+        ],
+        [
+          0.0884,
+          0.0836,
+          0.0396,
+          0.0125,
+          0.003,
+          0.0006
+        ],
+        [
+          0.0869,
+          0.0823,
+          0.0389,
+          0.0123,
+          0.0029,
+          0.0006
+        ],
+        [
+          0.0641,
+          0.0607,
+          0.0287,
+          0.0091,
+          0.0021,
+          0.0004
+        ],
+        [
+          0.0379,
+          0.0358,
+          0.017,
+          0.0053,
+          0.0013,
+          0.0002
+        ]
+      ],
+      "az_veri": [],
+      "ilk_yari": {
+        "p_ev": 0.5903,
+        "p_beraberlik": 0.2912,
+        "p_deplasman": 0.1185,
+        "xg_ev": 1.3,
+        "xg_deplasman": 0.42,
+        "ust_0_5": 0.8199,
+        "ust_1_5": 0.5112,
+        "ilk_yari_gol_payi": 0.44
+      },
+      "iy_ms": [
+        {
+          "kod": "1/1",
+          "p": 0.5508
+        },
+        {
+          "kod": "X/1",
+          "p": 0.1894
+        },
+        {
+          "kod": "X/X",
+          "p": 0.0681
+        },
+        {
+          "kod": "2/2",
+          "p": 0.0483
+        },
+        {
+          "kod": "2/1",
+          "p": 0.0391
+        },
+        {
+          "kod": "X/2",
+          "p": 0.0337
+        },
+        {
+          "kod": "1/X",
+          "p": 0.0311
+        },
+        {
+          "kod": "2/X",
+          "p": 0.0311
+        },
+        {
+          "kod": "1/2",
+          "p": 0.0084
+        }
+      ],
+      "gol_dakika": {
+        "araliklar": [
+          {
+            "aralik": "0-15",
+            "p_gol": 0.3855
+          },
+          {
+            "aralik": "16-30",
+            "p_gol": 0.4316
+          },
+          {
+            "aralik": "31-45+",
+            "p_gol": 0.4844
+          },
+          {
+            "aralik": "46-60",
+            "p_gol": 0.4641
+          },
+          {
+            "aralik": "61-75",
+            "p_gol": 0.4846
+          },
+          {
+            "aralik": "76-90+",
+            "p_gol": 0.5921
+          }
+        ],
+        "ilk_gol_30_once": 0.6507,
+        "golsuz": 0.0198,
+        "ilk_golu_ev": 0.7422,
+        "ilk_golu_deplasman": 0.238
+      },
+      "istatistikler": {
+        "sari_kart": {
+          "ev": 1.59,
+          "deplasman": 1.8,
+          "toplam": 3.38,
+          "cizgiler": [
+            {
+              "cizgi": 3.5,
+              "ust": 0.4376
+            },
+            {
+              "cizgi": 4.5,
+              "ust": 0.2524
+            },
+            {
+              "cizgi": 5.5,
+              "ust": 0.1271
+            }
+          ]
+        },
+        "korner": {
+          "ev": 7.48,
+          "deplasman": 2.83,
+          "toplam": 10.3,
+          "cizgiler": [
+            {
+              "cizgi": 8.5,
+              "ust": 0.6843
+            },
+            {
+              "cizgi": 9.5,
+              "ust": 0.569
+            },
+            {
+              "cizgi": 10.5,
+              "ust": 0.4522
+            }
+          ]
+        },
+        "sut": {
+          "ev": 22.23,
+          "deplasman": 8.86,
+          "toplam": 31.09
+        },
+        "isabetli_sut": {
+          "ev": 8.06,
+          "deplasman": 3.08,
+          "toplam": 11.14
+        },
+        "kirmizi_kart": {
+          "ev": 0.07,
+          "deplasman": 0.09,
+          "toplam": 0.16,
+          "p_en_az_bir": 0.1401,
+          "dusuk_guven": true
+        }
+      },
+      "yorgunluk": {
+        "ev_dinlenme": 16,
+        "dep_dinlenme": 15,
+        "ev_avrupa": false,
+        "dep_avrupa": false,
+        "ev_yorgun": false,
+        "dep_yorgun": false,
+        "etki_uygulandi": false
+      },
+      "xg_modeli": {
+        "p_ev": 0.8404,
+        "p_beraberlik": 0.0986,
+        "p_deplasman": 0.0609,
+        "xg_ev": 3.43,
+        "xg_deplasman": 0.91,
+        "mac_sayisi": 146,
+        "agirlik": 0.5,
+        "bitiricilik": {
+          "ev": {
+            "mac": 8,
+            "gol": 26,
+            "xg": 18.8,
+            "yenilen": 10,
+            "xga": 6.8,
+            "atak_oran": 1.383,
+            "savunma_oran": 1.471,
+            "atak_carpan": 1.122,
+            "savunma_carpan": 1.068
+          },
+          "dep": {
+            "mac": 8,
+            "gol": 8,
+            "xg": 10.8,
+            "yenilen": 17,
+            "xga": 13.28,
+            "atak_oran": 0.741,
+            "savunma_oran": 1.28,
+            "atak_carpan": 0.945,
+            "savunma_carpan": 1.07
+          },
+          "carpan_ev": 1.201,
+          "carpan_dep": 1.009
+        }
+      },
+      "eslesme": {
+        "mac": 2,
+        "ev_gol": 3,
+        "dep_gol": 3,
+        "beklenen_ev": 5.9,
+        "beklenen_dep": 1.89,
+        "carpan_ev": 0.877,
+        "carpan_dep": 1.146,
+        "son": [
+          {
+            "tarih": "2023-09-27",
+            "skor": "1-2"
+          },
+          {
+            "tarih": "2025-09-21",
+            "skor": "2-1"
+          }
+        ],
+        "uygulandi": false
+      },
+      "topla_oynama_farki": 1.05,
+      "kadro": {
+        "lam": 2.9511,
+        "mu": 0.9464,
+        "uygulandi": false,
+        "girilen": null
+      }
+    },
+    {
+      "lig": "La Liga",
+      "lig_kodu": "SP1",
+      "tarih": "2027-01-03",
+      "saat": "16:00",
+      "ev": "Villarreal",
+      "deplasman": "Sevilla",
+      "p_ev": 0.5655,
+      "p_beraberlik": 0.2371,
+      "p_deplasman": 0.1974,
+      "xg_ev": 1.88,
+      "xg_deplasman": 1.03,
+      "ust_2_5": 0.5553,
+      "kg_var": 0.5508,
+      "olasi_skorlar": [
+        {
+          "skor": "1-1",
+          "p": 0.1123
+        },
+        {
+          "skor": "2-1",
+          "p": 0.0991
+        },
+        {
+          "skor": "2-0",
+          "p": 0.0964
+        },
+        {
+          "skor": "1-0",
+          "p": 0.096
+        },
+        {
+          "skor": "3-1",
+          "p": 0.062
+        }
+      ],
+      "tutarli_skor": {
+        "sonuc": "1",
+        "skor": "2-1",
+        "p": 0.0991
+      },
+      "form_ev": "M G G G G",
+      "form_deplasman": "B G G B G",
+      "elo_ev": 1573,
+      "elo_deplasman": 1501,
+      "piyasa": null,
+      "skor_matrisi": [
+        [
+          0.0614,
+          0.0496,
+          0.0289,
+          0.0099,
+          0.0025,
+          0.0005
+        ],
+        [
+          0.096,
+          0.1123,
+          0.0543,
+          0.0186,
+          0.0048,
+          0.001
+        ],
+        [
+          0.0964,
+          0.0991,
+          0.051,
+          0.0175,
+          0.0045,
+          0.0009
+        ],
+        [
+          0.0603,
+          0.062,
+          0.0319,
+          0.0109,
+          0.0028,
+          0.0006
+        ],
+        [
+          0.0283,
+          0.0291,
+          0.015,
+          0.0051,
+          0.0013,
+          0.0003
+        ],
+        [
+          0.0106,
+          0.0109,
+          0.0056,
+          0.0019,
+          0.0005,
+          0.0001
+        ]
+      ],
+      "az_veri": [],
+      "ilk_yari": {
+        "p_ev": 0.4132,
+        "p_beraberlik": 0.4004,
+        "p_deplasman": 0.1864,
+        "xg_ev": 0.81,
+        "xg_deplasman": 0.44,
+        "ust_0_5": 0.715,
+        "ust_1_5": 0.3572,
+        "ilk_yari_gol_payi": 0.432
+      },
+      "iy_ms": [
+        {
+          "kod": "1/1",
+          "p": 0.3506
+        },
+        {
+          "kod": "X/1",
+          "p": 0.1841
+        },
+        {
+          "kod": "X/X",
+          "p": 0.1396
+        },
+        {
+          "kod": "2/2",
+          "p": 0.1068
+        },
+        {
+          "kod": "X/2",
+          "p": 0.0767
+        },
+        {
+          "kod": "1/X",
+          "p": 0.0487
+        },
+        {
+          "kod": "2/X",
+          "p": 0.0487
+        },
+        {
+          "kod": "2/1",
+          "p": 0.0308
+        },
+        {
+          "kod": "1/2",
+          "p": 0.0139
+        }
+      ],
+      "gol_dakika": {
+        "araliklar": [
+          {
+            "aralik": "0-15",
+            "p_gol": 0.3
+          },
+          {
+            "aralik": "16-30",
+            "p_gol": 0.3388
+          },
+          {
+            "aralik": "31-45+",
+            "p_gol": 0.3843
+          },
+          {
+            "aralik": "46-60",
+            "p_gol": 0.3759
+          },
+          {
+            "aralik": "61-75",
+            "p_gol": 0.394
+          },
+          {
+            "aralik": "76-90+",
+            "p_gol": 0.4922
+          }
+        ],
+        "ilk_gol_30_once": 0.5371,
+        "golsuz": 0.0614,
+        "ilk_golu_ev": 0.6064,
+        "ilk_golu_deplasman": 0.3322
+      },
+      "istatistikler": {
+        "sari_kart": {
+          "ev": 2.23,
+          "deplasman": 2.88,
+          "toplam": 5.11,
+          "cizgiler": [
+            {
+              "cizgi": 3.5,
+              "ust": 0.7506
+            },
+            {
+              "cizgi": 4.5,
+              "ust": 0.5793
+            },
+            {
+              "cizgi": 5.5,
+              "ust": 0.4041
+            }
+          ]
+        },
+        "korner": {
+          "ev": 4.8,
+          "deplasman": 3.73,
+          "toplam": 8.54,
+          "cizgiler": [
+            {
+              "cizgi": 8.5,
+              "ust": 0.4776
+            },
+            {
+              "cizgi": 9.5,
+              "ust": 0.355
+            },
+            {
+              "cizgi": 10.5,
+              "ust": 0.2497
+            }
+          ]
+        },
+        "sut": {
+          "ev": 13.34,
+          "deplasman": 10.89,
+          "toplam": 24.23
+        },
+        "isabetli_sut": {
+          "ev": 5.13,
+          "deplasman": 3.39,
+          "toplam": 8.52
+        },
+        "kirmizi_kart": {
+          "ev": 0.13,
+          "deplasman": 0.14,
+          "toplam": 0.27,
+          "p_en_az_bir": 0.233,
+          "dusuk_guven": true
+        }
+      },
+      "yorgunluk": {
+        "ev_dinlenme": 15,
+        "dep_dinlenme": 15,
+        "ev_avrupa": false,
+        "dep_avrupa": false,
+        "ev_yorgun": false,
+        "dep_yorgun": false,
+        "etki_uygulandi": false
+      },
+      "xg_modeli": null,
+      "eslesme": {
+        "mac": 3,
+        "ev_gol": 9,
+        "dep_gol": 7,
+        "beklenen_ev": 5.63,
+        "beklenen_dep": 3.08,
+        "carpan_ev": 1.199,
+        "carpan_dep": 1.423,
+        "son": [
+          {
+            "tarih": "2024-05-11",
+            "skor": "3-2"
+          },
+          {
+            "tarih": "2025-05-25",
+            "skor": "4-2"
+          },
+          {
+            "tarih": "2026-05-13",
+            "skor": "2-3"
+          }
+        ],
+        "uygulandi": false
+      },
+      "topla_oynama_farki": null,
+      "kadro": {
+        "lam": 1.8771,
+        "mu": 1.0283,
+        "uygulandi": false,
+        "girilen": null
+      }
+    },
+    {
+      "lig": "Premier League",
+      "lig_kodu": "E0",
+      "tarih": "2027-01-03",
+      "saat": "17:00",
+      "ev": "Chelsea",
+      "deplasman": "Newcastle",
+      "p_ev": 0.408,
+      "p_beraberlik": 0.2518,
+      "p_deplasman": 0.3403,
+      "xg_ev": 1.75,
+      "xg_deplasman": 1.57,
+      "ust_2_5": 0.6413,
+      "kg_var": 0.6615,
+      "olasi_skorlar": [
+        {
+          "skor": "1-1",
+          "p": 0.1109
+        },
+        {
+          "skor": "2-1",
+          "p": 0.0855
+        },
+        {
+          "skor": "1-2",
+          "p": 0.0776
+        },
+        {
+          "skor": "2-2",
+          "p": 0.067
+        },
+        {
+          "skor": "2-0",
+          "p": 0.0551
+        }
+      ],
+      "tutarli_skor": {
+        "sonuc": "1",
+        "skor": "2-1",
+        "p": 0.0855
+      },
+      "form_ev": "M G G B M",
+      "form_deplasman": "G G M G G",
+      "elo_ev": 1495,
+      "elo_deplasman": 1528,
+      "piyasa": null,
+      "skor_matrisi": [
+        [
+          0.0493,
+          0.0461,
+          0.0454,
+          0.024,
+          0.0096,
+          0.0031
+        ],
+        [
+          0.0519,
+          0.1109,
+          0.0776,
+          0.0409,
+          0.0164,
+          0.0053
+        ],
+        [
+          0.0551,
+          0.0855,
+          0.067,
+          0.0353,
+          0.0141,
+          0.0046
+        ],
+        [
+          0.032,
+          0.0497,
+          0.0389,
+          0.0205,
+          0.0082,
+          0.0026
+        ],
+        [
+          0.0141,
+          0.0219,
+          0.0171,
+          0.009,
+          0.0036,
+          0.0012
+        ],
+        [
+          0.005,
+          0.0078,
+          0.0061,
+          0.0032,
+          0.0013,
+          0.0004
+        ]
+      ],
+      "az_veri": [],
+      "ilk_yari": {
+        "p_ev": 0.3329,
+        "p_beraberlik": 0.3768,
+        "p_deplasman": 0.2903,
+        "xg_ev": 0.77,
+        "xg_deplasman": 0.69,
+        "ust_0_5": 0.7691,
+        "ust_1_5": 0.4306,
+        "ilk_yari_gol_payi": 0.441
+      },
+      "iy_ms": [
+        {
+          "kod": "1/1",
+          "p": 0.2467
+        },
+        {
+          "kod": "2/2",
+          "p": 0.2005
+        },
+        {
+          "kod": "X/X",
+          "p": 0.1321
+        },
+        {
+          "kod": "X/1",
+          "p": 0.1313
+        },
+        {
+          "kod": "X/2",
+          "p": 0.1134
+        },
+        {
+          "kod": "1/X",
+          "p": 0.0598
+        },
+        {
+          "kod": "2/X",
+          "p": 0.0598
+        },
+        {
+          "kod": "2/1",
+          "p": 0.03
+        },
+        {
+          "kod": "1/2",
+          "p": 0.0264
+        }
+      ],
+      "gol_dakika": {
+        "araliklar": [
+          {
+            "aralik": "0-15",
+            "p_gol": 0.3406
+          },
+          {
+            "aralik": "16-30",
+            "p_gol": 0.3831
+          },
+          {
+            "aralik": "31-45+",
+            "p_gol": 0.4324
+          },
+          {
+            "aralik": "46-60",
+            "p_gol": 0.412
+          },
+          {
+            "aralik": "61-75",
+            "p_gol": 0.4312
+          },
+          {
+            "aralik": "76-90+",
+            "p_gol": 0.5339
+          }
+        ],
+        "ilk_gol_30_once": 0.5932,
+        "golsuz": 0.0493,
+        "ilk_golu_ev": 0.5008,
+        "ilk_golu_deplasman": 0.4499
+      },
+      "istatistikler": {
+        "sari_kart": {
+          "ev": 2.43,
+          "deplasman": 4.41,
+          "toplam": 6.84,
+          "cizgiler": [
+            {
+              "cizgi": 3.5,
+              "ust": 0.9093
+            },
+            {
+              "cizgi": 4.5,
+              "ust": 0.8116
+            },
+            {
+              "cizgi": 5.5,
+              "ust": 0.6779
+            }
+          ]
+        },
+        "korner": {
+          "ev": 5.86,
+          "deplasman": 4.4,
+          "toplam": 10.26,
+          "cizgiler": [
+            {
+              "cizgi": 8.5,
+              "ust": 0.6951
+            },
+            {
+              "cizgi": 9.5,
+              "ust": 0.5738
+            },
+            {
+              "cizgi": 10.5,
+              "ust": 0.4493
+            }
+          ]
+        },
+        "sut": {
+          "ev": 17.32,
+          "deplasman": 9.77,
+          "toplam": 27.1
+        },
+        "isabetli_sut": {
+          "ev": 5.96,
+          "deplasman": 3.95,
+          "toplam": 9.91
+        },
+        "kirmizi_kart": {
+          "ev": 0.06,
+          "deplasman": 0.1,
+          "toplam": 0.16,
+          "p_en_az_bir": 0.1485,
+          "dusuk_guven": true
+        }
+      },
+      "yorgunluk": {
+        "ev_dinlenme": 4,
+        "dep_dinlenme": 4,
+        "ev_avrupa": false,
+        "dep_avrupa": false,
+        "ev_yorgun": true,
+        "dep_yorgun": true,
+        "etki_uygulandi": false
+      },
+      "xg_modeli": null,
+      "eslesme": {
+        "mac": 3,
+        "ev_gol": 5,
+        "dep_gol": 4,
+        "beklenen_ev": 5.25,
+        "beklenen_dep": 4.72,
+        "carpan_ev": 0.984,
+        "carpan_dep": 0.949,
+        "son": [
+          {
+            "tarih": "2024-03-11",
+            "skor": "3-2"
+          },
+          {
+            "tarih": "2024-10-27",
+            "skor": "2-1"
+          },
+          {
+            "tarih": "2026-03-14",
+            "skor": "0-1"
+          }
+        ],
+        "uygulandi": false
+      },
+      "topla_oynama_farki": null,
+      "kadro": {
+        "lam": 1.751,
+        "mu": 1.5732,
+        "uygulandi": false,
+        "girilen": null
+      }
+    },
+    {
+      "lig": "Serie A",
+      "lig_kodu": "I1",
+      "tarih": "2027-01-03",
+      "saat": "17:00",
+      "ev": "Udinese",
+      "deplasman": "Atalanta",
+      "p_ev": 0.2884,
+      "p_beraberlik": 0.2441,
+      "p_deplasman": 0.4675,
+      "xg_ev": 1.21,
+      "xg_deplasman": 1.61,
+      "ust_2_5": 0.5362,
+      "kg_var": 0.5613,
+      "olasi_skorlar": [
+        {
+          "skor": "1-1",
+          "p": 0.1151
+        },
+        {
+          "skor": "0-1",
+          "p": 0.0966
+        },
+        {
+          "skor": "1-2",
+          "p": 0.0935
+        },
+        {
+          "skor": "0-2",
+          "p": 0.0771
+        },
+        {
+          "skor": "1-0",
+          "p": 0.0729
+        }
+      ],
+      "tutarli_skor": {
+        "sonuc": "2",
+        "skor": "0-1",
+        "p": 0.0966
+      },
+      "form_ev": "B G M M G",
+      "form_deplasman": "B G B G B",
+      "elo_ev": 1424,
+      "elo_deplasman": 1535,
+      "piyasa": null,
+      "skor_matrisi": [
+        [
+          0.0585,
+          0.0966,
+          0.0771,
+          0.0414,
+          0.0167,
+          0.0054
+        ],
+        [
+          0.0729,
+          0.1151,
+          0.0935,
+          0.0502,
+          0.0202,
+          0.0065
+        ],
+        [
+          0.0436,
+          0.0703,
+          0.0567,
+          0.0304,
+          0.0123,
+          0.0039
+        ],
+        [
+          0.0176,
+          0.0284,
+          0.0229,
+          0.0123,
+          0.005,
+          0.0016
+        ],
+        [
+          0.0053,
+          0.0086,
+          0.0069,
+          0.0037,
+          0.0015,
+          0.0005
+        ],
+        [
+          0.0013,
+          0.0021,
+          0.0017,
+          0.0009,
+          0.0004,
+          0.0001
+        ]
+      ],
+      "az_veri": [],
+      "ilk_yari": {
+        "p_ev": 0.2409,
+        "p_beraberlik": 0.4083,
+        "p_deplasman": 0.3508,
+        "xg_ev": 0.53,
+        "xg_deplasman": 0.71,
+        "ust_0_5": 0.7112,
+        "ust_1_5": 0.3525,
+        "ilk_yari_gol_payi": 0.44
+      },
+      "iy_ms": [
+        {
+          "kod": "2/2",
+          "p": 0.281
+        },
+        {
+          "kod": "1/1",
+          "p": 0.1627
+        },
+        {
+          "kod": "X/2",
+          "p": 0.1588
+        },
+        {
+          "kod": "X/X",
+          "p": 0.1429
+        },
+        {
+          "kod": "X/1",
+          "p": 0.1065
+        },
+        {
+          "kod": "1/X",
+          "p": 0.0506
+        },
+        {
+          "kod": "2/X",
+          "p": 0.0506
+        },
+        {
+          "kod": "1/2",
+          "p": 0.0276
+        },
+        {
+          "kod": "2/1",
+          "p": 0.0192
+        }
+      ],
+      "gol_dakika": {
+        "araliklar": [
+          {
+            "aralik": "0-15",
+            "p_gol": 0.2973
+          },
+          {
+            "aralik": "16-30",
+            "p_gol": 0.3359
+          },
+          {
+            "aralik": "31-45+",
+            "p_gol": 0.3811
+          },
+          {
+            "aralik": "46-60",
+            "p_gol": 0.3636
+          },
+          {
+            "aralik": "61-75",
+            "p_gol": 0.3813
+          },
+          {
+            "aralik": "76-90+",
+            "p_gol": 0.4778
+          }
+        ],
+        "ilk_gol_30_once": 0.5333,
+        "golsuz": 0.0585,
+        "ilk_golu_ev": 0.4043,
+        "ilk_golu_deplasman": 0.5373
+      },
+      "istatistikler": {
+        "sari_kart": {
+          "ev": 1.38,
+          "deplasman": 1.41,
+          "toplam": 2.79,
+          "cizgiler": [
+            {
+              "cizgi": 3.5,
+              "ust": 0.306
+            },
+            {
+              "cizgi": 4.5,
+              "ust": 0.1509
+            },
+            {
+              "cizgi": 5.5,
+              "ust": 0.0643
+            }
+          ]
+        },
+        "korner": {
+          "ev": 4.79,
+          "deplasman": 4.98,
+          "toplam": 9.76,
+          "cizgiler": [
+            {
+              "cizgi": 8.5,
+              "ust": 0.627
+            },
+            {
+              "cizgi": 9.5,
+              "ust": 0.506
+            },
+            {
+              "cizgi": 10.5,
+              "ust": 0.389
+            }
+          ]
+        },
+        "sut": {
+          "ev": 13.74,
+          "deplasman": 13.74,
+          "toplam": 27.48
+        },
+        "isabetli_sut": {
+          "ev": 4.56,
+          "deplasman": 5.06,
+          "toplam": 9.62
+        },
+        "kirmizi_kart": {
+          "ev": 0.07,
+          "deplasman": 0.08,
+          "toplam": 0.16,
+          "p_en_az_bir": 0.1364,
+          "dusuk_guven": true
+        }
+      },
+      "yorgunluk": {
+        "ev_dinlenme": 14,
+        "dep_dinlenme": 14,
+        "ev_avrupa": false,
+        "dep_avrupa": false,
+        "ev_yorgun": false,
+        "dep_yorgun": false,
+        "etki_uygulandi": false
+      },
+      "xg_modeli": {
+        "p_ev": 0.2708,
+        "p_beraberlik": 0.2379,
+        "p_deplasman": 0.4913,
+        "xg_ev": 1.2,
+        "xg_deplasman": 1.7,
+        "mac_sayisi": 146,
+        "agirlik": 0.5,
+        "bitiricilik": {
+          "ev": {
+            "mac": 8,
+            "gol": 7,
+            "xg": 8.8,
+            "yenilen": 17,
+            "xga": 11.6,
+            "atak_oran": 0.795,
+            "savunma_oran": 1.466,
+            "atak_carpan": 0.963,
+            "savunma_carpan": 1.105
+          },
+          "dep": {
+            "mac": 7,
+            "gol": 10,
+            "xg": 12.25,
+            "yenilen": 12,
+            "xga": 9.1,
+            "atak_oran": 0.816,
+            "savunma_oran": 1.319,
+            "atak_carpan": 0.957,
+            "savunma_carpan": 1.059
+          },
+          "carpan_ev": 1.02,
+          "carpan_dep": 1.057
+        }
+      },
+      "eslesme": {
+        "mac": 3,
+        "ev_gol": 2,
+        "dep_gol": 1,
+        "beklenen_ev": 3.64,
+        "beklenen_dep": 4.83,
+        "carpan_ev": 0.85,
+        "carpan_dep": 0.736,
+        "son": [
+          {
+            "tarih": "2023-11-12",
+            "skor": "1-1"
+          },
+          {
+            "tarih": "2025-01-11",
+            "skor": "0-0"
+          },
+          {
+            "tarih": "2025-11-01",
+            "skor": "1-0"
+          }
+        ],
+        "uygulandi": false
+      },
+      "topla_oynama_farki": 0.25,
+      "kadro": {
+        "lam": 1.2124,
+        "mu": 1.6112,
+        "uygulandi": false,
+        "girilen": null
+      }
+    },
+    {
+      "lig": "Serie A",
+      "lig_kodu": "I1",
+      "tarih": "2027-01-03",
+      "saat": "17:00",
+      "ev": "Como",
+      "deplasman": "Lecce",
+      "p_ev": 0.717,
+      "p_beraberlik": 0.1879,
+      "p_deplasman": 0.095,
+      "xg_ev": 2.03,
+      "xg_deplasman": 0.58,
+      "ust_2_5": 0.4821,
+      "kg_var": 0.3793,
+      "olasi_skorlar": [
+        {
+          "skor": "2-0",
+          "p": 0.1522
+        },
+        {
+          "skor": "1-0",
+          "p": 0.1509
+        },
+        {
+          "skor": "3-0",
+          "p": 0.1028
+        },
+        {
+          "skor": "2-1",
+          "p": 0.0876
+        },
+        {
+          "skor": "1-1",
+          "p": 0.0858
+        }
+      ],
+      "tutarli_skor": {
+        "sonuc": "1",
+        "skor": "2-0",
+        "p": 0.1522
+      },
+      "form_ev": "G G M G B",
+      "form_deplasman": "M M G M M",
+      "elo_ev": 1617,
+      "elo_deplasman": 1388,
+      "piyasa": null,
+      "skor_matrisi": [
+        [
+          0.0734,
+          0.0434,
+          0.0123,
+          0.0024,
+          0.0003,
+          0.0
+        ],
+        [
+          0.1509,
+          0.0858,
+          0.0249,
+          0.0048,
+          0.0007,
+          0.0001
+        ],
+        [
+          0.1522,
+          0.0876,
+          0.0252,
+          0.0048,
+          0.0007,
+          0.0001
+        ],
+        [
+          0.1028,
+          0.0592,
+          0.017,
+          0.0033,
+          0.0005,
+          0.0001
+        ],
+        [
+          0.0521,
+          0.03,
+          0.0086,
+          0.0017,
+          0.0002,
+          0.0
+        ],
+        [
+          0.0211,
+          0.0121,
+          0.0035,
+          0.0007,
+          0.0001,
+          0.0
+        ]
+      ],
+      "az_veri": [],
+      "ilk_yari": {
+        "p_ev": 0.5038,
+        "p_beraberlik": 0.394,
+        "p_deplasman": 0.1022,
+        "xg_ev": 0.89,
+        "xg_deplasman": 0.25,
+        "ust_0_5": 0.6816,
+        "ust_1_5": 0.3172,
+        "ilk_yari_gol_payi": 0.44
+      },
+      "iy_ms": [
+        {
+          "kod": "1/1",
+          "p": 0.4686
+        },
+        {
+          "kod": "X/1",
+          "p": 0.2246
+        },
+        {
+          "kod": "X/X",
+          "p": 0.1277
+        },
+        {
+          "kod": "2/2",
+          "p": 0.0483
+        },
+        {
+          "kod": "X/2",
+          "p": 0.0417
+        },
+        {
+          "kod": "1/X",
+          "p": 0.0301
+        },
+        {
+          "kod": "2/X",
+          "p": 0.0301
+        },
+        {
+          "kod": "2/1",
+          "p": 0.0238
+        },
+        {
+          "kod": "1/2",
+          "p": 0.0051
+        }
+      ],
+      "gol_dakika": {
+        "araliklar": [
+          {
+            "aralik": "0-15",
+            "p_gol": 0.2776
+          },
+          {
+            "aralik": "16-30",
+            "p_gol": 0.3142
+          },
+          {
+            "aralik": "31-45+",
+            "p_gol": 0.3574
+          },
+          {
+            "aralik": "46-60",
+            "p_gol": 0.3406
+          },
+          {
+            "aralik": "61-75",
+            "p_gol": 0.3576
+          },
+          {
+            "aralik": "76-90+",
+            "p_gol": 0.4504
+          }
+        ],
+        "ilk_gol_30_once": 0.5046,
+        "golsuz": 0.0734,
+        "ilk_golu_ev": 0.7216,
+        "ilk_golu_deplasman": 0.205
+      },
+      "istatistikler": {
+        "sari_kart": {
+          "ev": 1.47,
+          "deplasman": 2.17,
+          "toplam": 3.63,
+          "cizgiler": [
+            {
+              "cizgi": 3.5,
+              "ust": 0.4916
+            },
+            {
+              "cizgi": 4.5,
+              "ust": 0.2998
+            },
+            {
+              "cizgi": 5.5,
+              "ust": 0.1604
+            }
+          ]
+        },
+        "korner": {
+          "ev": 6.25,
+          "deplasman": 3.16,
+          "toplam": 9.41,
+          "cizgiler": [
+            {
+              "cizgi": 8.5,
+              "ust": 0.587
+            },
+            {
+              "cizgi": 9.5,
+              "ust": 0.4637
+            },
+            {
+              "cizgi": 10.5,
+              "ust": 0.3482
+            }
+          ]
+        },
+        "sut": {
+          "ev": 16.9,
+          "deplasman": 8.23,
+          "toplam": 25.13
+        },
+        "isabetli_sut": {
+          "ev": 5.97,
+          "deplasman": 2.46,
+          "toplam": 8.43
+        },
+        "kirmizi_kart": {
+          "ev": 0.07,
+          "deplasman": 0.09,
+          "toplam": 0.17,
+          "p_en_az_bir": 0.1425,
+          "dusuk_guven": true
+        }
+      },
+      "yorgunluk": {
+        "ev_dinlenme": 15,
+        "dep_dinlenme": 16,
+        "ev_avrupa": false,
+        "dep_avrupa": false,
+        "ev_yorgun": false,
+        "dep_yorgun": false,
+        "etki_uygulandi": false
+      },
+      "xg_modeli": {
+        "p_ev": 0.7432,
+        "p_beraberlik": 0.1749,
+        "p_deplasman": 0.082,
+        "xg_ev": 2.13,
+        "xg_deplasman": 0.54,
+        "mac_sayisi": 146,
+        "agirlik": 0.5,
+        "bitiricilik": {
+          "ev": {
+            "mac": 7,
+            "gol": 12,
+            "xg": 9.45,
+            "yenilen": 2,
+            "xga": 8.05,
+            "atak_oran": 1.27,
+            "savunma_oran": 0.248,
+            "atak_carpan": 1.052,
+            "savunma_carpan": 0.874
+          },
+          "dep": {
+            "mac": 8,
+            "gol": 8,
+            "xg": 11.6,
+            "yenilen": 13,
+            "xga": 12.0,
+            "atak_oran": 0.69,
+            "savunma_oran": 1.083,
+            "atak_carpan": 0.93,
+            "savunma_carpan": 1.019
+          },
+          "carpan_ev": 1.072,
+          "carpan_dep": 0.813
+        }
+      },
+      "eslesme": {
+        "mac": 2,
+        "ev_gol": 5,
+        "dep_gol": 1,
+        "beklenen_ev": 4.05,
+        "beklenen_dep": 1.15,
+        "carpan_ev": 1.058,
+        "carpan_dep": 0.967,
+        "son": [
+          {
+            "tarih": "2024-12-30",
+            "skor": "2-0"
+          },
+          {
+            "tarih": "2026-02-28",
+            "skor": "3-1"
+          }
+        ],
+        "uygulandi": false
+      },
+      "topla_oynama_farki": 2.1,
+      "kadro": {
+        "lam": 2.0264,
+        "mu": 0.5757,
+        "uygulandi": false,
+        "girilen": null
+      }
+    },
+    {
+      "lig": "La Liga",
+      "lig_kodu": "SP1",
+      "tarih": "2027-01-03",
+      "saat": "18:15",
+      "ev": "Real Madrid",
+      "deplasman": "Getafe",
+      "p_ev": 0.7863,
+      "p_beraberlik": 0.1617,
+      "p_deplasman": 0.052,
+      "xg_ev": 2.24,
+      "xg_deplasman": 0.43,
+      "ust_2_5": 0.4996,
+      "kg_var": 0.3158,
+      "olasi_skorlar": [
+        {
+          "skor": "2-0",
+          "p": 0.1739
+        },
+        {
+          "skor": "1-0",
+          "p": 0.1508
+        },
+        {
+          "skor": "3-0",
+          "p": 0.1301
+        },
+        {
+          "skor": "2-1",
+          "p": 0.0745
+        },
+        {
+          "skor": "0-0",
+          "p": 0.0733
+        }
+      ],
+      "tutarli_skor": {
+        "sonuc": "1",
+        "skor": "2-0",
+        "p": 0.1739
+      },
+      "form_ev": "M G B G G",
+      "form_deplasman": "M B M M G",
+      "elo_ev": 1692,
+      "elo_deplasman": 1413,
+      "piyasa": null,
+      "skor_matrisi": [
+        [
+          0.0733,
+          0.0254,
+          0.0063,
+          0.0009,
+          0.0001,
+          0.0
+        ],
+        [
+          0.1508,
+          0.0706,
+          0.0142,
+          0.002,
+          0.0002,
+          0.0
+        ],
+        [
+          0.1739,
+          0.0745,
+          0.016,
+          0.0023,
+          0.0002,
+          0.0
+        ],
+        [
+          0.1301,
+          0.0557,
+          0.0119,
+          0.0017,
+          0.0002,
+          0.0
+        ],
+        [
+          0.073,
+          0.0313,
+          0.0067,
+          0.001,
+          0.0001,
+          0.0
+        ],
+        [
+          0.0328,
+          0.014,
+          0.003,
+          0.0004,
+          0.0,
+          0.0
+        ]
+      ],
+      "az_veri": [],
+      "ilk_yari": {
+        "p_ev": 0.554,
+        "p_beraberlik": 0.3771,
+        "p_deplasman": 0.0689,
+        "xg_ev": 0.97,
+        "xg_deplasman": 0.19,
+        "ust_0_5": 0.6848,
+        "ust_1_5": 0.3209,
+        "ilk_yari_gol_payi": 0.432
+      },
+      "iy_ms": [
+        {
+          "kod": "1/1",
+          "p": 0.5284
+        },
+        {
+          "kod": "X/1",
+          "p": 0.2374
+        },
+        {
+          "kod": "X/X",
+          "p": 0.1156
+        },
+        {
+          "kod": "2/2",
+          "p": 0.0253
+        },
+        {
+          "kod": "X/2",
+          "p": 0.0242
+        },
+        {
+          "kod": "1/X",
+          "p": 0.0231
+        },
+        {
+          "kod": "2/X",
+          "p": 0.0231
+        },
+        {
+          "kod": "2/1",
+          "p": 0.0205
+        },
+        {
+          "kod": "1/2",
+          "p": 0.0025
+        }
+      ],
+      "gol_dakika": {
+        "araliklar": [
+          {
+            "aralik": "0-15",
+            "p_gol": 0.2796
+          },
+          {
+            "aralik": "16-30",
+            "p_gol": 0.3165
+          },
+          {
+            "aralik": "31-45+",
+            "p_gol": 0.3599
+          },
+          {
+            "aralik": "46-60",
+            "p_gol": 0.3519
+          },
+          {
+            "aralik": "61-75",
+            "p_gol": 0.3692
+          },
+          {
+            "aralik": "76-90+",
+            "p_gol": 0.4639
+          }
+        ],
+        "ilk_gol_30_once": 0.5076,
+        "golsuz": 0.0733,
+        "ilk_golu_ev": 0.7781,
+        "ilk_golu_deplasman": 0.1486
+      },
+      "istatistikler": {
+        "sari_kart": {
+          "ev": 2.06,
+          "deplasman": 3.58,
+          "toplam": 5.64,
+          "cizgiler": [
+            {
+              "cizgi": 3.5,
+              "ust": 0.8142
+            },
+            {
+              "cizgi": 4.5,
+              "ust": 0.6646
+            },
+            {
+              "cizgi": 5.5,
+              "ust": 0.4957
+            }
+          ]
+        },
+        "korner": {
+          "ev": 7.32,
+          "deplasman": 2.64,
+          "toplam": 9.96,
+          "cizgiler": [
+            {
+              "cizgi": 8.5,
+              "ust": 0.6482
+            },
+            {
+              "cizgi": 9.5,
+              "ust": 0.5294
+            },
+            {
+              "cizgi": 10.5,
+              "ust": 0.4124
+            }
+          ]
+        },
+        "sut": {
+          "ev": 18.27,
+          "deplasman": 7.97,
+          "toplam": 26.24
+        },
+        "isabetli_sut": {
+          "ev": 7.36,
+          "deplasman": 1.99,
+          "toplam": 9.35
+        },
+        "kirmizi_kart": {
+          "ev": 0.14,
+          "deplasman": 0.14,
+          "toplam": 0.28,
+          "p_en_az_bir": 0.2437,
+          "dusuk_guven": true
+        }
+      },
+      "yorgunluk": {
+        "ev_dinlenme": 14,
+        "dep_dinlenme": 14,
+        "ev_avrupa": false,
+        "dep_avrupa": false,
+        "ev_yorgun": false,
+        "dep_yorgun": false,
+        "etki_uygulandi": false
+      },
+      "xg_modeli": null,
+      "eslesme": {
+        "mac": 3,
+        "ev_gol": 4,
+        "dep_gol": 2,
+        "beklenen_ev": 6.73,
+        "beklenen_dep": 1.29,
+        "carpan_ev": 0.865,
+        "carpan_dep": 1.185,
+        "son": [
+          {
+            "tarih": "2023-09-02",
+            "skor": "2-1"
+          },
+          {
+            "tarih": "2024-12-01",
+            "skor": "2-0"
+          },
+          {
+            "tarih": "2026-03-02",
+            "skor": "0-1"
+          }
+        ],
+        "uygulandi": false
+      },
+      "topla_oynama_farki": null,
+      "kadro": {
+        "lam": 2.2439,
+        "mu": 0.4285,
+        "uygulandi": false,
+        "girilen": null
+      }
+    },
+    {
+      "lig": "Premier League",
+      "lig_kodu": "E0",
+      "tarih": "2027-01-03",
+      "saat": "19:30",
+      "ev": "Man City",
+      "deplasman": "Tottenham",
+      "p_ev": 0.5291,
+      "p_beraberlik": 0.2662,
+      "p_deplasman": 0.2047,
+      "xg_ev": 1.72,
+      "xg_deplasman": 0.98,
+      "ust_2_5": 0.5039,
+      "kg_var": 0.5238,
+      "olasi_skorlar": [
+        {
+          "skor": "1-1",
+          "p": 0.1265
+        },
+        {
+          "skor": "1-0",
+          "p": 0.1022
+        },
+        {
+          "skor": "2-0",
+          "p": 0.0982
+        },
+        {
+          "skor": "2-1",
+          "p": 0.0959
+        },
+        {
+          "skor": "0-0",
+          "p": 0.0824
+        }
+      ],
+      "tutarli_skor": {
+        "sonuc": "1",
+        "skor": "1-0",
+        "p": 0.1022
+      },
+      "form_ev": "B G B B G",
+      "form_deplasman": "G B B M M",
+      "elo_ev": 1630,
+      "elo_deplasman": 1467,
+      "piyasa": null,
+      "skor_matrisi": [
+        [
+          0.0824,
+          0.0536,
+          0.0331,
+          0.011,
+          0.0028,
+          0.0006
+        ],
+        [
+          0.1022,
+          0.1265,
+          0.0557,
+          0.0185,
+          0.0046,
+          0.0009
+        ],
+        [
+          0.0982,
+          0.0959,
+          0.0472,
+          0.0157,
+          0.0039,
+          0.0008
+        ],
+        [
+          0.0561,
+          0.0548,
+          0.027,
+          0.009,
+          0.0022,
+          0.0005
+        ],
+        [
+          0.0243,
+          0.0237,
+          0.0117,
+          0.0039,
+          0.001,
+          0.0002
+        ],
+        [
+          0.0085,
+          0.0083,
+          0.0041,
+          0.0014,
+          0.0003,
+          0.0001
+        ]
+      ],
+      "az_veri": [],
+      "ilk_yari": {
+        "p_ev": 0.3907,
+        "p_beraberlik": 0.419,
+        "p_deplasman": 0.1902,
+        "xg_ev": 0.76,
+        "xg_deplasman": 0.43,
+        "ust_0_5": 0.6966,
+        "ust_1_5": 0.3348,
+        "ilk_yari_gol_payi": 0.441
+      },
+      "iy_ms": [
+        {
+          "kod": "1/1",
+          "p": 0.326
+        },
+        {
+          "kod": "X/1",
+          "p": 0.1763
+        },
+        {
+          "kod": "X/X",
+          "p": 0.1627
+        },
+        {
+          "kod": "2/2",
+          "p": 0.1117
+        },
+        {
+          "kod": "X/2",
+          "p": 0.08
+        },
+        {
+          "kod": "1/X",
+          "p": 0.0517
+        },
+        {
+          "kod": "2/X",
+          "p": 0.0517
+        },
+        {
+          "kod": "2/1",
+          "p": 0.0268
+        },
+        {
+          "kod": "1/2",
+          "p": 0.013
+        }
+      ],
+      "gol_dakika": {
+        "araliklar": [
+          {
+            "aralik": "0-15",
+            "p_gol": 0.2874
+          },
+          {
+            "aralik": "16-30",
+            "p_gol": 0.325
+          },
+          {
+            "aralik": "31-45+",
+            "p_gol": 0.3693
+          },
+          {
+            "aralik": "46-60",
+            "p_gol": 0.3509
+          },
+          {
+            "aralik": "61-75",
+            "p_gol": 0.3682
+          },
+          {
+            "aralik": "76-90+",
+            "p_gol": 0.4627
+          }
+        ],
+        "ilk_gol_30_once": 0.519,
+        "golsuz": 0.0824,
+        "ilk_golu_ev": 0.5839,
+        "ilk_golu_deplasman": 0.3336
+      },
+      "istatistikler": {
+        "sari_kart": {
+          "ev": 1.54,
+          "deplasman": 2.65,
+          "toplam": 4.19,
+          "cizgiler": [
+            {
+              "cizgi": 3.5,
+              "ust": 0.6025
+            },
+            {
+              "cizgi": 4.5,
+              "ust": 0.408
+            },
+            {
+              "cizgi": 5.5,
+              "ust": 0.245
+            }
+          ]
+        },
+        "korner": {
+          "ev": 6.0,
+          "deplasman": 5.16,
+          "toplam": 11.17,
+          "cizgiler": [
+            {
+              "cizgi": 8.5,
+              "ust": 0.782
+            },
+            {
+              "cizgi": 9.5,
+              "ust": 0.6769
+            },
+            {
+              "cizgi": 10.5,
+              "ust": 0.5597
+            }
+          ]
+        },
+        "sut": {
+          "ev": 15.71,
+          "deplasman": 9.19,
+          "toplam": 24.9
+        },
+        "isabetli_sut": {
+          "ev": 4.89,
+          "deplasman": 3.33,
+          "toplam": 8.22
+        },
+        "kirmizi_kart": {
+          "ev": 0.07,
+          "deplasman": 0.09,
+          "toplam": 0.16,
+          "p_en_az_bir": 0.1452,
+          "dusuk_guven": true
+        }
+      },
+      "yorgunluk": {
+        "ev_dinlenme": 5,
+        "dep_dinlenme": 5,
+        "ev_avrupa": false,
+        "dep_avrupa": false,
+        "ev_yorgun": false,
+        "dep_yorgun": false,
+        "etki_uygulandi": false
+      },
+      "xg_modeli": null,
+      "eslesme": {
+        "mac": 3,
+        "ev_gol": 3,
+        "dep_gol": 9,
+        "beklenen_ev": 5.16,
+        "beklenen_dep": 2.95,
+        "carpan_ev": 0.86,
+        "carpan_dep": 1.683,
+        "son": [
+          {
+            "tarih": "2023-12-03",
+            "skor": "3-3"
+          },
+          {
+            "tarih": "2024-11-23",
+            "skor": "0-4"
+          },
+          {
+            "tarih": "2025-08-23",
+            "skor": "0-2"
+          }
+        ],
+        "uygulandi": false
+      },
+      "topla_oynama_farki": null,
+      "kadro": {
+        "lam": 1.7216,
+        "mu": 0.9836,
+        "uygulandi": false,
+        "girilen": null
+      }
+    },
+    {
+      "lig": "Serie A",
+      "lig_kodu": "I1",
+      "tarih": "2027-01-03",
+      "saat": "20:00",
+      "ev": "Parma",
+      "deplasman": "Napoli",
+      "p_ev": 0.1594,
+      "p_beraberlik": 0.25,
+      "p_deplasman": 0.5906,
+      "xg_ev": 0.67,
+      "xg_deplasman": 1.57,
+      "ust_2_5": 0.3883,
+      "kg_var": 0.3867,
+      "olasi_skorlar": [
+        {
+          "skor": "0-1",
+          "p": 0.1677
+        },
+        {
+          "skor": "0-2",
+          "p": 0.1308
+        },
+        {
+          "skor": "1-1",
+          "p": 0.1113
+        },
+        {
+          "skor": "0-0",
+          "p": 0.1054
+        },
+        {
+          "skor": "1-2",
+          "p": 0.088
+        }
+      ],
+      "tutarli_skor": {
+        "sonuc": "2",
+        "skor": "0-1",
+        "p": 0.1677
+      },
+      "form_ev": "M M M G M",
+      "form_deplasman": "G B M B B",
+      "elo_ev": 1394,
+      "elo_deplasman": 1559,
+      "piyasa": null,
+      "skor_matrisi": [
+        [
+          0.1054,
+          0.1677,
+          0.1308,
+          0.0684,
+          0.0268,
+          0.0084
+        ],
+        [
+          0.0724,
+          0.1113,
+          0.088,
+          0.046,
+          0.018,
+          0.0057
+        ],
+        [
+          0.0241,
+          0.0377,
+          0.0296,
+          0.0155,
+          0.0061,
+          0.0019
+        ],
+        [
+          0.0054,
+          0.0085,
+          0.0066,
+          0.0035,
+          0.0014,
+          0.0004
+        ],
+        [
+          0.0009,
+          0.0014,
+          0.0011,
+          0.0006,
+          0.0002,
+          0.0001
+        ],
+        [
+          0.0001,
+          0.0002,
+          0.0002,
+          0.0001,
+          0.0,
+          0.0
+        ]
+      ],
+      "az_veri": [],
+      "ilk_yari": {
+        "p_ev": 0.1416,
+        "p_beraberlik": 0.4527,
+        "p_deplasman": 0.4057,
+        "xg_ev": 0.3,
+        "xg_deplasman": 0.69,
+        "ust_0_5": 0.6269,
+        "ust_1_5": 0.259,
+        "ilk_yari_gol_payi": 0.44
+      },
+      "iy_ms": [
+        {
+          "kod": "2/2",
+          "p": 0.3602
+        },
+        {
+          "kod": "X/2",
+          "p": 0.2092
+        },
+        {
+          "kod": "X/X",
+          "p": 0.1744
+        },
+        {
+          "kod": "1/1",
+          "p": 0.0826
+        },
+        {
+          "kod": "X/1",
+          "p": 0.0692
+        },
+        {
+          "kod": "1/X",
+          "p": 0.0378
+        },
+        {
+          "kod": "2/X",
+          "p": 0.0378
+        },
+        {
+          "kod": "1/2",
+          "p": 0.0212
+        },
+        {
+          "kod": "2/1",
+          "p": 0.0076
+        }
+      ],
+      "gol_dakika": {
+        "araliklar": [
+          {
+            "aralik": "0-15",
+            "p_gol": 0.2443
+          },
+          {
+            "aralik": "16-30",
+            "p_gol": 0.2774
+          },
+          {
+            "aralik": "31-45+",
+            "p_gol": 0.3167
+          },
+          {
+            "aralik": "46-60",
+            "p_gol": 0.3014
+          },
+          {
+            "aralik": "61-75",
+            "p_gol": 0.3169
+          },
+          {
+            "aralik": "76-90+",
+            "p_gol": 0.4029
+          }
+        ],
+        "ilk_gol_30_once": 0.4539,
+        "golsuz": 0.1054,
+        "ilk_golu_ev": 0.2685,
+        "ilk_golu_deplasman": 0.6261
+      },
+      "istatistikler": {
+        "sari_kart": {
+          "ev": 1.64,
+          "deplasman": 1.27,
+          "toplam": 2.91,
+          "cizgiler": [
+            {
+              "cizgi": 3.5,
+              "ust": 0.3324
+            },
+            {
+              "cizgi": 4.5,
+              "ust": 0.1697
+            },
+            {
+              "cizgi": 5.5,
+              "ust": 0.075
+            }
+          ]
+        },
+        "korner": {
+          "ev": 3.32,
+          "deplasman": 6.48,
+          "toplam": 9.8,
+          "cizgiler": [
+            {
+              "cizgi": 8.5,
+              "ust": 0.6316
+            },
+            {
+              "cizgi": 9.5,
+              "ust": 0.5109
+            },
+            {
+              "cizgi": 10.5,
+              "ust": 0.3938
+            }
+          ]
+        },
+        "sut": {
+          "ev": 10.3,
+          "deplasman": 16.21,
+          "toplam": 26.51
+        },
+        "isabetli_sut": {
+          "ev": 2.56,
+          "deplasman": 5.08,
+          "toplam": 7.64
+        },
+        "kirmizi_kart": {
+          "ev": 0.08,
+          "deplasman": 0.09,
+          "toplam": 0.16,
+          "p_en_az_bir": 0.1409,
+          "dusuk_guven": true
+        }
+      },
+      "yorgunluk": {
+        "ev_dinlenme": 15,
+        "dep_dinlenme": 14,
+        "ev_avrupa": false,
+        "dep_avrupa": false,
+        "ev_yorgun": false,
+        "dep_yorgun": false,
+        "etki_uygulandi": false
+      },
+      "xg_modeli": {
+        "p_ev": 0.1602,
+        "p_beraberlik": 0.2394,
+        "p_deplasman": 0.6004,
+        "xg_ev": 0.72,
+        "xg_deplasman": 1.67,
+        "mac_sayisi": 146,
+        "agirlik": 0.5,
+        "bitiricilik": {
+          "ev": {
+            "mac": 8,
+            "gol": 6,
+            "xg": 8.0,
+            "yenilen": 13,
+            "xga": 12.0,
+            "atak_oran": 0.75,
+            "savunma_oran": 1.083,
+            "atak_carpan": 0.958,
+            "savunma_carpan": 1.019
+          },
+          "dep": {
+            "mac": 8,
+            "gol": 11,
+            "xg": 10.8,
+            "yenilen": 10,
+            "xga": 7.2,
+            "atak_oran": 1.019,
+            "savunma_oran": 1.389,
+            "atak_carpan": 1.004,
+            "savunma_carpan": 1.059
+          },
+          "carpan_ev": 1.015,
+          "carpan_dep": 1.023
+        }
+      },
+      "eslesme": {
+        "mac": 2,
+        "ev_gol": 1,
+        "dep_gol": 1,
+        "beklenen_ev": 1.35,
+        "beklenen_dep": 3.14,
+        "carpan_ev": 0.936,
+        "carpan_dep": 0.83,
+        "son": [
+          {
+            "tarih": "2025-05-18",
+            "skor": "0-0"
+          },
+          {
+            "tarih": "2026-04-12",
+            "skor": "1-1"
+          }
+        ],
+        "uygulandi": false
+      },
+      "topla_oynama_farki": -1.7,
+      "kadro": {
+        "lam": 0.6727,
+        "mu": 1.5686,
+        "uygulandi": false,
+        "girilen": null
+      }
+    },
+    {
+      "lig": "La Liga",
+      "lig_kodu": "SP1",
+      "tarih": "2027-01-03",
+      "saat": "20:30",
+      "ev": "Santander",
+      "deplasman": "Ath Bilbao",
+      "p_ev": 0.2542,
+      "p_beraberlik": 0.2335,
+      "p_deplasman": 0.5123,
+      "xg_ev": 1.32,
+      "xg_deplasman": 1.94,
+      "ust_2_5": 0.6312,
+      "kg_var": 0.6329,
+      "olasi_skorlar": [
+        {
+          "skor": "1-1",
+          "p": 0.1048
+        },
+        {
+          "skor": "1-2",
+          "p": 0.0954
+        },
+        {
+          "skor": "0-2",
+          "p": 0.0724
+        },
+        {
+          "skor": "0-1",
+          "p": 0.0685
+        },
+        {
+          "skor": "2-1",
+          "p": 0.065
+        }
+      ],
+      "tutarli_skor": {
+        "sonuc": "2",
+        "skor": "1-2",
+        "p": 0.0954
+      },
+      "form_ev": "G G M B M",
+      "form_deplasman": "M G B B G",
+      "elo_ev": 1410,
+      "elo_deplasman": 1516,
+      "piyasa": null,
+      "skor_matrisi": [
+        [
+          0.0449,
+          0.0685,
+          0.0724,
+          0.0467,
+          0.0226,
+          0.0087
+        ],
+        [
+          0.0447,
+          0.1048,
+          0.0954,
+          0.0615,
+          0.0298,
+          0.0115
+        ],
+        [
+          0.0336,
+          0.065,
+          0.0629,
+          0.0406,
+          0.0196,
+          0.0076
+        ],
+        [
+          0.0147,
+          0.0285,
+          0.0276,
+          0.0178,
+          0.0086,
+          0.0033
+        ],
+        [
+          0.0049,
+          0.0094,
+          0.0091,
+          0.0059,
+          0.0028,
+          0.0011
+        ],
+        [
+          0.0013,
+          0.0025,
+          0.0024,
+          0.0015,
+          0.0007,
+          0.0003
+        ]
+      ],
+      "az_veri": [],
+      "ilk_yari": {
+        "p_ev": 0.2309,
+        "p_beraberlik": 0.3791,
+        "p_deplasman": 0.39,
+        "xg_ev": 0.57,
+        "xg_deplasman": 0.84,
+        "ust_0_5": 0.7548,
+        "ust_1_5": 0.4101,
+        "ilk_yari_gol_payi": 0.432
+      },
+      "iy_ms": [
+        {
+          "kod": "2/2",
+          "p": 0.3159
+        },
+        {
+          "kod": "X/2",
+          "p": 0.1622
+        },
+        {
+          "kod": "1/1",
+          "p": 0.1429
+        },
+        {
+          "kod": "X/X",
+          "p": 0.1259
+        },
+        {
+          "kod": "X/1",
+          "p": 0.091
+        },
+        {
+          "kod": "1/X",
+          "p": 0.0538
+        },
+        {
+          "kod": "2/X",
+          "p": 0.0538
+        },
+        {
+          "kod": "1/2",
+          "p": 0.0341
+        },
+        {
+          "kod": "2/1",
+          "p": 0.0203
+        }
+      ],
+      "gol_dakika": {
+        "araliklar": [
+          {
+            "aralik": "0-15",
+            "p_gol": 0.3292
+          },
+          {
+            "aralik": "16-30",
+            "p_gol": 0.3708
+          },
+          {
+            "aralik": "31-45+",
+            "p_gol": 0.4191
+          },
+          {
+            "aralik": "46-60",
+            "p_gol": 0.4102
+          },
+          {
+            "aralik": "61-75",
+            "p_gol": 0.4293
+          },
+          {
+            "aralik": "76-90+",
+            "p_gol": 0.5318
+          }
+        ],
+        "ilk_gol_30_once": 0.5779,
+        "golsuz": 0.0449,
+        "ilk_golu_ev": 0.387,
+        "ilk_golu_deplasman": 0.5682
+      },
+      "istatistikler": {
+        "sari_kart": {
+          "ev": 1.97,
+          "deplasman": 2.15,
+          "toplam": 4.12,
+          "cizgiler": [
+            {
+              "cizgi": 3.5,
+              "ust": 0.5894
+            },
+            {
+              "cizgi": 4.5,
+              "ust": 0.3944
+            },
+            {
+              "cizgi": 5.5,
+              "ust": 0.2337
+            }
+          ]
+        },
+        "korner": {
+          "ev": 4.55,
+          "deplasman": 8.36,
+          "toplam": 12.91,
+          "cizgiler": [
+            {
+              "cizgi": 8.5,
+              "ust": 0.8753
+            },
+            {
+              "cizgi": 9.5,
+              "ust": 0.8051
+            },
+            {
+              "cizgi": 10.5,
+              "ust": 0.7187
+            }
+          ]
+        },
+        "sut": {
+          "ev": 11.54,
+          "deplasman": 17.69,
+          "toplam": 29.23
+        },
+        "isabetli_sut": {
+          "ev": 5.0,
+          "deplasman": 5.46,
+          "toplam": 10.45
+        },
+        "kirmizi_kart": {
+          "ev": 0.13,
+          "deplasman": 0.13,
+          "toplam": 0.26,
+          "p_en_az_bir": 0.2282,
+          "dusuk_guven": true
+        }
+      },
+      "yorgunluk": {
+        "ev_dinlenme": 15,
+        "dep_dinlenme": 13,
+        "ev_avrupa": false,
+        "dep_avrupa": false,
+        "ev_yorgun": false,
+        "dep_yorgun": false,
+        "etki_uygulandi": false
+      },
+      "xg_modeli": null,
+      "eslesme": {
+        "mac": 0,
+        "uygulandi": false
+      },
+      "topla_oynama_farki": null,
+      "kadro": {
+        "lam": 1.3181,
+        "mu": 1.9354,
+        "uygulandi": false,
+        "girilen": null
+      }
+    },
+    {
+      "lig": "La Liga",
+      "lig_kodu": "SP1",
+      "tarih": "2027-01-03",
+      "saat": "20:30",
+      "ev": "Malaga",
+      "deplasman": "Elche",
+      "p_ev": 0.2651,
+      "p_beraberlik": 0.2494,
+      "p_deplasman": 0.4854,
+      "xg_ev": 1.24,
+      "xg_deplasman": 1.74,
+      "ust_2_5": 0.5726,
+      "kg_var": 0.5928,
+      "olasi_skorlar": [
+        {
+          "skor": "1-1",
+          "p": 0.1164
+        },
+        {
+          "skor": "1-2",
+          "p": 0.0954
+        },
+        {
+          "skor": "0-1",
+          "p": 0.0815
+        },
+        {
+          "skor": "0-2",
+          "p": 0.077
+        },
+        {
+          "skor": "2-1",
+          "p": 0.0678
+        }
+      ],
+      "tutarli_skor": {
+        "sonuc": "2",
+        "skor": "1-2",
+        "p": 0.0954
+      },
+      "form_ev": "M M M M M",
+      "form_deplasman": "B M M B M",
+      "elo_ev": 1319,
+      "elo_deplasman": 1409,
+      "piyasa": null,
+      "skor_matrisi": [
+        [
+          0.0577,
+          0.0815,
+          0.077,
+          0.0448,
+          0.0195,
+          0.0068
+        ],
+        [
+          0.0559,
+          0.1164,
+          0.0954,
+          0.0554,
+          0.0242,
+          0.0084
+        ],
+        [
+          0.0389,
+          0.0678,
+          0.0591,
+          0.0343,
+          0.015,
+          0.0052
+        ],
+        [
+          0.0161,
+          0.028,
+          0.0244,
+          0.0142,
+          0.0062,
+          0.0022
+        ],
+        [
+          0.005,
+          0.0087,
+          0.0076,
+          0.0044,
+          0.0019,
+          0.0007
+        ],
+        [
+          0.0012,
+          0.0021,
+          0.0019,
+          0.0011,
+          0.0005,
+          0.0002
+        ]
+      ],
+      "az_veri": [],
+      "ilk_yari": {
+        "p_ev": 0.232,
+        "p_beraberlik": 0.4017,
+        "p_deplasman": 0.3663,
+        "xg_ev": 0.54,
+        "xg_deplasman": 0.75,
+        "ust_0_5": 0.7242,
+        "ust_1_5": 0.3689,
+        "ilk_yari_gol_payi": 0.432
+      },
+      "iy_ms": [
+        {
+          "kod": "2/2",
+          "p": 0.2934
+        },
+        {
+          "kod": "X/2",
+          "p": 0.1619
+        },
+        {
+          "kod": "1/1",
+          "p": 0.1481
+        },
+        {
+          "kod": "X/X",
+          "p": 0.1419
+        },
+        {
+          "kod": "X/1",
+          "p": 0.0979
+        },
+        {
+          "kod": "1/X",
+          "p": 0.0538
+        },
+        {
+          "kod": "2/X",
+          "p": 0.0538
+        },
+        {
+          "kod": "1/2",
+          "p": 0.0302
+        },
+        {
+          "kod": "2/1",
+          "p": 0.0191
+        }
+      ],
+      "gol_dakika": {
+        "araliklar": [
+          {
+            "aralik": "0-15",
+            "p_gol": 0.3064
+          },
+          {
+            "aralik": "16-30",
+            "p_gol": 0.3459
+          },
+          {
+            "aralik": "31-45+",
+            "p_gol": 0.392
+          },
+          {
+            "aralik": "46-60",
+            "p_gol": 0.3836
+          },
+          {
+            "aralik": "61-75",
+            "p_gol": 0.4019
+          },
+          {
+            "aralik": "76-90+",
+            "p_gol": 0.5012
+          }
+        ],
+        "ilk_gol_30_once": 0.5463,
+        "golsuz": 0.0577,
+        "ilk_golu_ev": 0.3914,
+        "ilk_golu_deplasman": 0.5509
+      },
+      "istatistikler": {
+        "sari_kart": {
+          "ev": 2.06,
+          "deplasman": 2.32,
+          "toplam": 4.38,
+          "cizgiler": [
+            {
+              "cizgi": 3.5,
+              "ust": 0.6372
+            },
+            {
+              "cizgi": 4.5,
+              "ust": 0.4452
+            },
+            {
+              "cizgi": 5.5,
+              "ust": 0.2769
+            }
+          ]
+        },
+        "korner": {
+          "ev": 4.68,
+          "deplasman": 4.32,
+          "toplam": 9.01,
+          "cizgiler": [
+            {
+              "cizgi": 8.5,
+              "ust": 0.5373
+            },
+            {
+              "cizgi": 9.5,
+              "ust": 0.4134
+            },
+            {
+              "cizgi": 10.5,
+              "ust": 0.3017
+            }
+          ]
+        },
+        "sut": {
+          "ev": 13.72,
+          "deplasman": 12.02,
+          "toplam": 25.73
+        },
+        "isabetli_sut": {
+          "ev": 3.86,
+          "deplasman": 4.64,
+          "toplam": 8.5
+        },
+        "kirmizi_kart": {
+          "ev": 0.13,
+          "deplasman": 0.12,
+          "toplam": 0.25,
+          "p_en_az_bir": 0.2234,
+          "dusuk_guven": true
+        }
+      },
+      "yorgunluk": {
+        "ev_dinlenme": 14,
+        "dep_dinlenme": 14,
+        "ev_avrupa": false,
+        "dep_avrupa": false,
+        "ev_yorgun": false,
+        "dep_yorgun": false,
+        "etki_uygulandi": false
+      },
+      "xg_modeli": null,
+      "eslesme": {
+        "mac": 0,
+        "uygulandi": false
+      },
+      "topla_oynama_farki": null,
+      "kadro": {
+        "lam": 1.2384,
+        "mu": 1.7429,
+        "uygulandi": false,
+        "girilen": null
+      }
+    },
+    {
+      "lig": "Serie A",
+      "lig_kodu": "I1",
+      "tarih": "2027-01-03",
+      "saat": "22:45",
+      "ev": "Bologna",
+      "deplasman": "Juventus",
+      "p_ev": 0.2982,
+      "p_beraberlik": 0.2761,
+      "p_deplasman": 0.4257,
+      "xg_ev": 1.04,
+      "xg_deplasman": 1.3,
+      "ust_2_5": 0.413,
+      "kg_var": 0.468,
+      "olasi_skorlar": [
+        {
+          "skor": "1-1",
+          "p": 0.1293
+        },
+        {
+          "skor": "0-1",
+          "p": 0.1267
+        },
+        {
+          "skor": "1-0",
+          "p": 0.1015
+        },
+        {
+          "skor": "0-0",
+          "p": 0.0958
+        },
+        {
+          "skor": "1-2",
+          "p": 0.0845
+        }
+      ],
+      "tutarli_skor": {
+        "sonuc": "2",
+        "skor": "0-1",
+        "p": 0.1267
+      },
+      "form_ev": "B B G M G",
+      "form_deplasman": "G M G M G",
+      "elo_ev": 1542,
+      "elo_deplasman": 1579,
+      "piyasa": null,
+      "skor_matrisi": [
+        [
+          0.0958,
+          0.1267,
+          0.0815,
+          0.0353,
+          0.0114,
+          0.003
+        ],
+        [
+          0.1015,
+          0.1293,
+          0.0845,
+          0.0366,
+          0.0119,
+          0.0031
+        ],
+        [
+          0.0521,
+          0.0676,
+          0.0438,
+          0.019,
+          0.0061,
+          0.0016
+        ],
+        [
+          0.018,
+          0.0234,
+          0.0151,
+          0.0066,
+          0.0021,
+          0.0006
+        ],
+        [
+          0.0047,
+          0.0061,
+          0.0039,
+          0.0017,
+          0.0006,
+          0.0001
+        ],
+        [
+          0.001,
+          0.0013,
+          0.0008,
+          0.0004,
+          0.0001,
+          0.0
+        ]
+      ],
+      "az_veri": [],
+      "ilk_yari": {
+        "p_ev": 0.2332,
+        "p_beraberlik": 0.4571,
+        "p_deplasman": 0.3097,
+        "xg_ev": 0.46,
+        "xg_deplasman": 0.57,
+        "ust_0_5": 0.6418,
+        "ust_1_5": 0.2741,
+        "ilk_yari_gol_payi": 0.44
+      },
+      "iy_ms": [
+        {
+          "kod": "2/2",
+          "p": 0.2463
+        },
+        {
+          "kod": "X/X",
+          "p": 0.1805
+        },
+        {
+          "kod": "1/1",
+          "p": 0.1648
+        },
+        {
+          "kod": "X/2",
+          "p": 0.1589
+        },
+        {
+          "kod": "X/1",
+          "p": 0.1178
+        },
+        {
+          "kod": "1/X",
+          "p": 0.0478
+        },
+        {
+          "kod": "2/X",
+          "p": 0.0478
+        },
+        {
+          "kod": "1/2",
+          "p": 0.0205
+        },
+        {
+          "kod": "2/1",
+          "p": 0.0156
+        }
+      ],
+      "gol_dakika": {
+        "araliklar": [
+          {
+            "aralik": "0-15",
+            "p_gol": 0.253
+          },
+          {
+            "aralik": "16-30",
+            "p_gol": 0.2871
+          },
+          {
+            "aralik": "31-45+",
+            "p_gol": 0.3275
+          },
+          {
+            "aralik": "46-60",
+            "p_gol": 0.3117
+          },
+          {
+            "aralik": "61-75",
+            "p_gol": 0.3276
+          },
+          {
+            "aralik": "76-90+",
+            "p_gol": 0.4155
+          }
+        ],
+        "ilk_gol_30_once": 0.4674,
+        "golsuz": 0.0958,
+        "ilk_golu_ev": 0.4016,
+        "ilk_golu_deplasman": 0.5025
+      },
+      "istatistikler": {
+        "sari_kart": {
+          "ev": 1.83,
+          "deplasman": 1.89,
+          "toplam": 3.72,
+          "cizgiler": [
+            {
+              "cizgi": 3.5,
+              "ust": 0.5105
+            },
+            {
+              "cizgi": 4.5,
+              "ust": 0.3171
+            },
+            {
+              "cizgi": 5.5,
+              "ust": 0.1731
+            }
+          ]
+        },
+        "korner": {
+          "ev": 4.64,
+          "deplasman": 4.79,
+          "toplam": 9.43,
+          "cizgiler": [
+            {
+              "cizgi": 8.5,
+              "ust": 0.5891
+            },
+            {
+              "cizgi": 9.5,
+              "ust": 0.4658
+            },
+            {
+              "cizgi": 10.5,
+              "ust": 0.3502
+            }
+          ]
+        },
+        "sut": {
+          "ev": 11.8,
+          "deplasman": 11.25,
+          "toplam": 23.05
+        },
+        "isabetli_sut": {
+          "ev": 3.3,
+          "deplasman": 4.02,
+          "toplam": 7.33
+        },
+        "kirmizi_kart": {
+          "ev": 0.08,
+          "deplasman": 0.09,
+          "toplam": 0.17,
+          "p_en_az_bir": 0.1411,
+          "dusuk_guven": true
+        }
+      },
+      "yorgunluk": {
+        "ev_dinlenme": 14,
+        "dep_dinlenme": 15,
+        "ev_avrupa": false,
+        "dep_avrupa": false,
+        "ev_yorgun": false,
+        "dep_yorgun": false,
+        "etki_uygulandi": false
+      },
+      "xg_modeli": {
+        "p_ev": 0.2842,
+        "p_beraberlik": 0.2677,
+        "p_deplasman": 0.4482,
+        "xg_ev": 1.05,
+        "xg_deplasman": 1.39,
+        "mac_sayisi": 146,
+        "agirlik": 0.5,
+        "bitiricilik": {
+          "ev": {
+            "mac": 7,
+            "gol": 8,
+            "xg": 9.8,
+            "yenilen": 9,
+            "xga": 7.35,
+            "atak_oran": 0.816,
+            "savunma_oran": 1.224,
+            "atak_carpan": 0.964,
+            "savunma_carpan": 1.035
+          },
+          "dep": {
+            "mac": 8,
+            "gol": 11,
+            "xg": 10.0,
+            "yenilen": 11,
+            "xga": 6.0,
+            "atak_oran": 1.1,
+            "savunma_oran": 1.833,
+            "atak_carpan": 1.02,
+            "savunma_carpan": 1.109
+          },
+          "carpan_ev": 1.069,
+          "carpan_dep": 1.056
+        }
+      },
+      "eslesme": {
+        "mac": 3,
+        "ev_gol": 4,
+        "dep_gol": 5,
+        "beklenen_ev": 3.11,
+        "beklenen_dep": 3.89,
+        "carpan_ev": 1.095,
+        "carpan_dep": 1.095,
+        "son": [
+          {
+            "tarih": "2024-05-20",
+            "skor": "3-3"
+          },
+          {
+            "tarih": "2025-05-04",
+            "skor": "1-1"
+          },
+          {
+            "tarih": "2025-12-14",
+            "skor": "0-1"
+          }
+        ],
+        "uygulandi": false
+      },
+      "topla_oynama_farki": -1.3,
+      "kadro": {
+        "lam": 1.0368,
+        "mu": 1.2974,
+        "uygulandi": false,
+        "girilen": null
+      }
+    },
+    {
+      "lig": "La Liga",
+      "lig_kodu": "SP1",
+      "tarih": "2027-01-03",
+      "saat": "23:00",
+      "ev": "Celta",
+      "deplasman": "La Coruna",
+      "p_ev": 0.5231,
+      "p_beraberlik": 0.2644,
+      "p_deplasman": 0.2125,
+      "xg_ev": 1.61,
+      "xg_deplasman": 0.94,
+      "ust_2_5": 0.4679,
+      "kg_var": 0.4942,
+      "olasi_skorlar": [
+        {
+          "skor": "1-1",
+          "p": 0.1257
+        },
+        {
+          "skor": "1-0",
+          "p": 0.1186
+        },
+        {
+          "skor": "2-0",
+          "p": 0.1013
+        },
+        {
+          "skor": "2-1",
+          "p": 0.0951
+        },
+        {
+          "skor": "0-0",
+          "p": 0.0859
+        }
+      ],
+      "tutarli_skor": {
+        "sonuc": "1",
+        "skor": "1-0",
+        "p": 0.1186
+      },
+      "form_ev": "M M M B M",
+      "form_deplasman": "M M G B M",
+      "elo_ev": 1446,
+      "elo_deplasman": 1416,
+      "piyasa": null,
+      "skor_matrisi": [
+        [
+          0.0859,
+          0.0661,
+          0.0345,
+          0.0108,
+          0.0025,
+          0.0005
+        ],
+        [
+          0.1186,
+          0.1257,
+          0.0555,
+          0.0173,
+          0.0041,
+          0.0008
+        ],
+        [
+          0.1013,
+          0.0951,
+          0.0446,
+          0.0139,
+          0.0033,
+          0.0006
+        ],
+        [
+          0.0543,
+          0.0509,
+          0.0239,
+          0.0075,
+          0.0018,
+          0.0003
+        ],
+        [
+          0.0218,
+          0.0205,
+          0.0096,
+          0.003,
+          0.0007,
+          0.0001
+        ],
+        [
+          0.007,
+          0.0066,
+          0.0031,
+          0.001,
+          0.0002,
+          0.0
+        ]
+      ],
+      "az_veri": [],
+      "ilk_yari": {
+        "p_ev": 0.3751,
+        "p_beraberlik": 0.4373,
+        "p_deplasman": 0.1876,
+        "xg_ev": 0.69,
+        "xg_deplasman": 0.41,
+        "ust_0_5": 0.6671,
+        "ust_1_5": 0.3009,
+        "ilk_yari_gol_payi": 0.432
+      },
+      "iy_ms": [
+        {
+          "kod": "1/1",
+          "p": 0.314
+        },
+        {
+          "kod": "X/1",
+          "p": 0.1836
+        },
+        {
+          "kod": "X/X",
+          "p": 0.1676
+        },
+        {
+          "kod": "2/2",
+          "p": 0.1138
+        },
+        {
+          "kod": "X/2",
+          "p": 0.086
+        },
+        {
+          "kod": "1/X",
+          "p": 0.0484
+        },
+        {
+          "kod": "2/X",
+          "p": 0.0484
+        },
+        {
+          "kod": "2/1",
+          "p": 0.0254
+        },
+        {
+          "kod": "1/2",
+          "p": 0.0127
+        }
+      ],
+      "gol_dakika": {
+        "araliklar": [
+          {
+            "aralik": "0-15",
+            "p_gol": 0.2684
+          },
+          {
+            "aralik": "16-30",
+            "p_gol": 0.304
+          },
+          {
+            "aralik": "31-45+",
+            "p_gol": 0.3462
+          },
+          {
+            "aralik": "46-60",
+            "p_gol": 0.3384
+          },
+          {
+            "aralik": "61-75",
+            "p_gol": 0.3553
+          },
+          {
+            "aralik": "76-90+",
+            "p_gol": 0.4478
+          }
+        ],
+        "ilk_gol_30_once": 0.4908,
+        "golsuz": 0.0859,
+        "ilk_golu_ev": 0.5773,
+        "ilk_golu_deplasman": 0.3368
+      },
+      "istatistikler": {
+        "sari_kart": {
+          "ev": 1.96,
+          "deplasman": 2.07,
+          "toplam": 4.03,
+          "cizgiler": [
+            {
+              "cizgi": 3.5,
+              "ust": 0.5719
+            },
+            {
+              "cizgi": 4.5,
+              "ust": 0.3766
+            },
+            {
+              "cizgi": 5.5,
+              "ust": 0.2192
+            }
+          ]
+        },
+        "korner": {
+          "ev": 4.95,
+          "deplasman": 4.21,
+          "toplam": 9.16,
+          "cizgiler": [
+            {
+              "cizgi": 8.5,
+              "ust": 0.5556
+            },
+            {
+              "cizgi": 9.5,
+              "ust": 0.4317
+            },
+            {
+              "cizgi": 10.5,
+              "ust": 0.3185
+            }
+          ]
+        },
+        "sut": {
+          "ev": 14.18,
+          "deplasman": 9.7,
+          "toplam": 23.88
+        },
+        "isabetli_sut": {
+          "ev": 5.0,
+          "deplasman": 3.47,
+          "toplam": 8.47
+        },
+        "kirmizi_kart": {
+          "ev": 0.13,
+          "deplasman": 0.13,
+          "toplam": 0.26,
+          "p_en_az_bir": 0.2261,
+          "dusuk_guven": true
+        }
+      },
+      "yorgunluk": {
+        "ev_dinlenme": 14,
+        "dep_dinlenme": 14,
+        "ev_avrupa": false,
+        "dep_avrupa": false,
+        "ev_yorgun": false,
+        "dep_yorgun": false,
+        "etki_uygulandi": false
+      },
+      "xg_modeli": null,
+      "eslesme": {
+        "mac": 0,
+        "uygulandi": false
+      },
+      "topla_oynama_farki": null,
+      "kadro": {
+        "lam": 1.6078,
+        "mu": 0.9382,
+        "uygulandi": false,
+        "girilen": null
+      }
     }
   ],
   "kadro_ligler": {
@@ -14572,6 +17982,225 @@
         "F": 0.1
       },
       "takimlar": {
+        "Ath Bilbao": [
+          {
+            "id": "187215",
+            "ad": "Unai Simón",
+            "mevki": "G",
+            "no": 1,
+            "onem": 1.0
+          },
+          {
+            "id": "8204",
+            "ad": "Yuri Berchiche",
+            "mevki": "D",
+            "no": 17,
+            "onem": 0.894
+          },
+          {
+            "id": "186299",
+            "ad": "Aymeric Laporte",
+            "mevki": "D",
+            "no": 14,
+            "onem": 0.874
+          },
+          {
+            "id": "186801",
+            "ad": "Iñaki Williams",
+            "mevki": "F",
+            "no": 9,
+            "onem": 0.819
+          },
+          {
+            "id": "187032",
+            "ad": "Álex Berenguer",
+            "mevki": "M",
+            "no": 7,
+            "onem": 0.778
+          },
+          {
+            "id": "21427714",
+            "ad": "Robert Navarro",
+            "mevki": "M",
+            "no": 23,
+            "onem": 0.697
+          },
+          {
+            "id": "37297544",
+            "ad": "Nico Williams",
+            "mevki": "M",
+            "no": 10,
+            "onem": 0.682
+          },
+          {
+            "id": "37590338",
+            "ad": "Beñat Gerenabarrena",
+            "mevki": "M",
+            "no": 24,
+            "onem": 0.626
+          },
+          {
+            "id": "37568662",
+            "ad": "Hugo Rincón",
+            "mevki": "D",
+            "no": 15,
+            "onem": 0.567
+          },
+          {
+            "id": "186063",
+            "ad": "Iñigo Ruiz de Galarreta Etxeberria",
+            "mevki": "M",
+            "no": 16,
+            "onem": 0.551
+          },
+          {
+            "id": "37714620",
+            "ad": "Peio Canales Urtasun",
+            "mevki": "M",
+            "no": 28,
+            "onem": 0.537
+          },
+          {
+            "id": "22158925",
+            "ad": "Oihan Sancet",
+            "mevki": "M",
+            "no": 8,
+            "onem": 0.496
+          },
+          {
+            "id": "24081488",
+            "ad": "Aitor Paredes",
+            "mevki": "D",
+            "no": 4,
+            "onem": 0.459
+          },
+          {
+            "id": "187035",
+            "ad": "Yeray Álvarez",
+            "mevki": "D",
+            "no": 5,
+            "onem": 0.353
+          },
+          {
+            "id": "2510665",
+            "ad": "Jesús Areso",
+            "mevki": "D",
+            "no": 12,
+            "onem": 0.347
+          },
+          {
+            "id": "3510288",
+            "ad": "Dani Vivian",
+            "mevki": "D",
+            "no": 3,
+            "onem": 0.3
+          },
+          {
+            "id": "34422783",
+            "ad": "Mikel Jauregizar",
+            "mevki": "M",
+            "no": 18,
+            "onem": 0.258
+          },
+          {
+            "id": "37544434",
+            "ad": "Maroan Sannadi",
+            "mevki": "F",
+            "no": 21,
+            "onem": 0.248
+          },
+          {
+            "id": "37603817",
+            "ad": "J. Louis-Jean",
+            "mevki": "D",
+            "no": 31,
+            "onem": 0.236
+          },
+          {
+            "id": "25922178",
+            "ad": "Beñat Prados",
+            "mevki": "M",
+            "no": 6,
+            "onem": 0.102
+          },
+          {
+            "id": "37590340",
+            "ad": "Alejandro Rego",
+            "mevki": "M",
+            "no": 20,
+            "onem": 0.071
+          },
+          {
+            "id": "190168",
+            "ad": "Gorka Guruzeta",
+            "mevki": "F",
+            "no": 11,
+            "onem": 0.049
+          },
+          {
+            "id": "37749912",
+            "ad": "Christian Imga",
+            "mevki": "F",
+            "no": 33,
+            "onem": 0.024
+          },
+          {
+            "id": "37714623",
+            "ad": "Txus Vizcay",
+            "mevki": "F",
+            "no": 34,
+            "onem": 0.011
+          },
+          {
+            "id": "37526514",
+            "ad": "Nico Serrano",
+            "mevki": "F",
+            "no": 22,
+            "onem": 0.004
+          },
+          {
+            "id": "37568219",
+            "ad": "Álex Padilla",
+            "mevki": "G",
+            "no": 13,
+            "onem": 0.0
+          },
+          {
+            "id": "37590336",
+            "ad": "Unai Egiluz",
+            "mevki": "D",
+            "no": 13,
+            "onem": 0.0
+          },
+          {
+            "id": "37592130",
+            "ad": "Adama Boiro",
+            "mevki": "D",
+            "no": 19,
+            "onem": 0.0
+          },
+          {
+            "id": "37683161",
+            "ad": "Iker Monreal",
+            "mevki": "D",
+            "no": 30,
+            "onem": 0.0
+          },
+          {
+            "id": "37743771",
+            "ad": "Selton Sánchez",
+            "mevki": "M",
+            "no": 44,
+            "onem": 0.0
+          },
+          {
+            "id": "37289307",
+            "ad": "Álvaro Djaló",
+            "mevki": "F",
+            "no": 25,
+            "onem": 0.0
+          }
+        ],
         "Ath Madrid": [
           {
             "id": "159276",
@@ -15038,6 +18667,437 @@
             "onem": 0.0
           }
         ],
+        "Celta": [
+          {
+            "id": "130199",
+            "ad": "Ionuț Radu",
+            "mevki": "G",
+            "no": 13,
+            "onem": 1.0
+          },
+          {
+            "id": "24799857",
+            "ad": "Ilaix Moriba",
+            "mevki": "M",
+            "no": 6,
+            "onem": 0.883
+          },
+          {
+            "id": "37586673",
+            "ad": "Yoel Lago",
+            "mevki": "D",
+            "no": 18,
+            "onem": 0.849
+          },
+          {
+            "id": "37316505",
+            "ad": "Javi Rueda",
+            "mevki": "M",
+            "no": 17,
+            "onem": 0.691
+          },
+          {
+            "id": "6006071",
+            "ad": "Sergio Carreira",
+            "mevki": "M",
+            "no": 5,
+            "onem": 0.656
+          },
+          {
+            "id": "22859283",
+            "ad": "Ferran Jutglà",
+            "mevki": "F",
+            "no": 9,
+            "onem": 0.631
+          },
+          {
+            "id": "1128",
+            "ad": "Marcos Alonso",
+            "mevki": "D",
+            "no": 3,
+            "onem": 0.614
+          },
+          {
+            "id": "37586671",
+            "ad": "Hugo Álvarez",
+            "mevki": "M",
+            "no": 23,
+            "onem": 0.594
+          },
+          {
+            "id": "13653174",
+            "ad": "Sebastián Cáceres",
+            "mevki": "D",
+            "no": 21,
+            "onem": 0.453
+          },
+          {
+            "id": "37585284",
+            "ad": "Pablo Durán",
+            "mevki": "F",
+            "no": 11,
+            "onem": 0.45
+          },
+          {
+            "id": "37591583",
+            "ad": "Miguel Román",
+            "mevki": "M",
+            "no": 8,
+            "onem": 0.442
+          },
+          {
+            "id": "446998",
+            "ad": "Aleix Febas",
+            "mevki": "M",
+            "no": 14,
+            "onem": 0.432
+          },
+          {
+            "id": "190049",
+            "ad": "Javi Galán",
+            "mevki": "D",
+            "no": 22,
+            "onem": 0.41
+          },
+          {
+            "id": "37652784",
+            "ad": "Javi Rodríguez",
+            "mevki": "D",
+            "no": 20,
+            "onem": 0.408
+          },
+          {
+            "id": "25922180",
+            "ad": "Álvaro Núñez",
+            "mevki": "D",
+            "no": 15,
+            "onem": 0.393
+          },
+          {
+            "id": "37316546",
+            "ad": "Hugo González",
+            "mevki": "F",
+            "no": 16,
+            "onem": 0.391
+          },
+          {
+            "id": "37528864",
+            "ad": "Williot Swedberg",
+            "mevki": "F",
+            "no": 19,
+            "onem": 0.39
+          },
+          {
+            "id": "800",
+            "ad": "Iago Aspas",
+            "mevki": "F",
+            "no": 10,
+            "onem": 0.32
+          },
+          {
+            "id": "37527863",
+            "ad": "Couhaib Driouech",
+            "mevki": "F",
+            "no": 24,
+            "onem": 0.27
+          },
+          {
+            "id": "190919",
+            "ad": "Carl Starfelt",
+            "mevki": "D",
+            "no": 2,
+            "onem": 0.2
+          },
+          {
+            "id": "37766765",
+            "ad": "Andrés Antañón",
+            "mevki": "M",
+            "no": 28,
+            "onem": 0.163
+          },
+          {
+            "id": "29720457",
+            "ad": "Hugo Burcio",
+            "mevki": "M",
+            "no": 30,
+            "onem": 0.149
+          },
+          {
+            "id": "186864",
+            "ad": "Borja Iglesias",
+            "mevki": "F",
+            "no": 7,
+            "onem": 0.087
+          },
+          {
+            "id": "37616238",
+            "ad": "Jones El-Abdellaoui",
+            "mevki": "M",
+            "no": 39,
+            "onem": 0.071
+          },
+          {
+            "id": "37715699",
+            "ad": "Abdoulaye Faye",
+            "mevki": "D",
+            "no": 4,
+            "onem": 0.051
+          },
+          {
+            "id": "186961",
+            "ad": "Iván Villar",
+            "mevki": "G",
+            "no": 25,
+            "onem": 0.0
+          },
+          {
+            "id": "438751",
+            "ad": "Altay Bayındır",
+            "mevki": "G",
+            "no": 1,
+            "onem": 0.0
+          },
+          {
+            "id": "37619810",
+            "ad": "Kike Ribes",
+            "mevki": "D",
+            "no": 27,
+            "onem": 0.0
+          },
+          {
+            "id": "37746835",
+            "ad": "Ángel Arcos",
+            "mevki": "F",
+            "no": 31,
+            "onem": 0.0
+          }
+        ],
+        "Elche": [
+          {
+            "id": "213939",
+            "ad": "Matías Dituro",
+            "mevki": "G",
+            "no": 1,
+            "onem": 1.0
+          },
+          {
+            "id": "4545453",
+            "ad": "Víctor Chust",
+            "mevki": "D",
+            "no": 23,
+            "onem": 1.0
+          },
+          {
+            "id": "7698447",
+            "ad": "Germán Valera",
+            "mevki": "F",
+            "no": 11,
+            "onem": 0.898
+          },
+          {
+            "id": "37747012",
+            "ad": "Javi Morcillo",
+            "mevki": "M",
+            "no": 47,
+            "onem": 0.818
+          },
+          {
+            "id": "37570534",
+            "ad": "Roy Revivo",
+            "mevki": "D",
+            "no": 3,
+            "onem": 0.781
+          },
+          {
+            "id": "448372",
+            "ad": "Gonzalo Villar",
+            "mevki": "M",
+            "no": 12,
+            "onem": 0.766
+          },
+          {
+            "id": "37297042",
+            "ad": "Fer Niño",
+            "mevki": "F",
+            "no": 14,
+            "onem": 0.72
+          },
+          {
+            "id": "37726748",
+            "ad": "Buba Sangaré",
+            "mevki": "D",
+            "no": 2,
+            "onem": 0.668
+          },
+          {
+            "id": "37567286",
+            "ad": "Federico Redondo",
+            "mevki": "D",
+            "no": 5,
+            "onem": 0.568
+          },
+          {
+            "id": "37574526",
+            "ad": "Lucas Cepeda",
+            "mevki": "F",
+            "no": 21,
+            "onem": 0.516
+          },
+          {
+            "id": "452982",
+            "ad": "Tete Morente",
+            "mevki": "F",
+            "no": 20,
+            "onem": 0.498
+          },
+          {
+            "id": "96247",
+            "ad": "Thomas Lemar",
+            "mevki": "M",
+            "no": 18,
+            "onem": 0.459
+          },
+          {
+            "id": "37622253",
+            "ad": "Abiel Osorio",
+            "mevki": "F",
+            "no": 24,
+            "onem": 0.381
+          },
+          {
+            "id": "37568149",
+            "ad": "Facundo Buonanotte",
+            "mevki": "M",
+            "no": 10,
+            "onem": 0.364
+          },
+          {
+            "id": "37430918",
+            "ad": "Rubén Sánchez",
+            "mevki": "D",
+            "no": 22,
+            "onem": 0.331
+          },
+          {
+            "id": "37337129",
+            "ad": "Martim Neto",
+            "mevki": "M",
+            "no": 16,
+            "onem": 0.252
+          },
+          {
+            "id": "3510281",
+            "ad": "Marc Aguado",
+            "mevki": "M",
+            "no": 8,
+            "onem": 0.247
+          },
+          {
+            "id": "185961",
+            "ad": "Pedro Bigas",
+            "mevki": "D",
+            "no": 6,
+            "onem": 0.224
+          },
+          {
+            "id": "130140",
+            "ad": "Ezequiel Ponce",
+            "mevki": "F",
+            "no": 9,
+            "onem": 0.11
+          },
+          {
+            "id": "37728406",
+            "ad": "Ali Houary",
+            "mevki": "M",
+            "no": 29,
+            "onem": 0.101
+          },
+          {
+            "id": "37259638",
+            "ad": "David Affengruber",
+            "mevki": "D",
+            "no": 22,
+            "onem": 0.1
+          },
+          {
+            "id": "337588",
+            "ad": "Grady Diangana",
+            "mevki": "F",
+            "no": 19,
+            "onem": 0.063
+          },
+          {
+            "id": "189118",
+            "ad": "Josan",
+            "mevki": "M",
+            "no": 17,
+            "onem": 0.028
+          },
+          {
+            "id": "37656811",
+            "ad": "Matia Barzic",
+            "mevki": "D",
+            "no": 26,
+            "onem": 0.014
+          },
+          {
+            "id": "37593171",
+            "ad": "Alejandro Iturbe",
+            "mevki": "G",
+            "no": 13,
+            "onem": 0.0
+          },
+          {
+            "id": "436041",
+            "ad": "Bambo Diaby",
+            "mevki": "D",
+            "no": 4,
+            "onem": 0.0
+          },
+          {
+            "id": "37342991",
+            "ad": "Kevin Lomónaco",
+            "mevki": "D",
+            "no": 15,
+            "onem": 0.0
+          },
+          {
+            "id": "37714191",
+            "ad": "Nordin Al lal Milud",
+            "mevki": "F",
+            "no": 33,
+            "onem": 0.0
+          },
+          {
+            "id": "37737693",
+            "ad": "Umaru Konare Tounkara",
+            "mevki": "F",
+            "no": 36,
+            "onem": 0.0
+          },
+          {
+            "id": "38221616",
+            "ad": "Álvaro Padilla",
+            "mevki": "F",
+            "no": 30,
+            "onem": 0.0
+          },
+          {
+            "id": "37316864",
+            "ad": "Yago Santiago",
+            "mevki": "F",
+            "no": 7,
+            "onem": 0.0
+          },
+          {
+            "id": "37717843",
+            "ad": "Adam Boayar",
+            "mevki": "F",
+            "no": 32,
+            "onem": 0.0
+          }
+        ],
         "Espanol": [
           {
             "id": "185573",
@@ -15247,6 +19307,239 @@
             "ad": "Jofre Carreras",
             "mevki": "F",
             "no": 17,
+            "onem": 0.0
+          }
+        ],
+        "Getafe": [
+          {
+            "id": "186587",
+            "ad": "David Soria",
+            "mevki": "G",
+            "no": 13,
+            "onem": 1.0
+          },
+          {
+            "id": "24071",
+            "ad": "Nemanja Gudelj",
+            "mevki": "M",
+            "no": 8,
+            "onem": 0.916
+          },
+          {
+            "id": "37396571",
+            "ad": "Martín Satriano",
+            "mevki": "F",
+            "no": 10,
+            "onem": 0.854
+          },
+          {
+            "id": "63020",
+            "ad": "Dakonam Djené",
+            "mevki": "D",
+            "no": 2,
+            "onem": 0.803
+          },
+          {
+            "id": "186437",
+            "ad": "Johan Mojica",
+            "mevki": "D",
+            "no": 22,
+            "onem": 0.8
+          },
+          {
+            "id": "37316612",
+            "ad": "Ramón Terrats",
+            "mevki": "M",
+            "no": 11,
+            "onem": 0.749
+          },
+          {
+            "id": "26354",
+            "ad": "Enes Ünal",
+            "mevki": "F",
+            "no": 19,
+            "onem": 0.748
+          },
+          {
+            "id": "37656468",
+            "ad": "Andrés García",
+            "mevki": "M",
+            "no": 21,
+            "onem": 0.702
+          },
+          {
+            "id": "37601802",
+            "ad": "Mario Martín",
+            "mevki": "M",
+            "no": 6,
+            "onem": 0.592
+          },
+          {
+            "id": "523939",
+            "ad": "Orel Mangala",
+            "mevki": "M",
+            "no": 23,
+            "onem": 0.558
+          },
+          {
+            "id": "37332141",
+            "ad": "Francho Serrano",
+            "mevki": "M",
+            "no": 16,
+            "onem": 0.55
+          },
+          {
+            "id": "37332149",
+            "ad": "Iván Azón",
+            "mevki": "F",
+            "no": 20,
+            "onem": 0.472
+          },
+          {
+            "id": "37397231",
+            "ad": "Zaid Romero",
+            "mevki": "D",
+            "no": 24,
+            "onem": 0.416
+          },
+          {
+            "id": "31647",
+            "ad": "Daniel Carvajal",
+            "mevki": "D",
+            "no": 14,
+            "onem": 0.389
+          },
+          {
+            "id": "37571858",
+            "ad": "Sebastián Boselli",
+            "mevki": "D",
+            "no": 15,
+            "onem": 0.357
+          },
+          {
+            "id": "185579",
+            "ad": "Kiko Femenía",
+            "mevki": "D",
+            "no": 17,
+            "onem": 0.322
+          },
+          {
+            "id": "37772769",
+            "ad": "Jean Ives Valou",
+            "mevki": "D",
+            "no": 26,
+            "onem": 0.25
+          },
+          {
+            "id": "37757475",
+            "ad": "Davinchi",
+            "mevki": "D",
+            "no": 3,
+            "onem": 0.152
+          },
+          {
+            "id": "21781710",
+            "ad": "Abdel Abqar",
+            "mevki": "D",
+            "no": 5,
+            "onem": 0.123
+          },
+          {
+            "id": "37291195",
+            "ad": "Saba Sazonov",
+            "mevki": "D",
+            "no": 4,
+            "onem": 0.063
+          },
+          {
+            "id": "37750089",
+            "ad": "Alberto Risco",
+            "mevki": "M",
+            "no": 28,
+            "onem": 0.038
+          },
+          {
+            "id": "32744",
+            "ad": "Borja Mayoral",
+            "mevki": "F",
+            "no": 9,
+            "onem": 0.029
+          },
+          {
+            "id": "37905675",
+            "ad": "Óscar López",
+            "mevki": "M",
+            "no": 30,
+            "onem": 0.011
+          },
+          {
+            "id": "37591342",
+            "ad": "José Luis Pérez",
+            "mevki": "F",
+            "no": 32,
+            "onem": 0.007
+          },
+          {
+            "id": "37769397",
+            "ad": "Diego Ferrer",
+            "mevki": "G",
+            "no": 35,
+            "onem": 0.0
+          },
+          {
+            "id": "20315950",
+            "ad": "Jiri Letacek",
+            "mevki": "G",
+            "no": 1,
+            "onem": 0.0
+          },
+          {
+            "id": "37703288",
+            "ad": "Curro Burgos",
+            "mevki": "D",
+            "no": 29,
+            "onem": 0.0
+          },
+          {
+            "id": "37682966",
+            "ad": "Mohamed Yassine Hamdoune",
+            "mevki": "D",
+            "no": 31,
+            "onem": 0.0
+          },
+          {
+            "id": "37605593",
+            "ad": "Jesús Martínez",
+            "mevki": "M",
+            "no": 34,
+            "onem": 0.0
+          },
+          {
+            "id": "1410",
+            "ad": "Juanmi",
+            "mevki": "F",
+            "no": 7,
+            "onem": 0.0
+          },
+          {
+            "id": "37678216",
+            "ad": "Christantus Uche",
+            "mevki": "F",
+            "no": null,
+            "onem": 0.0
+          },
+          {
+            "id": "38219936",
+            "ad": "Ibrahima Danfakha",
+            "mevki": "F",
+            "no": 36,
+            "onem": 0.0
+          },
+          {
+            "id": "38221107",
+            "ad": "Ebrahima Drammeh",
+            "mevki": "F",
+            "no": 27,
             "onem": 0.0
           }
         ],
@@ -15462,6 +19755,225 @@
             "onem": 0.0
           }
         ],
+        "Malaga": [
+          {
+            "id": "446609",
+            "ad": "Alfonso Herrero",
+            "mevki": "G",
+            "no": 1,
+            "onem": 1.0
+          },
+          {
+            "id": "37308393",
+            "ad": "David Larrubia",
+            "mevki": "F",
+            "no": 10,
+            "onem": 0.916
+          },
+          {
+            "id": "37718104",
+            "ad": "Rafita Garrido",
+            "mevki": "D",
+            "no": 31,
+            "onem": 0.85
+          },
+          {
+            "id": "37571451",
+            "ad": "Ángel Recio",
+            "mevki": "D",
+            "no": 15,
+            "onem": 0.8
+          },
+          {
+            "id": "37640769",
+            "ad": "Chupe",
+            "mevki": "F",
+            "no": 9,
+            "onem": 0.773
+          },
+          {
+            "id": "37316508",
+            "ad": "Carlos Dotor",
+            "mevki": "M",
+            "no": 8,
+            "onem": 0.742
+          },
+          {
+            "id": "37594411",
+            "ad": "Dani Lorenzo",
+            "mevki": "M",
+            "no": 22,
+            "onem": 0.692
+          },
+          {
+            "id": "188749",
+            "ad": "Einar Galilea",
+            "mevki": "D",
+            "no": 4,
+            "onem": 0.612
+          },
+          {
+            "id": "12394118",
+            "ad": "Pablo Martínez",
+            "mevki": "M",
+            "no": 18,
+            "onem": 0.54
+          },
+          {
+            "id": "37656201",
+            "ad": "Adrián Niño Heredia",
+            "mevki": "F",
+            "no": 21,
+            "onem": 0.51
+          },
+          {
+            "id": "37325831",
+            "ad": "José Salinas",
+            "mevki": "D",
+            "no": 12,
+            "onem": 0.477
+          },
+          {
+            "id": "37297497",
+            "ad": "Carlos Puga",
+            "mevki": "D",
+            "no": 3,
+            "onem": 0.464
+          },
+          {
+            "id": "31217483",
+            "ad": "Ramón Enríquez",
+            "mevki": "M",
+            "no": 6,
+            "onem": 0.386
+          },
+          {
+            "id": "540508",
+            "ad": "Joaquín Muñoz",
+            "mevki": "F",
+            "no": 11,
+            "onem": 0.379
+          },
+          {
+            "id": "445831",
+            "ad": "Fernando Calero",
+            "mevki": "D",
+            "no": 20,
+            "onem": 0.37
+          },
+          {
+            "id": "37666757",
+            "ad": "Izan Merino",
+            "mevki": "M",
+            "no": 23,
+            "onem": 0.341
+          },
+          {
+            "id": "37650058",
+            "ad": "Adam Aznou",
+            "mevki": "D",
+            "no": 39,
+            "onem": 0.328
+          },
+          {
+            "id": "37592574",
+            "ad": "Rafa Rodríguez",
+            "mevki": "M",
+            "no": 14,
+            "onem": 0.279
+          },
+          {
+            "id": "17177580",
+            "ad": "Juan Cruz",
+            "mevki": "M",
+            "no": 19,
+            "onem": 0.182
+          },
+          {
+            "id": "540208",
+            "ad": "Juan Berrocal",
+            "mevki": "D",
+            "no": 25,
+            "onem": 0.117
+          },
+          {
+            "id": "20334484",
+            "ad": "Álex Pastor",
+            "mevki": "D",
+            "no": 5,
+            "onem": 0.1
+          },
+          {
+            "id": "446977",
+            "ad": "Eneko Jauregi",
+            "mevki": "F",
+            "no": 17,
+            "onem": 0.056
+          },
+          {
+            "id": "37552479",
+            "ad": "Haitam Abaida",
+            "mevki": "F",
+            "no": 7,
+            "onem": 0.027
+          },
+          {
+            "id": "194768",
+            "ad": "Jens Cajuste",
+            "mevki": "M",
+            "no": 2,
+            "onem": 0.019
+          },
+          {
+            "id": "37777466",
+            "ad": "Juan Francisco Fernández Martin",
+            "mevki": "F",
+            "no": 32,
+            "onem": 0.012
+          },
+          {
+            "id": "37603155",
+            "ad": "Carlos López",
+            "mevki": "G",
+            "no": 13,
+            "onem": 0.0
+          },
+          {
+            "id": "37558956",
+            "ad": "Andrés Céspedes",
+            "mevki": "G",
+            "no": 30,
+            "onem": 0.0
+          },
+          {
+            "id": "37336532",
+            "ad": "Diego Murillo",
+            "mevki": "D",
+            "no": 16,
+            "onem": 0.0
+          },
+          {
+            "id": "37922945",
+            "ad": "Joseph Otunenche Otu",
+            "mevki": "M",
+            "no": 28,
+            "onem": 0.0
+          },
+          {
+            "id": "37723837",
+            "ad": "Aarón Ochoa",
+            "mevki": "M",
+            "no": 35,
+            "onem": 0.0
+          },
+          {
+            "id": "27797020",
+            "ad": "Julen Lobete",
+            "mevki": "F",
+            "no": 24,
+            "onem": 0.0
+          }
+        ],
         "Osasuna": [
           {
             "id": "34700",
@@ -15650,6 +20162,705 @@
             "ad": "Asier Bonel",
             "mevki": "F",
             "no": 30,
+            "onem": 0.0
+          }
+        ],
+        "Real Madrid": [
+          {
+            "id": "96611",
+            "ad": "Kylian Mbappé",
+            "mevki": "F",
+            "no": 10,
+            "onem": 0.993
+          },
+          {
+            "id": "1314",
+            "ad": "Thibaut Courtois",
+            "mevki": "G",
+            "no": 1,
+            "onem": 0.9
+          },
+          {
+            "id": "100556",
+            "ad": "Ibrahima Konaté",
+            "mevki": "D",
+            "no": 16,
+            "onem": 0.9
+          },
+          {
+            "id": "37255840",
+            "ad": "Jude Bellingham",
+            "mevki": "M",
+            "no": 5,
+            "onem": 0.889
+          },
+          {
+            "id": "448448",
+            "ad": "Marc Cucurella",
+            "mevki": "D",
+            "no": 17,
+            "onem": 0.849
+          },
+          {
+            "id": "260862",
+            "ad": "Federico Valverde",
+            "mevki": "D",
+            "no": 8,
+            "onem": 0.791
+          },
+          {
+            "id": "37922937",
+            "ad": "Yan Diomande",
+            "mevki": "M",
+            "no": 25,
+            "onem": 0.76
+          },
+          {
+            "id": "37612542",
+            "ad": "Dean Huijsen",
+            "mevki": "D",
+            "no": 4,
+            "onem": 0.758
+          },
+          {
+            "id": "5270371",
+            "ad": "Aurélien Tchouaméni",
+            "mevki": "M",
+            "no": 14,
+            "onem": 0.698
+          },
+          {
+            "id": "37547467",
+            "ad": "Arda Güler",
+            "mevki": "M",
+            "no": 15,
+            "onem": 0.67
+          },
+          {
+            "id": "600687",
+            "ad": "Vinicius Junior",
+            "mevki": "F",
+            "no": 7,
+            "onem": 0.457
+          },
+          {
+            "id": "96353",
+            "ad": "Bernardo Silva",
+            "mevki": "M",
+            "no": 20,
+            "onem": 0.42
+          },
+          {
+            "id": "1917",
+            "ad": "Trent Alexander-Arnold",
+            "mevki": "D",
+            "no": 12,
+            "onem": 0.384
+          },
+          {
+            "id": "31837",
+            "ad": "Antonio Rüdiger",
+            "mevki": "D",
+            "no": 22,
+            "onem": 0.34
+          },
+          {
+            "id": "26027",
+            "ad": "Denzel Dumfries",
+            "mevki": "D",
+            "no": 24,
+            "onem": 0.308
+          },
+          {
+            "id": "23688922",
+            "ad": "Eduardo Camavinga",
+            "mevki": "M",
+            "no": 6,
+            "onem": 0.301
+          },
+          {
+            "id": "37537864",
+            "ad": "Álvaro Carreras",
+            "mevki": "D",
+            "no": 18,
+            "onem": 0.152
+          },
+          {
+            "id": "340342",
+            "ad": "Brahim Díaz",
+            "mevki": "M",
+            "no": 21,
+            "onem": 0.152
+          },
+          {
+            "id": "205983",
+            "ad": "Andriy Lunin",
+            "mevki": "G",
+            "no": 13,
+            "onem": 0.1
+          },
+          {
+            "id": "37647009",
+            "ad": "Endrick",
+            "mevki": "F",
+            "no": 9,
+            "onem": 0.093
+          },
+          {
+            "id": "37731112",
+            "ad": "Carlos Espí",
+            "mevki": "F",
+            "no": 19,
+            "onem": 0.021
+          },
+          {
+            "id": "460160",
+            "ad": "Éder Militão",
+            "mevki": "D",
+            "no": 3,
+            "onem": 0.006
+          },
+          {
+            "id": "37755701",
+            "ad": "Thiago Pitarch",
+            "mevki": "M",
+            "no": 27,
+            "onem": 0.001
+          },
+          {
+            "id": "37784298",
+            "ad": "Javi Navarro",
+            "mevki": "G",
+            "no": 31,
+            "onem": 0.0
+          },
+          {
+            "id": "37742497",
+            "ad": "Ilya Voloshyn",
+            "mevki": "G",
+            "no": 39,
+            "onem": 0.0
+          },
+          {
+            "id": "37656203",
+            "ad": "Sergio Mestre",
+            "mevki": "G",
+            "no": 26,
+            "onem": 0.0
+          },
+          {
+            "id": "98903",
+            "ad": "Ferland Mendy",
+            "mevki": "D",
+            "no": 23,
+            "onem": 0.0
+          },
+          {
+            "id": "37596373",
+            "ad": "Raúl Asencio",
+            "mevki": "D",
+            "no": 2,
+            "onem": 0.0
+          },
+          {
+            "id": "37738171",
+            "ad": "Mario Rivas",
+            "mevki": "D",
+            "no": 33,
+            "onem": 0.0
+          },
+          {
+            "id": "37726288",
+            "ad": "Jorge Cestero Sancho",
+            "mevki": "M",
+            "no": 29,
+            "onem": 0.0
+          },
+          {
+            "id": "37928185",
+            "ad": "Sergio Martínez",
+            "mevki": "M",
+            "no": 38,
+            "onem": 0.0
+          },
+          {
+            "id": "37753391",
+            "ad": "Alexis Ciria",
+            "mevki": "M",
+            "no": 36,
+            "onem": 0.0
+          },
+          {
+            "id": "7346228",
+            "ad": "Rodrygo",
+            "mevki": "F",
+            "no": 11,
+            "onem": 0.0
+          }
+        ],
+        "Santander": [
+          {
+            "id": "25922183",
+            "ad": "Julen Agirrezabala",
+            "mevki": "G",
+            "no": 13,
+            "onem": 1.0
+          },
+          {
+            "id": "533882",
+            "ad": "Iñigo Vicente",
+            "mevki": "M",
+            "no": 10,
+            "onem": 0.873
+          },
+          {
+            "id": "37739178",
+            "ad": "Yassir Zabiri",
+            "mevki": "F",
+            "no": 21,
+            "onem": 0.84
+          },
+          {
+            "id": "185400",
+            "ad": "Sergio Canales",
+            "mevki": "M",
+            "no": 20,
+            "onem": 0.839
+          },
+          {
+            "id": "21427729",
+            "ad": "Iván Martín",
+            "mevki": "M",
+            "no": 23,
+            "onem": 0.827
+          },
+          {
+            "id": "37756111",
+            "ad": "Jorge Salinas",
+            "mevki": "D",
+            "no": 17,
+            "onem": 0.797
+          },
+          {
+            "id": "37565251",
+            "ad": "Matteo Prati",
+            "mevki": "M",
+            "no": 18,
+            "onem": 0.759
+          },
+          {
+            "id": "37590934",
+            "ad": "Jeanuël Belocian",
+            "mevki": "D",
+            "no": 24,
+            "onem": 0.739
+          },
+          {
+            "id": "37316661",
+            "ad": "Álvaro Mantilla",
+            "mevki": "D",
+            "no": 2,
+            "onem": 0.732
+          },
+          {
+            "id": "25169144",
+            "ad": "Pablo Ramón",
+            "mevki": "D",
+            "no": 5,
+            "onem": 0.656
+          },
+          {
+            "id": "37722328",
+            "ad": "Pablo García Fernández",
+            "mevki": "F",
+            "no": 15,
+            "onem": 0.391
+          },
+          {
+            "id": "37718995",
+            "ad": "Iker Luque",
+            "mevki": "M",
+            "no": 19,
+            "onem": 0.376
+          },
+          {
+            "id": "162932",
+            "ad": "André Almeida",
+            "mevki": "M",
+            "no": 8,
+            "onem": 0.29
+          },
+          {
+            "id": "186983",
+            "ad": "Aarón Martín",
+            "mevki": "D",
+            "no": 3,
+            "onem": 0.273
+          },
+          {
+            "id": "537231",
+            "ad": "Manu Hernando",
+            "mevki": "D",
+            "no": 4,
+            "onem": 0.261
+          },
+          {
+            "id": "37543638",
+            "ad": "Facundo González",
+            "mevki": "D",
+            "no": 16,
+            "onem": 0.257
+          },
+          {
+            "id": "37691579",
+            "ad": "Pedro Felipe",
+            "mevki": "D",
+            "no": 22,
+            "onem": 0.243
+          },
+          {
+            "id": "3219728",
+            "ad": "Andrés Martín",
+            "mevki": "M",
+            "no": 11,
+            "onem": 0.222
+          },
+          {
+            "id": "187160",
+            "ad": "Asier Villalibre",
+            "mevki": "F",
+            "no": 12,
+            "onem": 0.138
+          },
+          {
+            "id": "9641315",
+            "ad": "Íñigo Sainz-Maza",
+            "mevki": "M",
+            "no": 6,
+            "onem": 0.136
+          },
+          {
+            "id": "37592183",
+            "ad": "Maguette Gueye",
+            "mevki": "M",
+            "no": 14,
+            "onem": 0.119
+          },
+          {
+            "id": "37578441",
+            "ad": "Gustavo Puerta",
+            "mevki": "M",
+            "no": 8,
+            "onem": 0.1
+          },
+          {
+            "id": "5283531",
+            "ad": "Giorgi Guliashvili",
+            "mevki": "F",
+            "no": 7,
+            "onem": 0.1
+          },
+          {
+            "id": "31625663",
+            "ad": "Juan Carlos Arana",
+            "mevki": "F",
+            "no": 9,
+            "onem": 0.067
+          },
+          {
+            "id": "37773103",
+            "ad": "Laro Gómez",
+            "mevki": "G",
+            "no": 31,
+            "onem": 0.0
+          },
+          {
+            "id": "37683780",
+            "ad": "Simon Eriksson",
+            "mevki": "G",
+            "no": 1,
+            "onem": 0.0
+          },
+          {
+            "id": "37728052",
+            "ad": "Carlos Sánchez Martos",
+            "mevki": "D",
+            "no": 30,
+            "onem": 0.0
+          },
+          {
+            "id": "37718993",
+            "ad": "Jorge Castellanos",
+            "mevki": "M",
+            "no": 33,
+            "onem": 0.0
+          },
+          {
+            "id": "38217601",
+            "ad": "Andrés Vallecillo Arce",
+            "mevki": "M",
+            "no": 29,
+            "onem": 0.0
+          },
+          {
+            "id": "37928185",
+            "ad": "Sergio Martínez",
+            "mevki": "M",
+            "no": 36,
+            "onem": 0.0
+          },
+          {
+            "id": "37656737",
+            "ad": "Hugo Martin",
+            "mevki": "M",
+            "no": 38,
+            "onem": 0.0
+          },
+          {
+            "id": "37737011",
+            "ad": "Diego Díaz",
+            "mevki": "M",
+            "no": 34,
+            "onem": 0.0
+          },
+          {
+            "id": "38221801",
+            "ad": "Hugo Pérez Sañudo",
+            "mevki": "F",
+            "no": 38,
+            "onem": 0.0
+          }
+        ],
+        "Sevilla": [
+          {
+            "id": "31892",
+            "ad": "Odysseas Vlachodimos",
+            "mevki": "G",
+            "no": 1,
+            "onem": 1.0
+          },
+          {
+            "id": "465803",
+            "ad": "Gabriel Suazo",
+            "mevki": "D",
+            "no": 17,
+            "onem": 0.997
+          },
+          {
+            "id": "22168912",
+            "ad": "Lucien Agoumé",
+            "mevki": "M",
+            "no": 6,
+            "onem": 0.997
+          },
+          {
+            "id": "445827",
+            "ad": "Juan Iglesias",
+            "mevki": "D",
+            "no": 2,
+            "onem": 0.98
+          },
+          {
+            "id": "37553227",
+            "ad": "Kike Salas",
+            "mevki": "D",
+            "no": 4,
+            "onem": 0.9
+          },
+          {
+            "id": "37595913",
+            "ad": "Andrés Castrín",
+            "mevki": "D",
+            "no": 5,
+            "onem": 0.851
+          },
+          {
+            "id": "3510051",
+            "ad": "Youssouf Fofana",
+            "mevki": "M",
+            "no": 24,
+            "onem": 0.786
+          },
+          {
+            "id": "32796138",
+            "ad": "Félix Correia",
+            "mevki": "M",
+            "no": 20,
+            "onem": 0.679
+          },
+          {
+            "id": "37559115",
+            "ad": "Lucas Stassin",
+            "mevki": "F",
+            "no": 19,
+            "onem": 0.524
+          },
+          {
+            "id": "37716641",
+            "ad": "Miguel Ángel Sierra Ortega",
+            "mevki": "M",
+            "no": 30,
+            "onem": 0.501
+          },
+          {
+            "id": "37422917",
+            "ad": "Robbie Ure",
+            "mevki": "F",
+            "no": 9,
+            "onem": 0.497
+          },
+          {
+            "id": "455799",
+            "ad": "Chidera Ejuke",
+            "mevki": "M",
+            "no": 21,
+            "onem": 0.433
+          },
+          {
+            "id": "37297313",
+            "ad": "Isaac Romero",
+            "mevki": "F",
+            "no": 16,
+            "onem": 0.35
+          },
+          {
+            "id": "106911",
+            "ad": "Giorgi Kochorashvili",
+            "mevki": "M",
+            "no": 8,
+            "onem": 0.307
+          },
+          {
+            "id": "188031",
+            "ad": "Jon Guridi",
+            "mevki": "M",
+            "no": 18,
+            "onem": 0.252
+          },
+          {
+            "id": "21802856",
+            "ad": "Arouna Sangante",
+            "mevki": "D",
+            "no": 12,
+            "onem": 0.22
+          },
+          {
+            "id": "1478864",
+            "ad": "Rubén Vargas",
+            "mevki": "M",
+            "no": 11,
+            "onem": 0.157
+          },
+          {
+            "id": "37590292",
+            "ad": "Manu Bueno",
+            "mevki": "M",
+            "no": 14,
+            "onem": 0.15
+          },
+          {
+            "id": "27440264",
+            "ad": "Peque Fernández",
+            "mevki": "F",
+            "no": 10,
+            "onem": 0.138
+          },
+          {
+            "id": "37596375",
+            "ad": "Julio Díaz",
+            "mevki": "D",
+            "no": 3,
+            "onem": 0.102
+          },
+          {
+            "id": "447491",
+            "ad": "Alfon González",
+            "mevki": "F",
+            "no": 7,
+            "onem": 0.073
+          },
+          {
+            "id": "37402078",
+            "ad": "José Ángel Carmona",
+            "mevki": "D",
+            "no": 22,
+            "onem": 0.07
+          },
+          {
+            "id": "37546904",
+            "ad": "Rafa Romero",
+            "mevki": "G",
+            "no": 33,
+            "onem": 0.0
+          },
+          {
+            "id": "37656778",
+            "ad": "Francisco Javier González Pérez",
+            "mevki": "G",
+            "no": 13,
+            "onem": 0.0
+          },
+          {
+            "id": "160145",
+            "ad": "Fábio Cardoso",
+            "mevki": "D",
+            "no": 15,
+            "onem": 0.0
+          },
+          {
+            "id": "219730",
+            "ad": "Marcão",
+            "mevki": "D",
+            "no": 23,
+            "onem": 0.0
+          },
+          {
+            "id": "37656048",
+            "ad": "Iker Ortín",
+            "mevki": "D",
+            "no": 34,
+            "onem": 0.0
+          },
+          {
+            "id": "37719429",
+            "ad": "Jesús Cruz",
+            "mevki": "M",
+            "no": 29,
+            "onem": 0.0
+          },
+          {
+            "id": "37602080",
+            "ad": "Oso",
+            "mevki": "M",
+            "no": 19,
+            "onem": 0.0
+          },
+          {
+            "id": "37753392",
+            "ad": "Nico Guillén",
+            "mevki": "M",
+            "no": 27,
+            "onem": 0.0
+          },
+          {
+            "id": "37656828",
+            "ad": "Eduardo Altozano Agudo",
+            "mevki": "M",
+            "no": 39,
+            "onem": 0.0
+          },
+          {
+            "id": "37928941",
+            "ad": "Manuel Ángel Castillo Rodríguez",
+            "mevki": "F",
+            "no": 26,
+            "onem": 0.0
+          },
+          {
+            "id": "37596403",
+            "ad": "Ibrahima Sow",
+            "mevki": "F",
+            "no": 37,
             "onem": 0.0
           }
         ],
@@ -16358,6 +21569,204 @@
             "no": null,
             "onem": 0.0
           }
+        ],
+        "Villarreal": [
+          {
+            "id": "37593154",
+            "ad": "Renato Veiga",
+            "mevki": "D",
+            "no": 12,
+            "onem": 0.9
+          },
+          {
+            "id": "2283",
+            "ad": "Péter Gulácsi",
+            "mevki": "G",
+            "no": 25,
+            "onem": 0.8
+          },
+          {
+            "id": "433169",
+            "ad": "Pape Gueye",
+            "mevki": "M",
+            "no": 18,
+            "onem": 0.699
+          },
+          {
+            "id": "37623379",
+            "ad": "Alex Freeman",
+            "mevki": "D",
+            "no": 3,
+            "onem": 0.687
+          },
+          {
+            "id": "37380649",
+            "ad": "Alberto Moleiro",
+            "mevki": "M",
+            "no": 10,
+            "onem": 0.684
+          },
+          {
+            "id": "31238822",
+            "ad": "Tajon Buchanan",
+            "mevki": "M",
+            "no": 17,
+            "onem": 0.636
+          },
+          {
+            "id": "1396",
+            "ad": "Ayoze Pérez",
+            "mevki": "F",
+            "no": 22,
+            "onem": 0.59
+          },
+          {
+            "id": "26328601",
+            "ad": "Sergi Cardona",
+            "mevki": "D",
+            "no": 23,
+            "onem": 0.568
+          },
+          {
+            "id": "13963088",
+            "ad": "Georges Mikautadze",
+            "mevki": "F",
+            "no": 9,
+            "onem": 0.551
+          },
+          {
+            "id": "189585",
+            "ad": "Santi Comesaña",
+            "mevki": "M",
+            "no": 14,
+            "onem": 0.514
+          },
+          {
+            "id": "37714190",
+            "ad": "Pau Navarro",
+            "mevki": "D",
+            "no": 6,
+            "onem": 0.48
+          },
+          {
+            "id": "37567261",
+            "ad": "Santiago Mouriño",
+            "mevki": "D",
+            "no": 15,
+            "onem": 0.448
+          },
+          {
+            "id": "186552",
+            "ad": "Gerard Moreno",
+            "mevki": "F",
+            "no": 7,
+            "onem": 0.411
+          },
+          {
+            "id": "37459024",
+            "ad": "Ilias Akhomach",
+            "mevki": "M",
+            "no": 11,
+            "onem": 0.406
+          },
+          {
+            "id": "31626779",
+            "ad": "Carlos Romero",
+            "mevki": "D",
+            "no": 20,
+            "onem": 0.402
+          },
+          {
+            "id": "37551076",
+            "ad": "Nathan Saliba",
+            "mevki": "M",
+            "no": 24,
+            "onem": 0.4
+          },
+          {
+            "id": "96656",
+            "ad": "Nicolas Pépé",
+            "mevki": "F",
+            "no": 19,
+            "onem": 0.392
+          },
+          {
+            "id": "38206446",
+            "ad": "Carlos Macià",
+            "mevki": "M",
+            "no": 16,
+            "onem": 0.359
+          },
+          {
+            "id": "335705",
+            "ad": "Juan Foyth",
+            "mevki": "D",
+            "no": 8,
+            "onem": 0.334
+          },
+          {
+            "id": "12394069",
+            "ad": "Logan Costa",
+            "mevki": "D",
+            "no": 2,
+            "onem": 0.292
+          },
+          {
+            "id": "37614807",
+            "ad": "Tani Oluwaseyi",
+            "mevki": "M",
+            "no": 21,
+            "onem": 0.223
+          },
+          {
+            "id": "37537789",
+            "ad": "Luiz Júnior",
+            "mevki": "G",
+            "no": 1,
+            "onem": 0.2
+          },
+          {
+            "id": "37747465",
+            "ad": "Nizar El Jmili",
+            "mevki": "F",
+            "no": 27,
+            "onem": 0.011
+          },
+          {
+            "id": "37556968",
+            "ad": "Rubén Gómez",
+            "mevki": "G",
+            "no": 13,
+            "onem": 0.0
+          },
+          {
+            "id": "37544311",
+            "ad": "Willy Kambwala",
+            "mevki": "D",
+            "no": 5,
+            "onem": 0.0
+          },
+          {
+            "id": "37937204",
+            "ad": "Cheikh Tidiane Thiam",
+            "mevki": "M",
+            "no": 30,
+            "onem": 0.0
+          },
+          {
+            "id": "37746954",
+            "ad": "Alassane Diatta",
+            "mevki": "M",
+            "no": 5,
+            "onem": 0.0
+          },
+          {
+            "id": "37752567",
+            "ad": "Joselillo Gaitán",
+            "mevki": "F",
+            "no": 28,
+            "onem": 0.0
+          }
         ]
       }
     },
@@ -16384,6 +21793,472 @@
         "F": 0.1
       },
       "takimlar": {
+        "Atalanta": [
+          {
+            "id": "22878016",
+            "ad": "Marco Carnesecchi",
+            "mevki": "G",
+            "no": 29,
+            "onem": 1.0
+          },
+          {
+            "id": "545244",
+            "ad": "Éderson",
+            "mevki": "M",
+            "no": 13,
+            "onem": 0.932
+          },
+          {
+            "id": "23269660",
+            "ad": "Charles De Ketelaere",
+            "mevki": "M",
+            "no": 17,
+            "onem": 0.913
+          },
+          {
+            "id": "37343966",
+            "ad": "Giorgio Scalvini",
+            "mevki": "D",
+            "no": 42,
+            "onem": 0.77
+          },
+          {
+            "id": "149150",
+            "ad": "Nikola Krstović",
+            "mevki": "F",
+            "no": 90,
+            "onem": 0.756
+          },
+          {
+            "id": "129440",
+            "ad": "Davide Zappacosta",
+            "mevki": "D",
+            "no": 77,
+            "onem": 0.62
+          },
+          {
+            "id": "37343963",
+            "ad": "Lorenzo Bernasconi",
+            "mevki": "D",
+            "no": 47,
+            "onem": 0.601
+          },
+          {
+            "id": "34455209",
+            "ad": "Jonathan Rowe",
+            "mevki": "F",
+            "no": 11,
+            "onem": 0.539
+          },
+          {
+            "id": "8417828",
+            "ad": "Raoul Bellanova",
+            "mevki": "D",
+            "no": 16,
+            "onem": 0.52
+          },
+          {
+            "id": "338180",
+            "ad": "Eljif Elmas",
+            "mevki": "M",
+            "no": 99,
+            "onem": 0.496
+          },
+          {
+            "id": "73603",
+            "ad": "Mario Pašalić",
+            "mevki": "M",
+            "no": 8,
+            "onem": 0.464
+          },
+          {
+            "id": "23288607",
+            "ad": "Nicola Zalewski",
+            "mevki": "M",
+            "no": 59,
+            "onem": 0.424
+          },
+          {
+            "id": "37539577",
+            "ad": "Thomas Kristensen",
+            "mevki": "D",
+            "no": 31,
+            "onem": 0.404
+          },
+          {
+            "id": "4545327",
+            "ad": "Gianluca Gaetano",
+            "mevki": "M",
+            "no": 70,
+            "onem": 0.402
+          },
+          {
+            "id": "23707373",
+            "ad": "Lazar Samardžić",
+            "mevki": "M",
+            "no": 10,
+            "onem": 0.399
+          },
+          {
+            "id": "37673342",
+            "ad": "Relja Obrić",
+            "mevki": "D",
+            "no": 40,
+            "onem": 0.389
+          },
+          {
+            "id": "31661",
+            "ad": "Sead Kolasinac",
+            "mevki": "D",
+            "no": 23,
+            "onem": 0.38
+          },
+          {
+            "id": "28931733",
+            "ad": "Odilon Kossounou",
+            "mevki": "D",
+            "no": 3,
+            "onem": 0.3
+          },
+          {
+            "id": "129906",
+            "ad": "Franck Kessié",
+            "mevki": "M",
+            "no": 19,
+            "onem": 0.28
+          },
+          {
+            "id": "30178",
+            "ad": "Gianluca Scamacca",
+            "mevki": "F",
+            "no": 9,
+            "onem": 0.253
+          },
+          {
+            "id": "13238937",
+            "ad": "Giacomo Raspadori",
+            "mevki": "F",
+            "no": 18,
+            "onem": 0.108
+          },
+          {
+            "id": "37438667",
+            "ad": "Kamaldeen Sulemana",
+            "mevki": "F",
+            "no": 7,
+            "onem": 0.032
+          },
+          {
+            "id": "37770688",
+            "ad": "Javison Idele",
+            "mevki": "M",
+            "no": 41,
+            "onem": 0.016
+          },
+          {
+            "id": "37773483",
+            "ad": "Mattia Sonzogni",
+            "mevki": "G",
+            "no": 51,
+            "onem": 0.0
+          },
+          {
+            "id": "129436",
+            "ad": "Marco Sportiello",
+            "mevki": "G",
+            "no": 57,
+            "onem": 0.0
+          },
+          {
+            "id": "37784805",
+            "ad": "Thomas Pompei",
+            "mevki": "G",
+            "no": 22,
+            "onem": 0.0
+          },
+          {
+            "id": "37612432",
+            "ad": "Paolo Vismara",
+            "mevki": "G",
+            "no": 95,
+            "onem": 0.0
+          },
+          {
+            "id": "37678619",
+            "ad": "Matteo Plaia",
+            "mevki": "D",
+            "no": 53,
+            "onem": 0.0
+          },
+          {
+            "id": "37740697",
+            "ad": "Jacopo Mirra",
+            "mevki": "D",
+            "no": 43,
+            "onem": 0.0
+          },
+          {
+            "id": "689021",
+            "ad": "Isak Hien",
+            "mevki": "D",
+            "no": 4,
+            "onem": 0.0
+          },
+          {
+            "id": "37694946",
+            "ad": "Digne Kaelas Pounga",
+            "mevki": "M",
+            "no": 45,
+            "onem": 0.0
+          },
+          {
+            "id": "37616125",
+            "ad": "Ibrahim Sulemana",
+            "mevki": "M",
+            "no": 6,
+            "onem": 0.0
+          },
+          {
+            "id": "1717",
+            "ad": "Marten de Roon",
+            "mevki": "M",
+            "no": 15,
+            "onem": 0.0
+          },
+          {
+            "id": "37722804",
+            "ad": "Federico Cassa",
+            "mevki": "M",
+            "no": 49,
+            "onem": 0.0
+          },
+          {
+            "id": "37688869",
+            "ad": "Sergej Levak",
+            "mevki": "M",
+            "no": 46,
+            "onem": 0.0
+          }
+        ],
+        "Bologna": [
+          {
+            "id": "6648042",
+            "ad": "Lewis Ferguson",
+            "mevki": "M",
+            "no": 19,
+            "onem": 1.0
+          },
+          {
+            "id": "129429",
+            "ad": "Federico Bernardeschi",
+            "mevki": "F",
+            "no": 10,
+            "onem": 0.837
+          },
+          {
+            "id": "34443308",
+            "ad": "Nicolò Cambiaghi",
+            "mevki": "F",
+            "no": 28,
+            "onem": 0.821
+          },
+          {
+            "id": "896234",
+            "ad": "Tommaso Pobega",
+            "mevki": "M",
+            "no": 4,
+            "onem": 0.817
+          },
+          {
+            "id": "129418",
+            "ad": "Lukasz Skorupski",
+            "mevki": "G",
+            "no": 1,
+            "onem": 0.8
+          },
+          {
+            "id": "25922235",
+            "ad": "Arthur Theate",
+            "mevki": "D",
+            "no": 3,
+            "onem": 0.748
+          },
+          {
+            "id": "3510260",
+            "ad": "Juan Miranda",
+            "mevki": "M",
+            "no": 33,
+            "onem": 0.686
+          },
+          {
+            "id": "37257793",
+            "ad": "Nadir Zortea",
+            "mevki": "M",
+            "no": 20,
+            "onem": 0.639
+          },
+          {
+            "id": "133391",
+            "ad": "Nicolò Casale",
+            "mevki": "D",
+            "no": 16,
+            "onem": 0.553
+          },
+          {
+            "id": "84495",
+            "ad": "Jens Odgaard",
+            "mevki": "F",
+            "no": 21,
+            "onem": 0.509
+          },
+          {
+            "id": "538449",
+            "ad": "Torbjørn Heggem",
+            "mevki": "D",
+            "no": 14,
+            "onem": 0.483
+          },
+          {
+            "id": "933",
+            "ad": "Matteo Darmian",
+            "mevki": "D",
+            "no": 36,
+            "onem": 0.476
+          },
+          {
+            "id": "24081699",
+            "ad": "Roberto Piccoli",
+            "mevki": "F",
+            "no": 91,
+            "onem": 0.468
+          },
+          {
+            "id": "25930741",
+            "ad": "Emil Holm",
+            "mevki": "D",
+            "no": 2,
+            "onem": 0.287
+          },
+          {
+            "id": "37692397",
+            "ad": "Eivind Helland",
+            "mevki": "D",
+            "no": 5,
+            "onem": 0.28
+          },
+          {
+            "id": "37550824",
+            "ad": "Rahim Alhassane",
+            "mevki": "D",
+            "no": 23,
+            "onem": 0.243
+          },
+          {
+            "id": "37459063",
+            "ad": "Samuel Mbangula",
+            "mevki": "F",
+            "no": 11,
+            "onem": 0.216
+          },
+          {
+            "id": "37722639",
+            "ad": "Massimo Pessina",
+            "mevki": "G",
+            "no": 25,
+            "onem": 0.2
+          },
+          {
+            "id": "132126",
+            "ad": "Riccardo Orsolini",
+            "mevki": "F",
+            "no": 7,
+            "onem": 0.188
+          },
+          {
+            "id": "37324989",
+            "ad": "Martin Vitík",
+            "mevki": "D",
+            "no": 41,
+            "onem": 0.141
+          },
+          {
+            "id": "37702869",
+            "ad": "Mikel Amondarain",
+            "mevki": "M",
+            "no": 8,
+            "onem": 0.118
+          },
+          {
+            "id": "74957",
+            "ad": "Nikola Moro",
+            "mevki": "M",
+            "no": 6,
+            "onem": 0.117
+          },
+          {
+            "id": "37609025",
+            "ad": "Jay Enem",
+            "mevki": "F",
+            "no": 22,
+            "onem": 0.107
+          },
+          {
+            "id": "37756346",
+            "ad": "Marco Libra",
+            "mevki": "M",
+            "no": 18,
+            "onem": 0.101
+          },
+          {
+            "id": "205978",
+            "ad": "Artem Dovbyk",
+            "mevki": "F",
+            "no": 9,
+            "onem": 0.083
+          },
+          {
+            "id": "3219641",
+            "ad": "Oussama El Azzouzi",
+            "mevki": "M",
+            "no": 17,
+            "onem": 0.049
+          },
+          {
+            "id": "127629",
+            "ad": "Lorenzo De Silvestri",
+            "mevki": "D",
+            "no": 29,
+            "onem": 0.036
+          },
+          {
+            "id": "37693254",
+            "ad": "Ukko Happonen",
+            "mevki": "G",
+            "no": 72,
+            "onem": 0.0
+          },
+          {
+            "id": "37756332",
+            "ad": "Matteo Franceschelli",
+            "mevki": "G",
+            "no": 82,
+            "onem": 0.0
+          },
+          {
+            "id": "37779379",
+            "ad": "Luca Lo Monaco",
+            "mevki": "M",
+            "no": 43,
+            "onem": 0.0
+          },
+          {
+            "id": "34455209",
+            "ad": "Jonathan Rowe",
+            "mevki": "F",
+            "no": 11,
+            "onem": 0.0
+          }
+        ],
         "Cagliari": [
           {
             "id": "22146095",
@@ -16642,6 +22517,253 @@
             "ad": "Kingstone Mutandwa",
             "mevki": "F",
             "no": 18,
+            "onem": 0.0
+          }
+        ],
+        "Como": [
+          {
+            "id": "37656089",
+            "ad": "Jacobo Ramón",
+            "mevki": "D",
+            "no": 4,
+            "onem": 0.934
+          },
+          {
+            "id": "3188026",
+            "ad": "Anastasios Douvikas",
+            "mevki": "F",
+            "no": 9,
+            "onem": 0.853
+          },
+          {
+            "id": "12036865",
+            "ad": "Lucas Da Cunha",
+            "mevki": "M",
+            "no": 7,
+            "onem": 0.843
+          },
+          {
+            "id": "37596384",
+            "ad": "Nico Paz",
+            "mevki": "M",
+            "no": 10,
+            "onem": 0.816
+          },
+          {
+            "id": "37341806",
+            "ad": "Yan Couto",
+            "mevki": "D",
+            "no": 27,
+            "onem": 0.81
+          },
+          {
+            "id": "97706",
+            "ad": "Jean Butez",
+            "mevki": "G",
+            "no": 1,
+            "onem": 0.7
+          },
+          {
+            "id": "382624",
+            "ad": "Luis Milla",
+            "mevki": "M",
+            "no": 6,
+            "onem": 0.643
+          },
+          {
+            "id": "31909",
+            "ad": "Marc Oliver Kempf",
+            "mevki": "D",
+            "no": 2,
+            "onem": 0.63
+          },
+          {
+            "id": "37545384",
+            "ad": "Máximo Perrone",
+            "mevki": "M",
+            "no": 5,
+            "onem": 0.608
+          },
+          {
+            "id": "37565263",
+            "ad": "Kaiki",
+            "mevki": "D",
+            "no": 16,
+            "onem": 0.519
+          },
+          {
+            "id": "37592787",
+            "ad": "Álex Valle Gómez",
+            "mevki": "D",
+            "no": 3,
+            "onem": 0.498
+          },
+          {
+            "id": "37550680",
+            "ad": "Martin Baturina",
+            "mevki": "M",
+            "no": 20,
+            "onem": 0.492
+          },
+          {
+            "id": "433500",
+            "ad": "Maxence Caqueret",
+            "mevki": "M",
+            "no": 8,
+            "onem": 0.476
+          },
+          {
+            "id": "37674290",
+            "ad": "Assane Diao",
+            "mevki": "M",
+            "no": 11,
+            "onem": 0.424
+          },
+          {
+            "id": "537117",
+            "ad": "Trevoh Chalobah",
+            "mevki": "D",
+            "no": 99,
+            "onem": 0.416
+          },
+          {
+            "id": "581000",
+            "ad": "Robert Sánchez",
+            "mevki": "G",
+            "no": 97,
+            "onem": 0.3
+          },
+          {
+            "id": "20716664",
+            "ad": "Samuele Ricci",
+            "mevki": "M",
+            "no": 21,
+            "onem": 0.274
+          },
+          {
+            "id": "32405608",
+            "ad": "Ivan Smolcic",
+            "mevki": "D",
+            "no": 28,
+            "onem": 0.233
+          },
+          {
+            "id": "133769",
+            "ad": "Moise Kean",
+            "mevki": "F",
+            "no": 90,
+            "onem": 0.147
+          },
+          {
+            "id": "37685911",
+            "ad": "Mattia Liberali",
+            "mevki": "M",
+            "no": 30,
+            "onem": 0.136
+          },
+          {
+            "id": "37722327",
+            "ad": "Jesús Rodríguez",
+            "mevki": "F",
+            "no": 17,
+            "onem": 0.114
+          },
+          {
+            "id": "37612037",
+            "ad": "Jayden Addai",
+            "mevki": "F",
+            "no": 42,
+            "onem": 0.074
+          },
+          {
+            "id": "37544311",
+            "ad": "Willy Kambwala",
+            "mevki": "D",
+            "no": 53,
+            "onem": 0.058
+          },
+          {
+            "id": "37741389",
+            "ad": "Adrian Lahdo",
+            "mevki": "M",
+            "no": 15,
+            "onem": 0.001
+          },
+          {
+            "id": "129855",
+            "ad": "Emil Audero",
+            "mevki": "G",
+            "no": 12,
+            "onem": 0.0
+          },
+          {
+            "id": "128951",
+            "ad": "Mauro Vigorito",
+            "mevki": "G",
+            "no": 22,
+            "onem": 0.0
+          },
+          {
+            "id": "37395404",
+            "ad": "Noel Törnqvist",
+            "mevki": "G",
+            "no": 21,
+            "onem": 0.0
+          },
+          {
+            "id": "133218",
+            "ad": "Alberto Dossena",
+            "mevki": "D",
+            "no": 13,
+            "onem": 0.0
+          },
+          {
+            "id": "129860",
+            "ad": "Edoardo Goldaniga",
+            "mevki": "D",
+            "no": 18,
+            "onem": 0.0
+          },
+          {
+            "id": "37906544",
+            "ad": "Cristiano De Paoli",
+            "mevki": "D",
+            "no": 55,
+            "onem": 0.0
+          },
+          {
+            "id": "37906751",
+            "ad": "Riccardo Cassano",
+            "mevki": "M",
+            "no": 49,
+            "onem": 0.0
+          },
+          {
+            "id": "37750157",
+            "ad": "Matteo Papaccioli",
+            "mevki": "M",
+            "no": 54,
+            "onem": 0.0
+          },
+          {
+            "id": "37332149",
+            "ad": "Iván Azón",
+            "mevki": "F",
+            "no": 90,
+            "onem": 0.0
+          },
+          {
+            "id": "129660",
+            "ad": "Álvaro Morata",
+            "mevki": "F",
+            "no": 23,
+            "onem": 0.0
+          },
+          {
+            "id": "38218632",
+            "ad": "Zebedee Kennedy",
+            "mevki": "F",
+            "no": 58,
             "onem": 0.0
           }
         ],
@@ -17372,6 +23494,486 @@
             "onem": 0.0
           }
         ],
+        "Inter": [
+          {
+            "id": "130117",
+            "ad": "Nicolò Barella",
+            "mevki": "M",
+            "no": 23,
+            "onem": 0.836
+          },
+          {
+            "id": "198062",
+            "ad": "Manuel Akanji",
+            "mevki": "D",
+            "no": 25,
+            "onem": 0.826
+          },
+          {
+            "id": "133797",
+            "ad": "Alessandro Bastoni",
+            "mevki": "D",
+            "no": 95,
+            "onem": 0.811
+          },
+          {
+            "id": "99000",
+            "ad": "Marcus Thuram",
+            "mevki": "F",
+            "no": 9,
+            "onem": 0.803
+          },
+          {
+            "id": "529414",
+            "ad": "Josep Martínez",
+            "mevki": "G",
+            "no": 1,
+            "onem": 0.8
+          },
+          {
+            "id": "13591496",
+            "ad": "Carlos Augusto",
+            "mevki": "D",
+            "no": 30,
+            "onem": 0.694
+          },
+          {
+            "id": "37423138",
+            "ad": "Andy Diouf",
+            "mevki": "M",
+            "no": 17,
+            "onem": 0.688
+          },
+          {
+            "id": "3861835",
+            "ad": "Yann Bisseck",
+            "mevki": "D",
+            "no": 31,
+            "onem": 0.651
+          },
+          {
+            "id": "129842",
+            "ad": "Federico Dimarco",
+            "mevki": "M",
+            "no": 32,
+            "onem": 0.63
+          },
+          {
+            "id": "129072",
+            "ad": "Piotr Zielinski",
+            "mevki": "M",
+            "no": 7,
+            "onem": 0.6
+          },
+          {
+            "id": "37596506",
+            "ad": "Pio Esposito",
+            "mevki": "F",
+            "no": 94,
+            "onem": 0.544
+          },
+          {
+            "id": "37683059",
+            "ad": "Petar Sučić",
+            "mevki": "M",
+            "no": 8,
+            "onem": 0.537
+          },
+          {
+            "id": "31825",
+            "ad": "Hakan Çalhanoğlu",
+            "mevki": "M",
+            "no": 20,
+            "onem": 0.479
+          },
+          {
+            "id": "333594",
+            "ad": "Lautaro Martínez",
+            "mevki": "F",
+            "no": 10,
+            "onem": 0.332
+          },
+          {
+            "id": "1835",
+            "ad": "Henrikh Mkhitaryan",
+            "mevki": "M",
+            "no": 22,
+            "onem": 0.308
+          },
+          {
+            "id": "35574",
+            "ad": "Benjamin Pavard",
+            "mevki": "D",
+            "no": 28,
+            "onem": 0.233
+          },
+          {
+            "id": "37533560",
+            "ad": "Ange-Yoan Bonny",
+            "mevki": "F",
+            "no": 14,
+            "onem": 0.233
+          },
+          {
+            "id": "7026573",
+            "ad": "Djed Spence",
+            "mevki": "M",
+            "no": 99,
+            "onem": 0.223
+          },
+          {
+            "id": "31284407",
+            "ad": "Luis Henrique",
+            "mevki": "M",
+            "no": 11,
+            "onem": 0.216
+          },
+          {
+            "id": "132128",
+            "ad": "Ivan Provedel",
+            "mevki": "G",
+            "no": 49,
+            "onem": 0.2
+          },
+          {
+            "id": "4545513",
+            "ad": "Curtis Jones",
+            "mevki": "M",
+            "no": 21,
+            "onem": 0.168
+          },
+          {
+            "id": "982",
+            "ad": "John Stones",
+            "mevki": "D",
+            "no": 6,
+            "onem": 0.093
+          },
+          {
+            "id": "37600650",
+            "ad": "Aleksandar Stanković",
+            "mevki": "M",
+            "no": 5,
+            "onem": 0.091
+          },
+          {
+            "id": "37745342",
+            "ad": "Matteo Lavelli",
+            "mevki": "F",
+            "no": 53,
+            "onem": 0.006
+          },
+          {
+            "id": "37729673",
+            "ad": "Alain Taho",
+            "mevki": "G",
+            "no": 40,
+            "onem": 0.0
+          },
+          {
+            "id": "132278",
+            "ad": "Raffaele Di Gennaro",
+            "mevki": "G",
+            "no": 12,
+            "onem": 0.0
+          },
+          {
+            "id": "37732501",
+            "ad": "Leon Jakirović",
+            "mevki": "D",
+            "no": 51,
+            "onem": 0.0
+          },
+          {
+            "id": "37722641",
+            "ad": "Leonardo Bovio",
+            "mevki": "D",
+            "no": 46,
+            "onem": 0.0
+          },
+          {
+            "id": "37716335",
+            "ad": "Mattia Mosconi",
+            "mevki": "F",
+            "no": 48,
+            "onem": 0.0
+          },
+          {
+            "id": "37769191",
+            "ad": "Jamal Iddrissou",
+            "mevki": "F",
+            "no": 52,
+            "onem": 0.0
+          }
+        ],
+        "Juventus": [
+          {
+            "id": "133779",
+            "ad": "Guglielmo Vicario",
+            "mevki": "G",
+            "no": 25,
+            "onem": 1.0
+          },
+          {
+            "id": "1167415",
+            "ad": "Bremer",
+            "mevki": "D",
+            "no": 3,
+            "onem": 1.0
+          },
+          {
+            "id": "14726357",
+            "ad": "Pierre Kalulu",
+            "mevki": "D",
+            "no": 15,
+            "onem": 1.0
+          },
+          {
+            "id": "432872",
+            "ad": "Randal Kolo Muani",
+            "mevki": "F",
+            "no": 9,
+            "onem": 0.94
+          },
+          {
+            "id": "225000",
+            "ad": "Douglas Luiz",
+            "mevki": "M",
+            "no": 12,
+            "onem": 0.93
+          },
+          {
+            "id": "237695",
+            "ad": "Jhon Lucumí",
+            "mevki": "D",
+            "no": 26,
+            "onem": 0.913
+          },
+          {
+            "id": "450031",
+            "ad": "Zeki Çelik",
+            "mevki": "D",
+            "no": 2,
+            "onem": 0.589
+          },
+          {
+            "id": "608189",
+            "ad": "Weston McKennie",
+            "mevki": "M",
+            "no": 22,
+            "onem": 0.583
+          },
+          {
+            "id": "37649990",
+            "ad": "Kerim Alajbegovic",
+            "mevki": "F",
+            "no": 17,
+            "onem": 0.522
+          },
+          {
+            "id": "29184",
+            "ad": "Teun Koopmeiners",
+            "mevki": "M",
+            "no": 8,
+            "onem": 0.454
+          },
+          {
+            "id": "32777430",
+            "ad": "Nick Woltemade",
+            "mevki": "F",
+            "no": 27,
+            "onem": 0.45
+          },
+          {
+            "id": "37328006",
+            "ad": "Francisco Conceição",
+            "mevki": "F",
+            "no": 7,
+            "onem": 0.404
+          },
+          {
+            "id": "215532",
+            "ad": "Nico González",
+            "mevki": "M",
+            "no": 31,
+            "onem": 0.394
+          },
+          {
+            "id": "37342694",
+            "ad": "Pape Matar Sarr",
+            "mevki": "M",
+            "no": 29,
+            "onem": 0.34
+          },
+          {
+            "id": "2158213",
+            "ad": "Edon Zhegrova",
+            "mevki": "F",
+            "no": 11,
+            "onem": 0.252
+          },
+          {
+            "id": "4637",
+            "ad": "Jérémie Boga",
+            "mevki": "M",
+            "no": 13,
+            "onem": 0.238
+          },
+          {
+            "id": "37261430",
+            "ad": "Juan Cabal",
+            "mevki": "D",
+            "no": 32,
+            "onem": 0.212
+          },
+          {
+            "id": "37260234",
+            "ad": "Andrea Cambiaso",
+            "mevki": "D",
+            "no": 20,
+            "onem": 0.208
+          },
+          {
+            "id": "37533245",
+            "ad": "Federico Gatti",
+            "mevki": "D",
+            "no": 4,
+            "onem": 0.203
+          },
+          {
+            "id": "129890",
+            "ad": "Manuel Locatelli",
+            "mevki": "M",
+            "no": 5,
+            "onem": 0.2
+          },
+          {
+            "id": "7655",
+            "ad": "Lloyd Kelly",
+            "mevki": "D",
+            "no": 6,
+            "onem": 0.087
+          },
+          {
+            "id": "16827175",
+            "ad": "Jonathan David",
+            "mevki": "F",
+            "no": 30,
+            "onem": 0.063
+          },
+          {
+            "id": "37732903",
+            "ad": "Jeff Ekhator",
+            "mevki": "F",
+            "no": 18,
+            "onem": 0.013
+          },
+          {
+            "id": "37594990",
+            "ad": "Justin Oboavwoduo",
+            "mevki": "F",
+            "no": 45,
+            "onem": 0.003
+          },
+          {
+            "id": "130701",
+            "ad": "Carlo Pinsoglio",
+            "mevki": "G",
+            "no": 23,
+            "onem": 0.0
+          },
+          {
+            "id": "129153",
+            "ad": "Mattia Perin",
+            "mevki": "G",
+            "no": 1,
+            "onem": 0.0
+          },
+          {
+            "id": "1494392",
+            "ad": "Kamil Grabara",
+            "mevki": "G",
+            "no": 1,
+            "onem": 0.0
+          },
+          {
+            "id": "128798",
+            "ad": "Neto",
+            "mevki": "G",
+            "no": 33,
+            "onem": 0.0
+          },
+          {
+            "id": "37729970",
+            "ad": "Riccardo Adrian Radu",
+            "mevki": "G",
+            "no": 40,
+            "onem": 0.0
+          },
+          {
+            "id": "129624",
+            "ad": "Daniele Rugani",
+            "mevki": "D",
+            "no": 24,
+            "onem": 0.0
+          },
+          {
+            "id": "37598725",
+            "ad": "Kenan Yıldız",
+            "mevki": "M",
+            "no": 10,
+            "onem": 0.0
+          },
+          {
+            "id": "37316942",
+            "ad": "Fabio Miretti",
+            "mevki": "M",
+            "no": 21,
+            "onem": 0.0
+          },
+          {
+            "id": "4545404",
+            "ad": "Khéphren Thuram",
+            "mevki": "M",
+            "no": 19,
+            "onem": 0.0
+          },
+          {
+            "id": "37789988",
+            "ad": "Grady Makiobo",
+            "mevki": "M",
+            "no": 49,
+            "onem": 0.0
+          },
+          {
+            "id": "37714579",
+            "ad": "Augusto Owusu",
+            "mevki": "M",
+            "no": 41,
+            "onem": 0.0
+          },
+          {
+            "id": "37685906",
+            "ad": "Filippo Pagnucco",
+            "mevki": "M",
+            "no": 43,
+            "onem": 0.0
+          },
+          {
+            "id": "25355",
+            "ad": "Arkadiusz Milik",
+            "mevki": "F",
+            "no": 14,
+            "onem": 0.0
+          },
+          {
+            "id": "37725157",
+            "ad": "Arman Durmiši",
+            "mevki": "F",
+            "no": 47,
+            "onem": 0.0
+          }
+        ],
         "Lazio": [
           {
             "id": "4237168",
@@ -17623,6 +24225,239 @@
             "ad": "Petar Ratkov",
             "mevki": "F",
             "no": 20,
+            "onem": 0.0
+          }
+        ],
+        "Lecce": [
+          {
+            "id": "129272",
+            "ad": "Wladimiro Falcone",
+            "mevki": "G",
+            "no": 30,
+            "onem": 1.0
+          },
+          {
+            "id": "37344294",
+            "ad": "Danilo Veiga",
+            "mevki": "D",
+            "no": 17,
+            "onem": 1.0
+          },
+          {
+            "id": "21054913",
+            "ad": "Antonino Gallo",
+            "mevki": "M",
+            "no": 25,
+            "onem": 0.9
+          },
+          {
+            "id": "37737620",
+            "ad": "Tiago Gabriel",
+            "mevki": "D",
+            "no": 44,
+            "onem": 0.818
+          },
+          {
+            "id": "132249",
+            "ad": "Youssef Maleh",
+            "mevki": "M",
+            "no": 14,
+            "onem": 0.77
+          },
+          {
+            "id": "37592644",
+            "ad": "Oumar Ngom",
+            "mevki": "M",
+            "no": 79,
+            "onem": 0.74
+          },
+          {
+            "id": "33587448",
+            "ad": "Jamil Siebert",
+            "mevki": "D",
+            "no": 5,
+            "onem": 0.689
+          },
+          {
+            "id": "37551656",
+            "ad": "Gaspar",
+            "mevki": "D",
+            "no": 4,
+            "onem": 0.573
+          },
+          {
+            "id": "96540",
+            "ad": "Lassana Coulibaly",
+            "mevki": "M",
+            "no": 29,
+            "onem": 0.566
+          },
+          {
+            "id": "37603838",
+            "ad": "Amar Fatah",
+            "mevki": "F",
+            "no": 7,
+            "onem": 0.504
+          },
+          {
+            "id": "30841465",
+            "ad": "Konan N’Dri",
+            "mevki": "F",
+            "no": 11,
+            "onem": 0.492
+          },
+          {
+            "id": "37514220",
+            "ad": "Nikola Stulic",
+            "mevki": "F",
+            "no": 9,
+            "onem": 0.478
+          },
+          {
+            "id": "37537730",
+            "ad": "Joël Monteiro",
+            "mevki": "F",
+            "no": 99,
+            "onem": 0.462
+          },
+          {
+            "id": "33991731",
+            "ad": "Santiago Pierotti",
+            "mevki": "F",
+            "no": 50,
+            "onem": 0.403
+          },
+          {
+            "id": "1359363",
+            "ad": "Ivan Ilić",
+            "mevki": "M",
+            "no": 20,
+            "onem": 0.284
+          },
+          {
+            "id": "2206983",
+            "ad": "Willem Geubbels",
+            "mevki": "F",
+            "no": 69,
+            "onem": 0.268
+          },
+          {
+            "id": "37666027",
+            "ad": "Paco Esteban",
+            "mevki": "F",
+            "no": 22,
+            "onem": 0.259
+          },
+          {
+            "id": "37407220",
+            "ad": "Mohamed Kaba",
+            "mevki": "M",
+            "no": 77,
+            "onem": 0.258
+          },
+          {
+            "id": "32796802",
+            "ad": "Corrie Ndaba",
+            "mevki": "D",
+            "no": 3,
+            "onem": 0.183
+          },
+          {
+            "id": "37611782",
+            "ad": "Olaf Gorter",
+            "mevki": "M",
+            "no": 28,
+            "onem": 0.15
+          },
+          {
+            "id": "37613882",
+            "ad": "Ali Dembélé",
+            "mevki": "M",
+            "no": 2,
+            "onem": 0.097
+          },
+          {
+            "id": "37260189",
+            "ad": "Omri Gandelman",
+            "mevki": "M",
+            "no": 16,
+            "onem": 0.093
+          },
+          {
+            "id": "37592696",
+            "ad": "Medon Berisha",
+            "mevki": "M",
+            "no": 10,
+            "onem": 0.009
+          },
+          {
+            "id": "37538406",
+            "ad": "Sadik Fofana",
+            "mevki": "M",
+            "no": 8,
+            "onem": 0.003
+          },
+          {
+            "id": "366496",
+            "ad": "Marco Bleve",
+            "mevki": "G",
+            "no": 1,
+            "onem": 0.0
+          },
+          {
+            "id": "37726034",
+            "ad": "Plamen Penev",
+            "mevki": "G",
+            "no": 33,
+            "onem": 0.0
+          },
+          {
+            "id": "20693632",
+            "ad": "Alexandru Borbei",
+            "mevki": "G",
+            "no": 32,
+            "onem": 0.0
+          },
+          {
+            "id": "37646420",
+            "ad": "Sebastian Esposito",
+            "mevki": "D",
+            "no": null,
+            "onem": 0.0
+          },
+          {
+            "id": "37644836",
+            "ad": "Marlon Ubani",
+            "mevki": "D",
+            "no": 36,
+            "onem": 0.0
+          },
+          {
+            "id": "37709692",
+            "ad": "Elijah Scott",
+            "mevki": "D",
+            "no": 31,
+            "onem": 0.0
+          },
+          {
+            "id": "21803015",
+            "ad": "Gaby Jean",
+            "mevki": "D",
+            "no": 18,
+            "onem": 0.0
+          },
+          {
+            "id": "37598968",
+            "ad": "Niko Kovač",
+            "mevki": "M",
+            "no": 80,
+            "onem": 0.0
+          },
+          {
+            "id": "37767126",
+            "ad": "Hjalte Lærke",
+            "mevki": "F",
+            "no": 34,
             "onem": 0.0
           }
         ],
@@ -18127,6 +24962,479 @@
             "onem": 0.0
           }
         ],
+        "Napoli": [
+          {
+            "id": "32819198",
+            "ad": "Rafa Marín",
+            "mevki": "D",
+            "no": 16,
+            "onem": 0.9
+          },
+          {
+            "id": "132721",
+            "ad": "Giovanni Di Lorenzo",
+            "mevki": "D",
+            "no": 22,
+            "onem": 0.839
+          },
+          {
+            "id": "49420",
+            "ad": "Amir Rrahmani",
+            "mevki": "D",
+            "no": 13,
+            "onem": 0.8
+          },
+          {
+            "id": "37325012",
+            "ad": "Rasmus Højlund",
+            "mevki": "F",
+            "no": 19,
+            "onem": 0.697
+          },
+          {
+            "id": "1371",
+            "ad": "Kevin De Bruyne",
+            "mevki": "F",
+            "no": 11,
+            "onem": 0.667
+          },
+          {
+            "id": "31439",
+            "ad": "Noa Lang",
+            "mevki": "F",
+            "no": 70,
+            "onem": 0.643
+          },
+          {
+            "id": "129638",
+            "ad": "Alex Meret",
+            "mevki": "G",
+            "no": 1,
+            "onem": 0.6
+          },
+          {
+            "id": "27850",
+            "ad": "Stanislav Lobotka",
+            "mevki": "M",
+            "no": 68,
+            "onem": 0.598
+          },
+          {
+            "id": "455376",
+            "ad": "Scott McTominay",
+            "mevki": "M",
+            "no": 8,
+            "onem": 0.594
+          },
+          {
+            "id": "129926",
+            "ad": "Matteo Politano",
+            "mevki": "F",
+            "no": 21,
+            "onem": 0.57
+          },
+          {
+            "id": "260904",
+            "ad": "Mathías Olivera",
+            "mevki": "M",
+            "no": 17,
+            "onem": 0.561
+          },
+          {
+            "id": "6599973",
+            "ad": "Billy Gilmour",
+            "mevki": "M",
+            "no": 6,
+            "onem": 0.501
+          },
+          {
+            "id": "96804",
+            "ad": "Frank Anguissa",
+            "mevki": "M",
+            "no": 99,
+            "onem": 0.471
+          },
+          {
+            "id": "129433",
+            "ad": "Leonardo Spinazzola",
+            "mevki": "D",
+            "no": 37,
+            "onem": 0.43
+          },
+          {
+            "id": "155896",
+            "ad": "Vanja Milinković-Savić",
+            "mevki": "G",
+            "no": 32,
+            "onem": 0.4
+          },
+          {
+            "id": "11669604",
+            "ad": "Lorenzo Lucca",
+            "mevki": "F",
+            "no": 20,
+            "onem": 0.303
+          },
+          {
+            "id": "37607444",
+            "ad": "Antonio Vergara",
+            "mevki": "M",
+            "no": 26,
+            "onem": 0.277
+          },
+          {
+            "id": "4545394",
+            "ad": "Benoît Badiashile",
+            "mevki": "D",
+            "no": 5,
+            "onem": 0.269
+          },
+          {
+            "id": "3187861",
+            "ad": "Sam Beukema",
+            "mevki": "D",
+            "no": 31,
+            "onem": 0.224
+          },
+          {
+            "id": "37566882",
+            "ad": "Alisson Santos",
+            "mevki": "F",
+            "no": 27,
+            "onem": 0.167
+          },
+          {
+            "id": "27133",
+            "ad": "David Neres",
+            "mevki": "F",
+            "no": 7,
+            "onem": 0.146
+          },
+          {
+            "id": "37596532",
+            "ad": "Luca Marianucci",
+            "mevki": "D",
+            "no": 35,
+            "onem": 0.133
+          },
+          {
+            "id": "37568721",
+            "ad": "Giovane",
+            "mevki": "F",
+            "no": 23,
+            "onem": 0.127
+          },
+          {
+            "id": "37608597",
+            "ad": "Costantino Favasuli",
+            "mevki": "D",
+            "no": 2,
+            "onem": 0.068
+          },
+          {
+            "id": "133603",
+            "ad": "Nikita Contini",
+            "mevki": "G",
+            "no": 14,
+            "onem": 0.0
+          },
+          {
+            "id": "37756497",
+            "ad": "Claudio Pugliese",
+            "mevki": "G",
+            "no": 12,
+            "onem": 0.0
+          },
+          {
+            "id": "38205366",
+            "ad": "David Spinelli",
+            "mevki": "G",
+            "no": 41,
+            "onem": 0.0
+          },
+          {
+            "id": "37726063",
+            "ad": "Christian Garofalo",
+            "mevki": "D",
+            "no": 47,
+            "onem": 0.0
+          },
+          {
+            "id": "134056",
+            "ad": "Alessandro Buongiorno",
+            "mevki": "D",
+            "no": 4,
+            "onem": 0.0
+          },
+          {
+            "id": "37756510",
+            "ad": "Claudio Lieto",
+            "mevki": "D",
+            "no": 40,
+            "onem": 0.0
+          },
+          {
+            "id": "37756455",
+            "ad": "Francisco Baridó",
+            "mevki": "M",
+            "no": 18,
+            "onem": 0.0
+          },
+          {
+            "id": "37756518",
+            "ad": "Andrea Chiummariello",
+            "mevki": "M",
+            "no": 38,
+            "onem": 0.0
+          },
+          {
+            "id": "37783685",
+            "ad": "Nikita Melnyk",
+            "mevki": "M",
+            "no": 39,
+            "onem": 0.0
+          },
+          {
+            "id": "38210680",
+            "ad": "Milton Pereyra",
+            "mevki": "F",
+            "no": 36,
+            "onem": 0.0
+          }
+        ],
+        "Parma": [
+          {
+            "id": "14337998",
+            "ad": "Enrico Delprato",
+            "mevki": "D",
+            "no": 15,
+            "onem": 1.0
+          },
+          {
+            "id": "37705907",
+            "ad": "Mariano Troilo",
+            "mevki": "D",
+            "no": 37,
+            "onem": 1.0
+          },
+          {
+            "id": "37564372",
+            "ad": "Mandela Keita",
+            "mevki": "M",
+            "no": 16,
+            "onem": 1.0
+          },
+          {
+            "id": "2816035",
+            "ad": "Emanuele Valeri",
+            "mevki": "M",
+            "no": 14,
+            "onem": 0.933
+          },
+          {
+            "id": "30446920",
+            "ad": "El Bilal Touré",
+            "mevki": "F",
+            "no": 19,
+            "onem": 0.824
+          },
+          {
+            "id": "37257777",
+            "ad": "Edoardo Corvi",
+            "mevki": "G",
+            "no": 40,
+            "onem": 0.7
+          },
+          {
+            "id": "198045",
+            "ad": "Vincent Sierro",
+            "mevki": "M",
+            "no": 4,
+            "onem": 0.619
+          },
+          {
+            "id": "37904226",
+            "ad": "Sascha Britschgi",
+            "mevki": "D",
+            "no": 27,
+            "onem": 0.614
+          },
+          {
+            "id": "37722655",
+            "ad": "Simone Lontani",
+            "mevki": "F",
+            "no": 76,
+            "onem": 0.524
+          },
+          {
+            "id": "37725147",
+            "ad": "Dominik Drobnic",
+            "mevki": "D",
+            "no": 72,
+            "onem": 0.5
+          },
+          {
+            "id": "37396586",
+            "ad": "David Romero",
+            "mevki": "F",
+            "no": 9,
+            "onem": 0.494
+          },
+          {
+            "id": "96689",
+            "ad": "Diego Carlos",
+            "mevki": "D",
+            "no": 34,
+            "onem": 0.471
+          },
+          {
+            "id": "37529791",
+            "ad": "Giovanni Fabbian",
+            "mevki": "M",
+            "no": 80,
+            "onem": 0.411
+          },
+          {
+            "id": "16837816",
+            "ad": "Adrián Bernabé",
+            "mevki": "F",
+            "no": 10,
+            "onem": 0.37
+          },
+          {
+            "id": "37592757",
+            "ad": "Giovanni Daffara",
+            "mevki": "G",
+            "no": 30,
+            "onem": 0.3
+          },
+          {
+            "id": "37556736",
+            "ad": "Nesta Elphege",
+            "mevki": "F",
+            "no": 23,
+            "onem": 0.254
+          },
+          {
+            "id": "37625756",
+            "ad": "Christian Ordóñez",
+            "mevki": "M",
+            "no": 32,
+            "onem": 0.244
+          },
+          {
+            "id": "37548503",
+            "ad": "Matija Frigan",
+            "mevki": "F",
+            "no": 20,
+            "onem": 0.188
+          },
+          {
+            "id": "37445076",
+            "ad": "Franco Carboni",
+            "mevki": "D",
+            "no": 29,
+            "onem": 0.153
+          },
+          {
+            "id": "37625886",
+            "ad": "Benja Cremaschi",
+            "mevki": "M",
+            "no": 8,
+            "onem": 0.082
+          },
+          {
+            "id": "460392",
+            "ad": "Pontus Almqvist",
+            "mevki": "F",
+            "no": 11,
+            "onem": 0.082
+          },
+          {
+            "id": "36074594",
+            "ad": "Abdoulaye Ndiaye",
+            "mevki": "D",
+            "no": 3,
+            "onem": 0.06
+          },
+          {
+            "id": "21413524",
+            "ad": "Lautaro Valenti",
+            "mevki": "D",
+            "no": 5,
+            "onem": 0.049
+          },
+          {
+            "id": "37708073",
+            "ad": "Ousmane Diallo",
+            "mevki": "F",
+            "no": 7,
+            "onem": 0.022
+          },
+          {
+            "id": "37694317",
+            "ad": "Abdou-Salam Konate",
+            "mevki": "M",
+            "no": 47,
+            "onem": 0.011
+          },
+          {
+            "id": "4536540",
+            "ad": "Hans Nicolussi Caviglia",
+            "mevki": "M",
+            "no": 41,
+            "onem": 0.001
+          },
+          {
+            "id": "134070",
+            "ad": "Simone Ghidotti",
+            "mevki": "G",
+            "no": 22,
+            "onem": 0.0
+          },
+          {
+            "id": "38210827",
+            "ad": "Alessandro Mazzocchi",
+            "mevki": "G",
+            "no": 75,
+            "onem": 0.0
+          },
+          {
+            "id": "37756381",
+            "ad": "Djibril Diallo",
+            "mevki": "D",
+            "no": 7,
+            "onem": 0.0
+          },
+          {
+            "id": "37656028",
+            "ad": "Rachid Kouda",
+            "mevki": "M",
+            "no": 80,
+            "onem": 0.0
+          },
+          {
+            "id": "23698076",
+            "ad": "Oliver Sørensen",
+            "mevki": "M",
+            "no": 24,
+            "onem": 0.0
+          },
+          {
+            "id": "38200380",
+            "ad": "Thomás De Martis",
+            "mevki": "F",
+            "no": 25,
+            "onem": 0.0
+          },
+          {
+            "id": "37758038",
+            "ad": "Thomas De Martis",
+            "mevki": "F",
+            "no": 25,
+            "onem": 0.0
+          }
+        ],
         "Roma": [
           {
             "id": "37529822",
@@ -18357,6 +25665,288 @@
             "ad": "Mandjou Camara",
             "mevki": "F",
             "no": 78,
+            "onem": 0.0
+          }
+        ],
+        "Sassuolo": [
+          {
+            "id": "432840",
+            "ad": "Armand Laurienté",
+            "mevki": "F",
+            "no": 45,
+            "onem": 0.901
+          },
+          {
+            "id": "37260591",
+            "ad": "Josh Doig",
+            "mevki": "M",
+            "no": 3,
+            "onem": 0.849
+          },
+          {
+            "id": "1335",
+            "ad": "Nemanja Matić",
+            "mevki": "M",
+            "no": 18,
+            "onem": 0.742
+          },
+          {
+            "id": "538038",
+            "ad": "Arijanet Murić",
+            "mevki": "G",
+            "no": 49,
+            "onem": 0.7
+          },
+          {
+            "id": "129553",
+            "ad": "Domenico Berardi",
+            "mevki": "F",
+            "no": 10,
+            "onem": 0.689
+          },
+          {
+            "id": "37737405",
+            "ad": "Darryl Bakola",
+            "mevki": "M",
+            "no": 50,
+            "onem": 0.63
+          },
+          {
+            "id": "52573",
+            "ad": "Duje Caleta-Car",
+            "mevki": "D",
+            "no": 15,
+            "onem": 0.601
+          },
+          {
+            "id": "37653198",
+            "ad": "Simone Cinquegrano",
+            "mevki": "M",
+            "no": 46,
+            "onem": 0.577
+          },
+          {
+            "id": "23288058",
+            "ad": "Sebastiano Esposito",
+            "mevki": "F",
+            "no": 94,
+            "onem": 0.55
+          },
+          {
+            "id": "25954296",
+            "ad": "Kieron Bowie",
+            "mevki": "F",
+            "no": 9,
+            "onem": 0.513
+          },
+          {
+            "id": "16120447",
+            "ad": "Jay Idzes",
+            "mevki": "D",
+            "no": 21,
+            "onem": 0.49
+          },
+          {
+            "id": "37459055",
+            "ad": "Fedde Leysen",
+            "mevki": "D",
+            "no": 16,
+            "onem": 0.429
+          },
+          {
+            "id": "37598836",
+            "ad": "Vasilije Adžić",
+            "mevki": "M",
+            "no": 17,
+            "onem": 0.427
+          },
+          {
+            "id": "12016844",
+            "ad": "Kristian Thorstvedt",
+            "mevki": "M",
+            "no": 42,
+            "onem": 0.424
+          },
+          {
+            "id": "37599992",
+            "ad": "Luca Lipani",
+            "mevki": "M",
+            "no": 35,
+            "onem": 0.349
+          },
+          {
+            "id": "27088972",
+            "ad": "Ignace Van der Brempt",
+            "mevki": "D",
+            "no": 20,
+            "onem": 0.338
+          },
+          {
+            "id": "2511148",
+            "ad": "Stefano Turati",
+            "mevki": "G",
+            "no": 80,
+            "onem": 0.3
+          },
+          {
+            "id": "37257608",
+            "ad": "Cas Odenthal",
+            "mevki": "D",
+            "no": 26,
+            "onem": 0.271
+          },
+          {
+            "id": "37616125",
+            "ad": "Ibrahim Sulemana",
+            "mevki": "M",
+            "no": 55,
+            "onem": 0.233
+          },
+          {
+            "id": "1872672",
+            "ad": "Fali Candé",
+            "mevki": "D",
+            "no": 5,
+            "onem": 0.231
+          },
+          {
+            "id": "1452150",
+            "ad": "Sebastian Walukiewicz",
+            "mevki": "D",
+            "no": 6,
+            "onem": 0.194
+          },
+          {
+            "id": "37607194",
+            "ad": "Benja Domínguez",
+            "mevki": "F",
+            "no": 25,
+            "onem": 0.169
+          },
+          {
+            "id": "37459022",
+            "ad": "Rafael Obrador Burguera",
+            "mevki": "D",
+            "no": 33,
+            "onem": 0.151
+          },
+          {
+            "id": "37599458",
+            "ad": "Cristian Volpato",
+            "mevki": "M",
+            "no": 7,
+            "onem": 0.134
+          },
+          {
+            "id": "36097548",
+            "ad": "Andrea Ghion",
+            "mevki": "M",
+            "no": 8,
+            "onem": 0.033
+          },
+          {
+            "id": "37522062",
+            "ad": "Laurs Skjellerup",
+            "mevki": "F",
+            "no": 19,
+            "onem": 0.009
+          },
+          {
+            "id": "37779011",
+            "ad": "Gabriel Kulla",
+            "mevki": "F",
+            "no": 14,
+            "onem": 0.001
+          },
+          {
+            "id": "133785",
+            "ad": "Giacomo Satalino",
+            "mevki": "G",
+            "no": 12,
+            "onem": 0.0
+          },
+          {
+            "id": "37756231",
+            "ad": "Lorenzo Nyarko",
+            "mevki": "G",
+            "no": 22,
+            "onem": 0.0
+          },
+          {
+            "id": "37599469",
+            "ad": "Filippo Missori",
+            "mevki": "D",
+            "no": 2,
+            "onem": 0.0
+          },
+          {
+            "id": "30457986",
+            "ad": "Yeferson Paz",
+            "mevki": "D",
+            "no": 27,
+            "onem": 0.0
+          },
+          {
+            "id": "37734441",
+            "ad": "Alessandro Di Bitonto",
+            "mevki": "D",
+            "no": 23,
+            "onem": 0.0
+          },
+          {
+            "id": "37755525",
+            "ad": "Tommaso Macchioni",
+            "mevki": "D",
+            "no": 31,
+            "onem": 0.0
+          },
+          {
+            "id": "37596518",
+            "ad": "Edoardo Pieragnolo",
+            "mevki": "D",
+            "no": 70,
+            "onem": 0.0
+          },
+          {
+            "id": "37582178",
+            "ad": "Ismaël Koné",
+            "mevki": "M",
+            "no": 90,
+            "onem": 0.0
+          },
+          {
+            "id": "37539371",
+            "ad": "Edoardo Iannoni",
+            "mevki": "M",
+            "no": 44,
+            "onem": 0.0
+          },
+          {
+            "id": "741626",
+            "ad": "Daniel Boloca",
+            "mevki": "M",
+            "no": 11,
+            "onem": 0.0
+          },
+          {
+            "id": "37647197",
+            "ad": "Patrick Nuamah",
+            "mevki": "F",
+            "no": 30,
+            "onem": 0.0
+          },
+          {
+            "id": "133680",
+            "ad": "Nicholas Pierini",
+            "mevki": "F",
+            "no": 77,
+            "onem": 0.0
+          },
+          {
+            "id": "37539415",
+            "ad": "Riccardo Ciervo",
+            "mevki": "F",
+            "no": 20,
             "onem": 0.0
           }
         ],
@@ -18610,6 +26200,232 @@
             "id": "37738588",
             "ad": "Andrea Luongo",
             "mevki": "F",
+            "no": 79,
+            "onem": 0.0
+          }
+        ],
+        "Udinese": [
+          {
+            "id": "540585",
+            "ad": "Maduka Okoye",
+            "mevki": "G",
+            "no": 40,
+            "onem": 1.0
+          },
+          {
+            "id": "191011",
+            "ad": "Jesper Karlström",
+            "mevki": "M",
+            "no": 8,
+            "onem": 0.962
+          },
+          {
+            "id": "5270451",
+            "ad": "Jurgen Ekkelenkamp",
+            "mevki": "F",
+            "no": 32,
+            "onem": 0.949
+          },
+          {
+            "id": "97608",
+            "ad": "Hassane Kamara",
+            "mevki": "M",
+            "no": 11,
+            "onem": 0.86
+          },
+          {
+            "id": "44824",
+            "ad": "Mërgim Vojvoda",
+            "mevki": "M",
+            "no": 23,
+            "onem": 0.857
+          },
+          {
+            "id": "37575719",
+            "ad": "James Abankwah",
+            "mevki": "D",
+            "no": 14,
+            "onem": 0.833
+          },
+          {
+            "id": "4579",
+            "ad": "Keinan Davis",
+            "mevki": "F",
+            "no": 9,
+            "onem": 0.764
+          },
+          {
+            "id": "362741",
+            "ad": "Enzo Ebosse",
+            "mevki": "D",
+            "no": 77,
+            "onem": 0.568
+          },
+          {
+            "id": "4765",
+            "ad": "Christian Kabasele",
+            "mevki": "D",
+            "no": 27,
+            "onem": 0.554
+          },
+          {
+            "id": "106821",
+            "ad": "Giorgi Chakvetadze",
+            "mevki": "M",
+            "no": 30,
+            "onem": 0.498
+          },
+          {
+            "id": "37699427",
+            "ad": "Matteo Palma",
+            "mevki": "D",
+            "no": 16,
+            "onem": 0.45
+          },
+          {
+            "id": "529960",
+            "ad": "Oumar Solet",
+            "mevki": "D",
+            "no": 28,
+            "onem": 0.44
+          },
+          {
+            "id": "37602122",
+            "ad": "Lennon Miller",
+            "mevki": "M",
+            "no": 38,
+            "onem": 0.421
+          },
+          {
+            "id": "37590339",
+            "ad": "Unai Gómez",
+            "mevki": "M",
+            "no": 46,
+            "onem": 0.392
+          },
+          {
+            "id": "133127",
+            "ad": "Nicolò Zaniolo",
+            "mevki": "F",
+            "no": 10,
+            "onem": 0.332
+          },
+          {
+            "id": "155889",
+            "ad": "Jakub Piotrowski",
+            "mevki": "M",
+            "no": 24,
+            "onem": 0.301
+          },
+          {
+            "id": "19988728",
+            "ad": "Oier Zarraga",
+            "mevki": "M",
+            "no": 6,
+            "onem": 0.179
+          },
+          {
+            "id": "37571579",
+            "ad": "Nicolò Bertola",
+            "mevki": "D",
+            "no": 13,
+            "onem": 0.161
+          },
+          {
+            "id": "37712530",
+            "ad": "Idrissa Gueye",
+            "mevki": "F",
+            "no": 7,
+            "onem": 0.116
+          },
+          {
+            "id": "37687219",
+            "ad": "Juan Arizala",
+            "mevki": "M",
+            "no": 20,
+            "onem": 0.103
+          },
+          {
+            "id": "14011916",
+            "ad": "Vakoun Bayo",
+            "mevki": "F",
+            "no": 15,
+            "onem": 0.083
+          },
+          {
+            "id": "31288",
+            "ad": "David Alaba",
+            "mevki": "D",
+            "no": 5,
+            "onem": 0.07
+          },
+          {
+            "id": "10967415",
+            "ad": "Alessandro Zanoli",
+            "mevki": "D",
+            "no": 59,
+            "onem": 0.05
+          },
+          {
+            "id": "37671352",
+            "ad": "Lazar Jovanovic",
+            "mevki": "F",
+            "no": 91,
+            "onem": 0.029
+          },
+          {
+            "id": "52500",
+            "ad": "Sandi Lovrić",
+            "mevki": "M",
+            "no": 4,
+            "onem": 0.019
+          },
+          {
+            "id": "37783091",
+            "ad": "Giulio Vinciati",
+            "mevki": "F",
+            "no": 45,
+            "onem": 0.008
+          },
+          {
+            "id": "37568659",
+            "ad": "Edoardo Piana",
+            "mevki": "G",
+            "no": 99,
+            "onem": 0.0
+          },
+          {
+            "id": "1444076",
+            "ad": "Bartosz Mrozek",
+            "mevki": "G",
+            "no": 41,
+            "onem": 0.0
+          },
+          {
+            "id": "128560",
+            "ad": "Daniele Padelli",
+            "mevki": "G",
+            "no": 93,
+            "onem": 0.0
+          },
+          {
+            "id": "37573971",
+            "ad": "Saba Goglichidze",
+            "mevki": "D",
+            "no": 2,
+            "onem": 0.0
+          },
+          {
+            "id": "37915521",
+            "ad": "Branimir Mlacic",
+            "mevki": "D",
+            "no": 22,
+            "onem": 0.0
+          },
+          {
+            "id": "37653362",
+            "ad": "David Pejičić",
+            "mevki": "M",
             "no": 79,
             "onem": 0.0
           }
