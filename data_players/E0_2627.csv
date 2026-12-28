@@ -7270,6 +7270,8 @@ sm_id,Date,Team,Side,player_id,player,pos,status,minutes
 19722043,2026-12-26,Leeds United,away,37908074,Callum Mills,M,SUB,
 19722043,2026-12-26,Leeds United,away,37568967,,,OUT,0.0
 19722043,2026-12-26,Aston Villa,home,22878573,,,OUT,0.0
+19722043,2026-12-26,Aston Villa,home,37402348,,,OUT,0.0
+19722043,2026-12-26,Leeds United,away,12542,,,OUT,0.0
 19722034,2026-12-26,Tottenham Hotspur,home,1078,Andrew Robertson,D,SUB,
 19722034,2026-12-26,Tottenham Hotspur,home,333989,Marcos Senesi,D,SUB,
 19722034,2026-12-26,Tottenham Hotspur,home,24818803,Jan Paul van Hecke,D,XI,90.0
@@ -7356,6 +7358,7 @@ sm_id,Date,Team,Side,player_id,player,pos,status,minutes
 19722037,2026-12-26,Brentford,away,37627277,Ji-soo Kim,D,SUB,
 19722037,2026-12-26,Brentford,away,37704861,Gustavo Nunes,F,SUB,1.0
 19722037,2026-12-26,Brentford,away,27440826,,,OUT,0.0
+19722037,2026-12-26,Brentford,away,896225,,,OUT,0.0
 19722039,2026-12-26,Fulham,home,31342,Bernd Leno,G,XI,90.0
 19722039,2026-12-26,Fulham,home,25400,Kenny Tete,D,XI,90.0
 19722039,2026-12-26,Fulham,home,540027,Calvin Bassey,D,XI,90.0
@@ -7448,6 +7451,8 @@ sm_id,Date,Team,Side,player_id,player,pos,status,minutes
 19722040,2026-12-26,Everton,home,37689514,Braiden Graham,F,SUB,
 19722040,2026-12-26,Sunderland,away,37259208,,,OUT,0.0
 19722040,2026-12-26,Sunderland,away,7330507,,,OUT,0.0
+19722040,2026-12-26,Sunderland,away,258137,,,OUT,0.0
+19722040,2026-12-26,Everton,home,4536524,,,OUT,0.0
 19722038,2026-12-26,Liverpool,away,129820,Alisson,G,XI,90.0
 19722038,2026-12-26,Liverpool,away,1453,Joe Gomez,D,XI,90.0
 19722038,2026-12-26,Liverpool,away,37631909,Jérémy Jacquet,D,XI,90.0
@@ -7500,6 +7505,7 @@ sm_id,Date,Team,Side,player_id,player,pos,status,minutes
 19722038,2026-12-26,Liverpool,away,1743,,,OUT,0.0
 19722038,2026-12-26,Liverpool,away,37317369,,,OUT,0.0
 19722038,2026-12-26,Liverpool,away,30062,,,OUT,0.0
+19722038,2026-12-26,Liverpool,away,469717,,,OUT,0.0
 19722035,2026-12-26,Manchester City,away,129771,Gianluigi Donnarumma,G,XI,90.0
 19722035,2026-12-26,Manchester City,away,162536,Rúben Dias,D,XI,90.0
 19722035,2026-12-26,Manchester City,away,332047,Elliot Anderson,M,XI,90.0
@@ -7540,6 +7546,7 @@ sm_id,Date,Team,Side,player_id,player,pos,status,minutes
 19722035,2026-12-26,Newcastle United,home,22493645,Amar Dedic,D,SUB,17.0
 19722035,2026-12-26,Newcastle United,home,11705406,Jacob Ramsey,M,XI,90.0
 19722035,2026-12-26,Newcastle United,home,37581796,Lewis Miley,D,XI,90.0
+19722035,2026-12-26,Newcastle United,home,96928,,,OUT,0.0
 19722042,2026-12-27,Chelsea,away,1343,Emiliano Martínez,G,XI,90.0
 19722042,2026-12-27,Chelsea,away,11311795,Wesley Fofana,D,SUB,15.0
 19722042,2026-12-27,Chelsea,away,37577727,Valentín Barco,M,SUB,1.0
@@ -7586,6 +7593,7 @@ sm_id,Date,Team,Side,player_id,player,pos,status,minutes
 19722042,2026-12-27,Coventry City,home,26506,,,OUT,0.0
 19722042,2026-12-27,Chelsea,away,37700784,,,OUT,0.0
 19722042,2026-12-27,Chelsea,away,37400423,,,OUT,0.0
+19722042,2026-12-27,Chelsea,away,37259180,,,OUT,0.0
 19722036,2026-12-27,Manchester United,home,23269670,Senne Lammens,G,XI,90.0
 19722036,2026-12-27,Manchester United,home,164061,Diogo Dalot,D,SUB,21.0
 19722036,2026-12-27,Manchester United,home,28716,Noussair Mazraoui,D,XI,78.0

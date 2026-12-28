@@ -1,5 +1,5 @@
 {
- "olusturulma": "2026-12-28T16:38+03:00",
+ "olusturulma": "2026-12-29T02:31+03:00",
  "sezon": "2627",
  "ligler": [
   {
@@ -1851,6 +1851,126 @@
    ],
    "maclar": [
     {
+     "tarih": "2026-12-27",
+     "ev": "Crystal Palace",
+     "deplasman": "Arsenal",
+     "skor": "1-1",
+     "veri": {
+      "ev_is": 1.0,
+      "dep_is": 7.0,
+      "ev_top": 34.0,
+      "dep_top": 66.0
+     }
+    },
+    {
+     "tarih": "2026-12-27",
+     "ev": "Man United",
+     "deplasman": "Nott'm Forest",
+     "skor": "2-0",
+     "veri": {
+      "ev_is": 3.0,
+      "dep_is": 4.0,
+      "ev_top": 55.0,
+      "dep_top": 45.0
+     }
+    },
+    {
+     "tarih": "2026-12-27",
+     "ev": "Coventry",
+     "deplasman": "Chelsea",
+     "skor": "1-3",
+     "veri": {
+      "ev_is": 4.0,
+      "dep_is": 4.0,
+      "ev_top": 28.0,
+      "dep_top": 72.0
+     }
+    },
+    {
+     "tarih": "2026-12-26",
+     "ev": "Newcastle",
+     "deplasman": "Man City",
+     "skor": "1-2",
+     "veri": {
+      "ev_is": 5.0,
+      "dep_is": 6.0,
+      "ev_top": 50.0,
+      "dep_top": 50.0
+     }
+    },
+    {
+     "tarih": "2026-12-26",
+     "ev": "Hull",
+     "deplasman": "Liverpool",
+     "skor": "1-1",
+     "veri": {
+      "ev_is": 3.0,
+      "dep_is": 7.0,
+      "ev_top": 31.0,
+      "dep_top": 69.0
+     }
+    },
+    {
+     "tarih": "2026-12-26",
+     "ev": "Tottenham",
+     "deplasman": "Bournemouth",
+     "skor": "1-0",
+     "veri": {
+      "ev_is": 4.0,
+      "dep_is": 3.0,
+      "ev_top": 49.0,
+      "dep_top": 51.0
+     }
+    },
+    {
+     "tarih": "2026-12-26",
+     "ev": "Ipswich",
+     "deplasman": "Brentford",
+     "skor": "0-0",
+     "veri": {
+      "ev_is": 1.0,
+      "dep_is": 1.0,
+      "ev_top": 41.0,
+      "dep_top": 59.0
+     }
+    },
+    {
+     "tarih": "2026-12-26",
+     "ev": "Fulham",
+     "deplasman": "Brighton",
+     "skor": "0-4",
+     "veri": {
+      "ev_is": 3.0,
+      "dep_is": 8.0,
+      "ev_top": 50.0,
+      "dep_top": 50.0
+     }
+    },
+    {
+     "tarih": "2026-12-26",
+     "ev": "Everton",
+     "deplasman": "Sunderland",
+     "skor": "0-2",
+     "veri": {
+      "ev_is": 2.0,
+      "dep_is": 5.0,
+      "ev_top": 63.0,
+      "dep_top": 37.0
+     }
+    },
+    {
+     "tarih": "2026-12-26",
+     "ev": "Aston Villa",
+     "deplasman": "Leeds",
+     "skor": "2-0",
+     "veri": {
+      "ev_is": 6.0,
+      "dep_is": 4.0,
+      "ev_top": 58.0,
+      "dep_top": 42.0
+     }
+    },
+    {
      "tarih": "2026-12-21",
      "ev": "Chelsea",
      "deplasman": "Aston Villa",
@@ -1860,30 +1980,6 @@
       "dep_is": 3.0,
       "ev_top": 68.0,
       "dep_top": 32.0
-     }
-    },
-    {
-     "tarih": "2026-12-20",
-     "ev": "Arsenal",
-     "deplasman": "Man United",
-     "skor": "3-2",
-     "veri": {
-      "ev_is": 6.0,
-      "dep_is": 6.0,
-      "ev_top": 49.0,
-      "dep_top": 51.0
-     }
-    },
-    {
-     "tarih": "2026-12-20",
-     "ev": "Sunderland",
-     "deplasman": "Crystal Palace",
-     "skor": "2-2",
-     "veri": {
-      "ev_is": 5.0,
-      "dep_is": 4.0,
-      "ev_top": 53.0,
-      "dep_top": 47.0
      }
     },
     {
@@ -1911,39 +2007,39 @@
      }
     },
     {
+     "tarih": "2026-12-20",
+     "ev": "Arsenal",
+     "deplasman": "Man United",
+     "skor": "3-2",
+     "veri": {
+      "ev_is": 6.0,
+      "dep_is": 6.0,
+      "ev_top": 49.0,
+      "dep_top": 51.0
+     }
+    },
+    {
+     "tarih": "2026-12-20",
+     "ev": "Sunderland",
+     "deplasman": "Crystal Palace",
+     "skor": "2-2",
+     "veri": {
+      "ev_is": 5.0,
+      "dep_is": 4.0,
+      "ev_top": 53.0,
+      "dep_top": 47.0
+     }
+    },
+    {
      "tarih": "2026-12-19",
-     "ev": "Leeds",
-     "deplasman": "Fulham",
-     "skor": "3-0",
+     "ev": "Liverpool",
+     "deplasman": "Tottenham",
+     "skor": "2-1",
      "veri": {
       "ev_is": 7.0,
-      "dep_is": 2.0,
-      "ev_top": 55.0,
-      "dep_top": 45.0
-     }
-    },
-    {
-     "tarih": "2026-12-19",
-     "ev": "Brentford",
-     "deplasman": "Newcastle",
-     "skor": "1-4",
-     "veri": {
-      "ev_is": 3.0,
-      "dep_is": 10.0,
-      "ev_top": 43.0,
-      "dep_top": 57.0
-     }
-    },
-    {
-     "tarih": "2026-12-19",
-     "ev": "Bournemouth",
-     "deplasman": "Coventry",
-     "skor": "1-1",
-     "veri": {
-      "ev_is": 8.0,
-      "dep_is": 3.0,
-      "ev_top": 71.0,
-      "dep_top": 29.0
+      "dep_is": 7.0,
+      "ev_top": 47.0,
+      "dep_top": 53.0
      }
     },
     {
@@ -1960,14 +2056,38 @@
     },
     {
      "tarih": "2026-12-19",
-     "ev": "Liverpool",
-     "deplasman": "Tottenham",
-     "skor": "2-1",
+     "ev": "Leeds",
+     "deplasman": "Fulham",
+     "skor": "3-0",
      "veri": {
       "ev_is": 7.0,
-      "dep_is": 7.0,
-      "ev_top": 47.0,
-      "dep_top": 53.0
+      "dep_is": 2.0,
+      "ev_top": 55.0,
+      "dep_top": 45.0
+     }
+    },
+    {
+     "tarih": "2026-12-19",
+     "ev": "Bournemouth",
+     "deplasman": "Coventry",
+     "skor": "1-1",
+     "veri": {
+      "ev_is": 8.0,
+      "dep_is": 3.0,
+      "ev_top": 71.0,
+      "dep_top": 29.0
+     }
+    },
+    {
+     "tarih": "2026-12-19",
+     "ev": "Brentford",
+     "deplasman": "Newcastle",
+     "skor": "1-4",
+     "veri": {
+      "ev_is": 3.0,
+      "dep_is": 10.0,
+      "ev_top": 43.0,
+      "dep_top": 57.0
      }
     },
     {
@@ -1980,6 +2100,42 @@
       "dep_is": 6.0,
       "ev_top": 21.0,
       "dep_top": 79.0
+     }
+    },
+    {
+     "tarih": "2026-12-13",
+     "ev": "Sunderland",
+     "deplasman": "Nott'm Forest",
+     "skor": "2-2",
+     "veri": {
+      "ev_is": 3.0,
+      "dep_is": 5.0,
+      "ev_top": 44.0,
+      "dep_top": 56.0
+     }
+    },
+    {
+     "tarih": "2026-12-13",
+     "ev": "Arsenal",
+     "deplasman": "Bournemouth",
+     "skor": "4-1",
+     "veri": {
+      "ev_is": 8.0,
+      "dep_is": 3.0,
+      "ev_top": 54.0,
+      "dep_top": 46.0
+     }
+    },
+    {
+     "tarih": "2026-12-13",
+     "ev": "Brighton",
+     "deplasman": "Everton",
+     "skor": "2-1",
+     "veri": {
+      "ev_is": 6.0,
+      "dep_is": 3.0,
+      "ev_top": 46.0,
+      "dep_top": 54.0
      }
     },
     {
@@ -2007,39 +2163,27 @@
      }
     },
     {
-     "tarih": "2026-12-13",
-     "ev": "Sunderland",
-     "deplasman": "Nott'm Forest",
-     "skor": "2-2",
-     "veri": {
-      "ev_is": 3.0,
-      "dep_is": 5.0,
-      "ev_top": 44.0,
-      "dep_top": 56.0
-     }
-    },
-    {
-     "tarih": "2026-12-13",
-     "ev": "Brighton",
-     "deplasman": "Everton",
-     "skor": "2-1",
+     "tarih": "2026-12-12",
+     "ev": "Man City",
+     "deplasman": "Chelsea",
+     "skor": "3-3",
      "veri": {
       "ev_is": 6.0,
       "dep_is": 3.0,
-      "ev_top": 46.0,
-      "dep_top": 54.0
+      "ev_top": 68.0,
+      "dep_top": 32.0
      }
     },
     {
-     "tarih": "2026-12-13",
-     "ev": "Arsenal",
-     "deplasman": "Bournemouth",
-     "skor": "4-1",
+     "tarih": "2026-12-12",
+     "ev": "Liverpool",
+     "deplasman": "Leeds",
+     "skor": "0-0",
      "veri": {
-      "ev_is": 8.0,
-      "dep_is": 3.0,
-      "ev_top": 54.0,
-      "dep_top": 46.0
+      "ev_is": 7.0,
+      "dep_is": 1.0,
+      "ev_top": 52.0,
+      "dep_top": 48.0
      }
     },
     {
@@ -2064,30 +2208,6 @@
       "dep_is": 4.0,
       "ev_top": 51.0,
       "dep_top": 49.0
-     }
-    },
-    {
-     "tarih": "2026-12-12",
-     "ev": "Man City",
-     "deplasman": "Chelsea",
-     "skor": "3-3",
-     "veri": {
-      "ev_is": 6.0,
-      "dep_is": 3.0,
-      "ev_top": 68.0,
-      "dep_top": 32.0
-     }
-    },
-    {
-     "tarih": "2026-12-12",
-     "ev": "Liverpool",
-     "deplasman": "Leeds",
-     "skor": "0-0",
-     "veri": {
-      "ev_is": 7.0,
-      "dep_is": 1.0,
-      "ev_top": 52.0,
-      "dep_top": 48.0
      }
     },
     {
@@ -2128,14 +2248,50 @@
     },
     {
      "tarih": "2026-12-05",
-     "ev": "Brentford",
-     "deplasman": "Man City",
-     "skor": "1-1",
+     "ev": "Leeds",
+     "deplasman": "Ipswich",
+     "skor": "2-1",
      "veri": {
-      "ev_is": 4.0,
-      "dep_is": 7.0,
+      "ev_is": 3.0,
+      "dep_is": 1.0,
+      "ev_top": 58.0,
+      "dep_top": 42.0
+     }
+    },
+    {
+     "tarih": "2026-12-05",
+     "ev": "Chelsea",
+     "deplasman": "Liverpool",
+     "skor": "3-0",
+     "veri": {
+      "ev_is": 10.0,
+      "dep_is": 2.0,
       "ev_top": 54.0,
       "dep_top": 46.0
+     }
+    },
+    {
+     "tarih": "2026-12-05",
+     "ev": "Aston Villa",
+     "deplasman": "Crystal Palace",
+     "skor": "3-3",
+     "veri": {
+      "ev_is": 7.0,
+      "dep_is": 4.0,
+      "ev_top": 68.0,
+      "dep_top": 32.0
+     }
+    },
+    {
+     "tarih": "2026-12-05",
+     "ev": "Bournemouth",
+     "deplasman": "Hull",
+     "skor": "0-2",
+     "veri": {
+      "ev_is": 8.0,
+      "dep_is": 4.0,
+      "ev_top": 73.0,
+      "dep_top": 27.0
      }
     },
     {
@@ -2164,48 +2320,12 @@
     },
     {
      "tarih": "2026-12-05",
-     "ev": "Leeds",
-     "deplasman": "Ipswich",
-     "skor": "2-1",
+     "ev": "Brentford",
+     "deplasman": "Man City",
+     "skor": "1-1",
      "veri": {
-      "ev_is": 3.0,
-      "dep_is": 1.0,
-      "ev_top": 58.0,
-      "dep_top": 42.0
-     }
-    },
-    {
-     "tarih": "2026-12-05",
-     "ev": "Bournemouth",
-     "deplasman": "Hull",
-     "skor": "0-2",
-     "veri": {
-      "ev_is": 8.0,
-      "dep_is": 4.0,
-      "ev_top": 73.0,
-      "dep_top": 27.0
-     }
-    },
-    {
-     "tarih": "2026-12-05",
-     "ev": "Aston Villa",
-     "deplasman": "Crystal Palace",
-     "skor": "3-3",
-     "veri": {
-      "ev_is": 7.0,
-      "dep_is": 4.0,
-      "ev_top": 68.0,
-      "dep_top": 32.0
-     }
-    },
-    {
-     "tarih": "2026-12-05",
-     "ev": "Chelsea",
-     "deplasman": "Liverpool",
-     "skor": "3-0",
-     "veri": {
-      "ev_is": 10.0,
-      "dep_is": 2.0,
+      "ev_is": 4.0,
+      "dep_is": 7.0,
       "ev_top": 54.0,
       "dep_top": 46.0
      }
@@ -2220,42 +2340,6 @@
       "dep_is": 2.0,
       "ev_top": 57.0,
       "dep_top": 43.0
-     }
-    },
-    {
-     "tarih": "2026-12-02",
-     "ev": "Aston Villa",
-     "deplasman": "Everton",
-     "skor": "2-1",
-     "veri": {
-      "ev_is": 4.0,
-      "dep_is": 3.0,
-      "ev_top": 56.0,
-      "dep_top": 44.0
-     }
-    },
-    {
-     "tarih": "2026-12-02",
-     "ev": "Hull",
-     "deplasman": "Nott'm Forest",
-     "skor": "1-1",
-     "veri": {
-      "ev_is": 6.0,
-      "dep_is": 4.0,
-      "ev_top": 38.0,
-      "dep_top": 62.0
-     }
-    },
-    {
-     "tarih": "2026-12-02",
-     "ev": "Liverpool",
-     "deplasman": "Sunderland",
-     "skor": "2-1",
-     "veri": {
-      "ev_is": 7.0,
-      "dep_is": 2.0,
-      "ev_top": 69.0,
-      "dep_top": 31.0
      }
     },
     {
@@ -2284,14 +2368,26 @@
     },
     {
      "tarih": "2026-12-02",
-     "ev": "Bournemouth",
-     "deplasman": "Brighton",
-     "skor": "0-0",
+     "ev": "Hull",
+     "deplasman": "Nott'm Forest",
+     "skor": "1-1",
      "veri": {
-      "ev_is": 4.0,
-      "dep_is": 3.0,
-      "ev_top": 46.0,
-      "dep_top": 54.0
+      "ev_is": 6.0,
+      "dep_is": 4.0,
+      "ev_top": 38.0,
+      "dep_top": 62.0
+     }
+    },
+    {
+     "tarih": "2026-12-02",
+     "ev": "Liverpool",
+     "deplasman": "Sunderland",
+     "skor": "2-1",
+     "veri": {
+      "ev_is": 7.0,
+      "dep_is": 2.0,
+      "ev_top": 69.0,
+      "dep_top": 31.0
      }
     },
     {
@@ -2308,6 +2404,18 @@
     },
     {
      "tarih": "2026-12-02",
+     "ev": "Aston Villa",
+     "deplasman": "Everton",
+     "skor": "2-1",
+     "veri": {
+      "ev_is": 4.0,
+      "dep_is": 3.0,
+      "ev_top": 56.0,
+      "dep_top": 44.0
+     }
+    },
+    {
+     "tarih": "2026-12-02",
      "ev": "Brentford",
      "deplasman": "Arsenal",
      "skor": "1-1",
@@ -2316,6 +2424,18 @@
       "dep_is": 6.0,
       "ev_top": 50.0,
       "dep_top": 50.0
+     }
+    },
+    {
+     "tarih": "2026-12-02",
+     "ev": "Bournemouth",
+     "deplasman": "Brighton",
+     "skor": "0-0",
+     "veri": {
+      "ev_is": 4.0,
+      "dep_is": 3.0,
+      "ev_top": 46.0,
+      "dep_top": 54.0
      }
     },
     {
@@ -2488,14 +2608,14 @@
     },
     {
      "tarih": "2026-11-21",
-     "ev": "Man City",
-     "deplasman": "Fulham",
-     "skor": "1-1",
+     "ev": "Chelsea",
+     "deplasman": "Leeds",
+     "skor": "1-4",
      "veri": {
       "ev_is": 3.0,
-      "dep_is": 4.0,
-      "ev_top": 58.0,
-      "dep_top": 42.0
+      "dep_is": 8.0,
+      "ev_top": 57.0,
+      "dep_top": 43.0
      }
     },
     {
@@ -2512,6 +2632,18 @@
     },
     {
      "tarih": "2026-11-21",
+     "ev": "Man City",
+     "deplasman": "Fulham",
+     "skor": "1-1",
+     "veri": {
+      "ev_is": 3.0,
+      "dep_is": 4.0,
+      "ev_top": 58.0,
+      "dep_top": 42.0
+     }
+    },
+    {
+     "tarih": "2026-11-21",
      "ev": "Bournemouth",
      "deplasman": "Nott'm Forest",
      "skor": "2-0",
@@ -2524,14 +2656,14 @@
     },
     {
      "tarih": "2026-11-21",
-     "ev": "Chelsea",
-     "deplasman": "Leeds",
-     "skor": "1-4",
+     "ev": "Tottenham",
+     "deplasman": "Ipswich",
+     "skor": "2-0",
      "veri": {
-      "ev_is": 3.0,
-      "dep_is": 8.0,
-      "ev_top": 57.0,
-      "dep_top": 43.0
+      "ev_is": 9.0,
+      "dep_is": 3.0,
+      "ev_top": 62.0,
+      "dep_top": 38.0
      }
     },
     {
@@ -2556,18 +2688,6 @@
       "dep_is": 4.0,
       "ev_top": 34.0,
       "dep_top": 66.0
-     }
-    },
-    {
-     "tarih": "2026-11-21",
-     "ev": "Tottenham",
-     "deplasman": "Ipswich",
-     "skor": "2-0",
-     "veri": {
-      "ev_is": 9.0,
-      "dep_is": 3.0,
-      "ev_top": 62.0,
-      "dep_top": 38.0
      }
     },
     {
@@ -2632,6 +2752,18 @@
     },
     {
      "tarih": "2026-11-07",
+     "ev": "Nott'm Forest",
+     "deplasman": "Man City",
+     "skor": "3-1",
+     "veri": {
+      "ev_is": 5.0,
+      "dep_is": 4.0,
+      "ev_top": 22.0,
+      "dep_top": 78.0
+     }
+    },
+    {
+     "tarih": "2026-11-07",
      "ev": "Fulham",
      "deplasman": "Newcastle",
      "skor": "1-1",
@@ -2640,18 +2772,6 @@
       "dep_is": 5.0,
       "ev_top": 58.0,
       "dep_top": 42.0
-     }
-    },
-    {
-     "tarih": "2026-11-07",
-     "ev": "Leeds",
-     "deplasman": "Tottenham",
-     "skor": "1-0",
-     "veri": {
-      "ev_is": 4.0,
-      "dep_is": 4.0,
-      "ev_top": 38.0,
-      "dep_top": 62.0
      }
     },
     {
@@ -2668,14 +2788,14 @@
     },
     {
      "tarih": "2026-11-07",
-     "ev": "Nott'm Forest",
-     "deplasman": "Man City",
-     "skor": "3-1",
+     "ev": "Leeds",
+     "deplasman": "Tottenham",
+     "skor": "1-0",
      "veri": {
-      "ev_is": 5.0,
+      "ev_is": 4.0,
       "dep_is": 4.0,
-      "ev_top": 22.0,
-      "dep_top": 78.0
+      "ev_top": 38.0,
+      "dep_top": 62.0
      }
     },
     {
@@ -2716,14 +2836,14 @@
     },
     {
      "tarih": "2026-10-31",
-     "ev": "Bournemouth",
-     "deplasman": "Leeds",
+     "ev": "Tottenham",
+     "deplasman": "Crystal Palace",
      "skor": "2-0",
      "veri": {
-      "ev_is": 5.0,
+      "ev_is": 9.0,
       "dep_is": 1.0,
-      "ev_top": 44.0,
-      "dep_top": 56.0
+      "ev_top": 79.0,
+      "dep_top": 21.0
      }
     },
     {
@@ -2740,18 +2860,6 @@
     },
     {
      "tarih": "2026-10-31",
-     "ev": "Tottenham",
-     "deplasman": "Crystal Palace",
-     "skor": "2-0",
-     "veri": {
-      "ev_is": 9.0,
-      "dep_is": 1.0,
-      "ev_top": 79.0,
-      "dep_top": 21.0
-     }
-    },
-    {
-     "tarih": "2026-10-31",
      "ev": "Man City",
      "deplasman": "Brighton",
      "skor": "0-1",
@@ -2760,18 +2868,6 @@
       "dep_is": 3.0,
       "ev_top": 62.0,
       "dep_top": 38.0
-     }
-    },
-    {
-     "tarih": "2026-10-31",
-     "ev": "Hull",
-     "deplasman": "Ipswich",
-     "skor": "2-2",
-     "veri": {
-      "ev_is": 3.0,
-      "dep_is": 3.0,
-      "ev_top": 39.0,
-      "dep_top": 61.0
      }
     },
     {
@@ -2800,6 +2896,18 @@
     },
     {
      "tarih": "2026-10-31",
+     "ev": "Bournemouth",
+     "deplasman": "Leeds",
+     "skor": "2-0",
+     "veri": {
+      "ev_is": 5.0,
+      "dep_is": 1.0,
+      "ev_top": 44.0,
+      "dep_top": 56.0
+     }
+    },
+    {
+     "tarih": "2026-10-31",
      "ev": "Chelsea",
      "deplasman": "Man United",
      "skor": "2-0",
@@ -2808,6 +2916,30 @@
       "dep_is": 5.0,
       "ev_top": 58.0,
       "dep_top": 42.0
+     }
+    },
+    {
+     "tarih": "2026-10-31",
+     "ev": "Hull",
+     "deplasman": "Ipswich",
+     "skor": "2-2",
+     "veri": {
+      "ev_is": 3.0,
+      "dep_is": 3.0,
+      "ev_top": 39.0,
+      "dep_top": 61.0
+     }
+    },
+    {
+     "tarih": "2026-10-25",
+     "ev": "Hull",
+     "deplasman": "Brentford",
+     "skor": "1-1",
+     "veri": {
+      "ev_is": 2.0,
+      "dep_is": 6.0,
+      "ev_top": 42.0,
+      "dep_top": 58.0
      }
     },
     {
@@ -2848,18 +2980,6 @@
     },
     {
      "tarih": "2026-10-25",
-     "ev": "Hull",
-     "deplasman": "Brentford",
-     "skor": "1-1",
-     "veri": {
-      "ev_is": 2.0,
-      "dep_is": 6.0,
-      "ev_top": 42.0,
-      "dep_top": 58.0
-     }
-    },
-    {
-     "tarih": "2026-10-25",
      "ev": "Crystal Palace",
      "deplasman": "Newcastle",
      "skor": "0-2",
@@ -2868,30 +2988,6 @@
       "dep_is": 2.0,
       "ev_top": 53.0,
       "dep_top": 47.0
-     }
-    },
-    {
-     "tarih": "2026-10-24",
-     "ev": "Coventry",
-     "deplasman": "Fulham",
-     "skor": "0-1",
-     "veri": {
-      "ev_is": 2.0,
-      "dep_is": 3.0,
-      "ev_top": 36.0,
-      "dep_top": 64.0
-     }
-    },
-    {
-     "tarih": "2026-10-24",
-     "ev": "Aston Villa",
-     "deplasman": "Man City",
-     "skor": "2-1",
-     "veri": {
-      "ev_is": 2.0,
-      "dep_is": 7.0,
-      "ev_top": 36.0,
-      "dep_top": 64.0
      }
     },
     {
@@ -2908,6 +3004,18 @@
     },
     {
      "tarih": "2026-10-24",
+     "ev": "Aston Villa",
+     "deplasman": "Man City",
+     "skor": "2-1",
+     "veri": {
+      "ev_is": 2.0,
+      "dep_is": 7.0,
+      "ev_top": 36.0,
+      "dep_top": 64.0
+     }
+    },
+    {
+     "tarih": "2026-10-24",
      "ev": "Chelsea",
      "deplasman": "Tottenham",
      "skor": "0-2",
@@ -2916,6 +3024,18 @@
       "dep_is": 4.0,
       "ev_top": 31.0,
       "dep_top": 69.0
+     }
+    },
+    {
+     "tarih": "2026-10-24",
+     "ev": "Coventry",
+     "deplasman": "Fulham",
+     "skor": "0-1",
+     "veri": {
+      "ev_is": 2.0,
+      "dep_is": 3.0,
+      "ev_top": 36.0,
+      "dep_top": 64.0
      }
     },
     {
@@ -2940,18 +3060,6 @@
       "dep_is": 1.0,
       "ev_top": 65.0,
       "dep_top": 35.0
-     }
-    },
-    {
-     "tarih": "2026-10-18",
-     "ev": "Nott'm Forest",
-     "deplasman": "Arsenal",
-     "skor": "0-1",
-     "veri": {
-      "ev_is": 2.0,
-      "dep_is": 1.0,
-      "ev_top": 26.0,
-      "dep_top": 74.0
      }
     },
     {
@@ -2991,15 +3099,15 @@
      }
     },
     {
-     "tarih": "2026-10-17",
-     "ev": "Fulham",
-     "deplasman": "Hull",
-     "skor": "1-0",
+     "tarih": "2026-10-18",
+     "ev": "Nott'm Forest",
+     "deplasman": "Arsenal",
+     "skor": "0-1",
      "veri": {
-      "ev_is": 6.0,
-      "dep_is": 0.0,
-      "ev_top": 77.0,
-      "dep_top": 23.0
+      "ev_is": 2.0,
+      "dep_is": 1.0,
+      "ev_top": 26.0,
+      "dep_top": 74.0
      }
     },
     {
@@ -3016,6 +3124,18 @@
     },
     {
      "tarih": "2026-10-17",
+     "ev": "Fulham",
+     "deplasman": "Hull",
+     "skor": "1-0",
+     "veri": {
+      "ev_is": 6.0,
+      "dep_is": 0.0,
+      "ev_top": 77.0,
+      "dep_top": 23.0
+     }
+    },
+    {
+     "tarih": "2026-10-17",
      "ev": "Brentford",
      "deplasman": "Liverpool",
      "skor": "1-2",
@@ -3028,18 +3148,6 @@
     },
     {
      "tarih": "2026-10-17",
-     "ev": "Man City",
-     "deplasman": "Ipswich",
-     "skor": "3-2",
-     "veri": {
-      "ev_is": 6.0,
-      "dep_is": 3.0,
-      "ev_top": 70.0,
-      "dep_top": 30.0
-     }
-    },
-    {
-     "tarih": "2026-10-17",
      "ev": "Newcastle",
      "deplasman": "Aston Villa",
      "skor": "0-1",
@@ -3048,6 +3156,18 @@
       "dep_is": 3.0,
       "ev_top": 50.0,
       "dep_top": 50.0
+     }
+    },
+    {
+     "tarih": "2026-10-17",
+     "ev": "Man City",
+     "deplasman": "Ipswich",
+     "skor": "3-2",
+     "veri": {
+      "ev_is": 6.0,
+      "dep_is": 3.0,
+      "ev_top": 70.0,
+      "dep_top": 30.0
      }
     },
     {
@@ -3100,48 +3220,12 @@
     },
     {
      "tarih": "2026-10-10",
-     "ev": "Ipswich",
-     "deplasman": "Fulham",
-     "skor": "2-1",
+     "ev": "Man United",
+     "deplasman": "Tottenham",
+     "skor": "1-1",
      "veri": {
-      "ev_is": 5.0,
-      "dep_is": 5.0,
-      "ev_top": 48.0,
-      "dep_top": 52.0
-     }
-    },
-    {
-     "tarih": "2026-10-10",
-     "ev": "Arsenal",
-     "deplasman": "Leeds",
-     "skor": "2-1",
-     "veri": {
-      "ev_is": 6.0,
-      "dep_is": 5.0,
-      "ev_top": 58.0,
-      "dep_top": 42.0
-     }
-    },
-    {
-     "tarih": "2026-10-10",
-     "ev": "Aston Villa",
-     "deplasman": "Brentford",
-     "skor": "2-2",
-     "veri": {
-      "ev_is": 7.0,
-      "dep_is": 4.0,
-      "ev_top": 52.0,
-      "dep_top": 48.0
-     }
-    },
-    {
-     "tarih": "2026-10-10",
-     "ev": "Chelsea",
-     "deplasman": "Bournemouth",
-     "skor": "5-1",
-     "veri": {
-      "ev_is": 6.0,
-      "dep_is": 4.0,
+      "ev_is": 4.0,
+      "dep_is": 3.0,
       "ev_top": 50.0,
       "dep_top": 50.0
      }
@@ -3160,14 +3244,50 @@
     },
     {
      "tarih": "2026-10-10",
-     "ev": "Man United",
-     "deplasman": "Tottenham",
-     "skor": "1-1",
+     "ev": "Ipswich",
+     "deplasman": "Fulham",
+     "skor": "2-1",
      "veri": {
-      "ev_is": 4.0,
-      "dep_is": 3.0,
+      "ev_is": 5.0,
+      "dep_is": 5.0,
+      "ev_top": 48.0,
+      "dep_top": 52.0
+     }
+    },
+    {
+     "tarih": "2026-10-10",
+     "ev": "Chelsea",
+     "deplasman": "Bournemouth",
+     "skor": "5-1",
+     "veri": {
+      "ev_is": 6.0,
+      "dep_is": 4.0,
       "ev_top": 50.0,
       "dep_top": 50.0
+     }
+    },
+    {
+     "tarih": "2026-10-10",
+     "ev": "Aston Villa",
+     "deplasman": "Brentford",
+     "skor": "2-2",
+     "veri": {
+      "ev_is": 7.0,
+      "dep_is": 4.0,
+      "ev_top": 52.0,
+      "dep_top": 48.0
+     }
+    },
+    {
+     "tarih": "2026-10-10",
+     "ev": "Arsenal",
+     "deplasman": "Leeds",
+     "skor": "2-1",
+     "veri": {
+      "ev_is": 6.0,
+      "dep_is": 5.0,
+      "ev_top": 58.0,
+      "dep_top": 42.0
      }
     },
     {
@@ -3232,30 +3352,6 @@
     },
     {
      "tarih": "2026-09-19",
-     "ev": "Nott'm Forest",
-     "deplasman": "Coventry",
-     "skor": "0-1",
-     "veri": {
-      "ev_is": 3.0,
-      "dep_is": 3.0,
-      "ev_top": 62.0,
-      "dep_top": 38.0
-     }
-    },
-    {
-     "tarih": "2026-09-19",
-     "ev": "Newcastle",
-     "deplasman": "Hull",
-     "skor": "2-1",
-     "veri": {
-      "ev_is": 5.0,
-      "dep_is": 4.0,
-      "ev_top": 56.0,
-      "dep_top": 44.0
-     }
-    },
-    {
-     "tarih": "2026-09-19",
      "ev": "Everton",
      "deplasman": "Ipswich",
      "skor": "1-0",
@@ -3276,6 +3372,30 @@
       "dep_is": 2.0,
       "ev_top": 40.0,
       "dep_top": 60.0
+     }
+    },
+    {
+     "tarih": "2026-09-19",
+     "ev": "Nott'm Forest",
+     "deplasman": "Coventry",
+     "skor": "0-1",
+     "veri": {
+      "ev_is": 3.0,
+      "dep_is": 3.0,
+      "ev_top": 62.0,
+      "dep_top": 38.0
+     }
+    },
+    {
+     "tarih": "2026-09-19",
+     "ev": "Newcastle",
+     "deplasman": "Hull",
+     "skor": "2-1",
+     "veri": {
+      "ev_is": 5.0,
+      "dep_is": 4.0,
+      "ev_top": 56.0,
+      "dep_top": 44.0
      }
     },
     {
@@ -3328,42 +3448,6 @@
     },
     {
      "tarih": "2026-09-12",
-     "ev": "Sunderland",
-     "deplasman": "Arsenal",
-     "skor": "0-2",
-     "veri": {
-      "ev_is": 3.0,
-      "dep_is": 5.0,
-      "ev_top": 43.0,
-      "dep_top": 57.0
-     }
-    },
-    {
-     "tarih": "2026-09-12",
-     "ev": "Tottenham",
-     "deplasman": "Everton",
-     "skor": "0-0",
-     "veri": {
-      "ev_is": 2.0,
-      "dep_is": 3.0,
-      "ev_top": 62.0,
-      "dep_top": 38.0
-     }
-    },
-    {
-     "tarih": "2026-09-12",
-     "ev": "Liverpool",
-     "deplasman": "Fulham",
-     "skor": "0-0",
-     "veri": {
-      "ev_is": 3.0,
-      "dep_is": 4.0,
-      "ev_top": 56.0,
-      "dep_top": 44.0
-     }
-    },
-    {
-     "tarih": "2026-09-12",
      "ev": "Crystal Palace",
      "deplasman": "Ipswich",
      "skor": "2-3",
@@ -3376,14 +3460,14 @@
     },
     {
      "tarih": "2026-09-12",
-     "ev": "Chelsea",
-     "deplasman": "Hull",
-     "skor": "2-2",
+     "ev": "Aston Villa",
+     "deplasman": "Nott'm Forest",
+     "skor": "1-2",
      "veri": {
-      "ev_is": 7.0,
-      "dep_is": 5.0,
-      "ev_top": 68.0,
-      "dep_top": 32.0
+      "ev_is": 5.0,
+      "dep_is": 7.0,
+      "ev_top": 54.0,
+      "dep_top": 46.0
      }
     },
     {
@@ -3400,14 +3484,50 @@
     },
     {
      "tarih": "2026-09-12",
-     "ev": "Aston Villa",
-     "deplasman": "Nott'm Forest",
-     "skor": "1-2",
+     "ev": "Chelsea",
+     "deplasman": "Hull",
+     "skor": "2-2",
      "veri": {
-      "ev_is": 5.0,
-      "dep_is": 7.0,
-      "ev_top": 54.0,
-      "dep_top": 46.0
+      "ev_is": 7.0,
+      "dep_is": 5.0,
+      "ev_top": 68.0,
+      "dep_top": 32.0
+     }
+    },
+    {
+     "tarih": "2026-09-12",
+     "ev": "Liverpool",
+     "deplasman": "Fulham",
+     "skor": "0-0",
+     "veri": {
+      "ev_is": 3.0,
+      "dep_is": 4.0,
+      "ev_top": 56.0,
+      "dep_top": 44.0
+     }
+    },
+    {
+     "tarih": "2026-09-12",
+     "ev": "Tottenham",
+     "deplasman": "Everton",
+     "skor": "0-0",
+     "veri": {
+      "ev_is": 2.0,
+      "dep_is": 3.0,
+      "ev_top": 62.0,
+      "dep_top": 38.0
+     }
+    },
+    {
+     "tarih": "2026-09-12",
+     "ev": "Sunderland",
+     "deplasman": "Arsenal",
+     "skor": "0-2",
+     "veri": {
+      "ev_is": 3.0,
+      "dep_is": 5.0,
+      "ev_top": 43.0,
+      "dep_top": 57.0
      }
     },
     {
@@ -3436,18 +3556,6 @@
     },
     {
      "tarih": "2026-09-05",
-     "ev": "Brentford",
-     "deplasman": "Sunderland",
-     "skor": "1-1",
-     "veri": {
-      "ev_is": 2.0,
-      "dep_is": 5.0,
-      "ev_top": 49.0,
-      "dep_top": 51.0
-     }
-    },
-    {
-     "tarih": "2026-09-05",
      "ev": "Fulham",
      "deplasman": "Crystal Palace",
      "skor": "2-3",
@@ -3468,6 +3576,18 @@
       "dep_is": 5.0,
       "ev_top": 58.0,
       "dep_top": 42.0
+     }
+    },
+    {
+     "tarih": "2026-09-05",
+     "ev": "Brentford",
+     "deplasman": "Sunderland",
+     "skor": "1-1",
+     "veri": {
+      "ev_is": 2.0,
+      "dep_is": 5.0,
+      "ev_top": 49.0,
+      "dep_top": 51.0
      }
     },
     {
@@ -3544,6 +3664,18 @@
     },
     {
      "tarih": "2026-08-30",
+     "ev": "Man United",
+     "deplasman": "Ipswich",
+     "skor": "5-2",
+     "veri": {
+      "ev_is": 11.0,
+      "dep_is": 5.0,
+      "ev_top": 60.0,
+      "dep_top": 40.0
+     }
+    },
+    {
+     "tarih": "2026-08-30",
      "ev": "Sunderland",
      "deplasman": "Fulham",
      "skor": "1-0",
@@ -3579,15 +3711,27 @@
      }
     },
     {
-     "tarih": "2026-08-30",
-     "ev": "Man United",
-     "deplasman": "Ipswich",
-     "skor": "5-2",
+     "tarih": "2026-08-29",
+     "ev": "Bournemouth",
+     "deplasman": "Everton",
+     "skor": "1-1",
      "veri": {
-      "ev_is": 11.0,
-      "dep_is": 5.0,
-      "ev_top": 60.0,
-      "dep_top": 40.0
+      "ev_is": 5.0,
+      "dep_is": 7.0,
+      "ev_top": 59.0,
+      "dep_top": 41.0
+     }
+    },
+    {
+     "tarih": "2026-08-29",
+     "ev": "Liverpool",
+     "deplasman": "Nott'm Forest",
+     "skor": "2-2",
+     "veri": {
+      "ev_is": 4.0,
+      "dep_is": 3.0,
+      "ev_top": 69.0,
+      "dep_top": 31.0
      }
     },
     {
@@ -3610,30 +3754,6 @@
      "veri": {
       "ev_is": 3.0,
       "dep_is": 2.0,
-      "ev_top": 69.0,
-      "dep_top": 31.0
-     }
-    },
-    {
-     "tarih": "2026-08-29",
-     "ev": "Bournemouth",
-     "deplasman": "Everton",
-     "skor": "1-1",
-     "veri": {
-      "ev_is": 5.0,
-      "dep_is": 7.0,
-      "ev_top": 59.0,
-      "dep_top": 41.0
-     }
-    },
-    {
-     "tarih": "2026-08-29",
-     "ev": "Liverpool",
-     "deplasman": "Nott'm Forest",
-     "skor": "2-2",
-     "veri": {
-      "ev_is": 4.0,
-      "dep_is": 3.0,
       "ev_top": 69.0,
       "dep_top": 31.0
      }
@@ -3664,18 +3784,6 @@
     },
     {
      "tarih": "2026-08-23",
-     "ev": "Brighton",
-     "deplasman": "Aston Villa",
-     "skor": "4-0",
-     "veri": {
-      "ev_is": 6.0,
-      "dep_is": 0.0,
-      "ev_top": 73.0,
-      "dep_top": 27.0
-     }
-    },
-    {
-     "tarih": "2026-08-23",
      "ev": "Newcastle",
      "deplasman": "Liverpool",
      "skor": "2-2",
@@ -3696,6 +3804,18 @@
       "dep_is": 4.0,
       "ev_top": 66.0,
       "dep_top": 34.0
+     }
+    },
+    {
+     "tarih": "2026-08-23",
+     "ev": "Brighton",
+     "deplasman": "Aston Villa",
+     "skor": "4-0",
+     "veri": {
+      "ev_is": 6.0,
+      "dep_is": 0.0,
+      "ev_top": 73.0,
+      "dep_top": 27.0
      }
     },
     {
