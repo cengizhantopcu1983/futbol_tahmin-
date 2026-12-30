@@ -9575,7 +9575,7 @@
    "en_olasi_skor": "1-0",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T23:25+03:00"
   },
   "I1|2027-01-02|Cagliari|Genoa": {
    "lig": "Serie A",
@@ -9597,7 +9597,7 @@
     "p_beraberlik": 0.3024,
     "p_deplasman": 0.3286
    },
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T23:25+03:00"
   },
   "E0|2027-01-02|Brighton|Man United": {
    "lig": "Premier League",
@@ -9615,7 +9615,7 @@
    "en_olasi_skor": "2-0",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T23:25+03:00"
   },
   "SP1|2027-01-02|Vallecano|Ath Madrid": {
    "lig": "La Liga",
@@ -9633,7 +9633,7 @@
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T23:25+03:00"
   },
   "I1|2027-01-02|Torino|Venezia": {
    "lig": "Serie A",
@@ -9655,7 +9655,7 @@
     "p_beraberlik": 0.2607,
     "p_deplasman": 0.2518
    },
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T23:25+03:00"
   },
   "I1|2027-01-02|Fiorentina|Lazio": {
    "lig": "Serie A",
@@ -9677,7 +9677,7 @@
     "p_beraberlik": 0.21,
     "p_deplasman": 0.5762
    },
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T23:25+03:00"
   },
   "E0|2027-01-02|Brentford|Crystal Palace": {
    "lig": "Premier League",
@@ -9695,7 +9695,7 @@
    "en_olasi_skor": "2-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T23:25+03:00"
   },
   "E0|2027-01-02|Arsenal|Ipswich": {
    "lig": "Premier League",
@@ -9713,7 +9713,7 @@
    "en_olasi_skor": "2-0",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T23:25+03:00"
   },
   "E0|2027-01-02|Sunderland|Hull": {
    "lig": "Premier League",
@@ -9731,7 +9731,7 @@
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T23:25+03:00"
   },
   "E0|2027-01-02|Liverpool|Coventry": {
    "lig": "Premier League",
@@ -9749,7 +9749,7 @@
    "en_olasi_skor": "2-0",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T23:25+03:00"
   },
   "E0|2027-01-02|Nott'm Forest|Fulham": {
    "lig": "Premier League",
@@ -9767,7 +9767,7 @@
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T23:25+03:00"
   },
   "SP1|2027-01-02|Levante|Valencia": {
    "lig": "La Liga",
@@ -9785,7 +9785,7 @@
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T23:25+03:00"
   },
   "I1|2027-01-02|Roma|Frosinone": {
    "lig": "Serie A",
@@ -9807,7 +9807,7 @@
     "p_beraberlik": 0.1596,
     "p_deplasman": 0.1795
    },
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T23:25+03:00"
   },
   "E0|2027-01-02|Bournemouth|Aston Villa": {
    "lig": "Premier League",
@@ -9825,7 +9825,7 @@
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T23:25+03:00"
   },
   "SP1|2027-01-02|Sociedad|Osasuna": {
    "lig": "La Liga",
@@ -9843,7 +9843,7 @@
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T23:25+03:00"
   },
   "I1|2027-01-02|Monza|Milan": {
    "lig": "Serie A",
@@ -9865,7 +9865,7 @@
     "p_beraberlik": 0.2191,
     "p_deplasman": 0.5761
    },
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T23:25+03:00"
   },
   "SP1|2027-01-02|Espanol|Barcelona": {
    "lig": "La Liga",
@@ -9883,7 +9883,7 @@
    "en_olasi_skor": "0-2",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T23:25+03:00"
   },
   "I1|2027-01-03|Inter|Sassuolo": {
    "lig": "Serie A",
@@ -9905,7 +9905,7 @@
     "p_beraberlik": 0.0986,
     "p_deplasman": 0.0609
    },
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T23:25+03:00"
   },
   "SP1|2027-01-03|Villarreal|Sevilla": {
    "lig": "La Liga",
@@ -9923,7 +9923,7 @@
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T23:25+03:00"
   },
   "E0|2027-01-03|Chelsea|Newcastle": {
    "lig": "Premier League",
@@ -9941,7 +9941,7 @@
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T23:25+03:00"
   },
   "I1|2027-01-03|Udinese|Atalanta": {
    "lig": "Serie A",
@@ -9963,7 +9963,7 @@
     "p_beraberlik": 0.2379,
     "p_deplasman": 0.4913
    },
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T23:25+03:00"
   },
   "I1|2027-01-03|Como|Lecce": {
    "lig": "Serie A",
@@ -9985,7 +9985,7 @@
     "p_beraberlik": 0.1749,
     "p_deplasman": 0.082
    },
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T23:25+03:00"
   },
   "SP1|2027-01-03|Real Madrid|Getafe": {
    "lig": "La Liga",
@@ -10003,7 +10003,7 @@
    "en_olasi_skor": "2-0",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T23:25+03:00"
   },
   "E0|2027-01-03|Man City|Tottenham": {
    "lig": "Premier League",
@@ -10021,7 +10021,7 @@
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T23:25+03:00"
   },
   "I1|2027-01-03|Parma|Napoli": {
    "lig": "Serie A",
@@ -10043,7 +10043,7 @@
     "p_beraberlik": 0.2394,
     "p_deplasman": 0.6004
    },
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T23:25+03:00"
   },
   "SP1|2027-01-03|Santander|Ath Bilbao": {
    "lig": "La Liga",
@@ -10061,7 +10061,7 @@
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T23:25+03:00"
   },
   "SP1|2027-01-03|Malaga|Elche": {
    "lig": "La Liga",
@@ -10079,7 +10079,7 @@
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T23:25+03:00"
   },
   "I1|2027-01-03|Bologna|Juventus": {
    "lig": "Serie A",
@@ -10101,7 +10101,7 @@
     "p_beraberlik": 0.2677,
     "p_deplasman": 0.4482
    },
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T23:25+03:00"
   },
   "SP1|2027-01-03|Celta|La Coruna": {
    "lig": "La Liga",
@@ -10119,7 +10119,7 @@
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T23:25+03:00"
   },
   "SP1|2027-01-04|Betis|Alaves": {
    "lig": "La Liga",
@@ -10137,7 +10137,7 @@
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T23:25+03:00"
   },
   "I1|2027-01-05|Genoa|Monza": {
    "lig": "Serie A",
@@ -10159,7 +10159,7 @@
     "p_beraberlik": 0.2477,
     "p_deplasman": 0.3475
    },
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T23:25+03:00"
   },
   "I1|2027-01-05|Venezia|Roma": {
    "lig": "Serie A",
@@ -10181,7 +10181,7 @@
     "p_beraberlik": 0.1824,
     "p_deplasman": 0.6942
    },
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T23:25+03:00"
   },
   "E0|2027-01-05|Arsenal|Brentford": {
    "lig": "Premier League",
@@ -10199,7 +10199,7 @@
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T23:25+03:00"
   },
   "E0|2027-01-05|Brighton|Bournemouth": {
    "lig": "Premier League",
@@ -10217,7 +10217,7 @@
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T23:25+03:00"
   },
   "E0|2027-01-05|Nott'm Forest|Hull": {
    "lig": "Premier League",
@@ -10235,7 +10235,7 @@
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T23:25+03:00"
   },
   "E0|2027-01-05|Everton|Aston Villa": {
    "lig": "Premier League",
@@ -10253,7 +10253,7 @@
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T23:25+03:00"
   },
   "I1|2027-01-05|Milan|Fiorentina": {
    "lig": "Serie A",
@@ -10275,7 +10275,7 @@
     "p_beraberlik": 0.1873,
     "p_deplasman": 0.1513
    },
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T23:25+03:00"
   },
   "E0|2027-01-05|Sunderland|Liverpool": {
    "lig": "Premier League",
@@ -10293,7 +10293,7 @@
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T23:25+03:00"
   },
   "I1|2027-01-06|Juventus|Torino": {
    "lig": "Serie A",
@@ -10315,7 +10315,7 @@
     "p_beraberlik": 0.21,
     "p_deplasman": 0.1437
    },
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T23:25+03:00"
   },
   "I1|2027-01-06|Frosinone|Bologna": {
    "lig": "Serie A",
@@ -10337,7 +10337,7 @@
     "p_beraberlik": 0.2133,
     "p_deplasman": 0.4555
    },
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T23:25+03:00"
   },
   "I1|2027-01-06|Lecce|Parma": {
    "lig": "Serie A",
@@ -10359,7 +10359,7 @@
     "p_beraberlik": 0.2827,
     "p_deplasman": 0.3556
    },
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T23:25+03:00"
   },
   "I1|2027-01-06|Atalanta|Como": {
    "lig": "Serie A",
@@ -10381,7 +10381,7 @@
     "p_beraberlik": 0.2474,
     "p_deplasman": 0.4072
    },
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T23:25+03:00"
   },
   "I1|2027-01-06|Lazio|Inter": {
    "lig": "Serie A",
@@ -10403,7 +10403,7 @@
     "p_beraberlik": 0.2185,
     "p_deplasman": 0.4586
    },
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T23:25+03:00"
   },
   "E0|2027-01-06|Fulham|Tottenham": {
    "lig": "Premier League",
@@ -10421,7 +10421,7 @@
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T23:25+03:00"
   },
   "E0|2027-01-06|Crystal Palace|Chelsea": {
    "lig": "Premier League",
@@ -10439,7 +10439,7 @@
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T23:25+03:00"
   },
   "E0|2027-01-06|Ipswich|Coventry": {
    "lig": "Premier League",
@@ -10457,7 +10457,7 @@
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T23:25+03:00"
   },
   "E0|2027-01-06|Leeds|Man City": {
    "lig": "Premier League",
@@ -10475,7 +10475,7 @@
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T23:25+03:00"
   },
   "I1|2027-01-07|Sassuolo|Udinese": {
    "lig": "Serie A",
@@ -10497,7 +10497,7 @@
     "p_beraberlik": 0.2302,
     "p_deplasman": 0.3799
    },
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T23:25+03:00"
   },
   "I1|2027-01-07|Napoli|Cagliari": {
    "lig": "Serie A",
@@ -10519,7 +10519,7 @@
     "p_beraberlik": 0.2237,
     "p_deplasman": 0.1502
    },
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T23:25+03:00"
   },
   "E0|2027-01-07|Man United|Newcastle": {
    "lig": "Premier League",
@@ -10537,7 +10537,7 @@
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T23:25+03:00"
   }
  }
 }
