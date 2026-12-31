@@ -9359,7 +9359,11 @@
     "deplasman": 0.5268
    },
    "golge": null,
-   "kayit": "2026-12-29T15:59+03:00"
+   "kayit": "2026-12-29T15:59+03:00",
+   "sonuc": {
+    "ev": 0,
+    "deplasman": 5
+   }
   },
   "E0|2026-12-29|Tottenham|Brighton": {
    "lig": "Premier League",
@@ -9381,7 +9385,11 @@
     "deplasman": 0.423
    },
    "golge": null,
-   "kayit": "2026-12-29T15:59+03:00"
+   "kayit": "2026-12-29T15:59+03:00",
+   "sonuc": {
+    "ev": 1,
+    "deplasman": 1
+   }
   },
   "E0|2026-12-29|Everton|Man City": {
    "lig": "Premier League",
@@ -9403,7 +9411,11 @@
     "deplasman": 0.5915
    },
    "golge": null,
-   "kayit": "2026-12-29T15:59+03:00"
+   "kayit": "2026-12-29T15:59+03:00",
+   "sonuc": {
+    "ev": 0,
+    "deplasman": 0
+   }
   },
   "E0|2026-12-30|Fulham|Arsenal": {
    "lig": "Premier League",
@@ -9425,7 +9437,11 @@
     "deplasman": 0.637
    },
    "golge": null,
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T15:12+03:00",
+   "sonuc": {
+    "ev": 1,
+    "deplasman": 2
+   }
   },
   "E0|2026-12-30|Coventry|Brentford": {
    "lig": "Premier League",
@@ -9447,7 +9463,11 @@
     "deplasman": 0.5368
    },
    "golge": null,
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T15:12+03:00",
+   "sonuc": {
+    "ev": 1,
+    "deplasman": 3
+   }
   },
   "E0|2026-12-30|Newcastle|Nott'm Forest": {
    "lig": "Premier League",
@@ -9469,7 +9489,11 @@
     "deplasman": 0.2777
    },
    "golge": null,
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T15:12+03:00",
+   "sonuc": {
+    "ev": 2,
+    "deplasman": 2
+   }
   },
   "E0|2026-12-30|Man United|Sunderland": {
    "lig": "Premier League",
@@ -9491,7 +9515,11 @@
     "deplasman": 0.1752
    },
    "golge": null,
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T15:12+03:00",
+   "sonuc": {
+    "ev": 2,
+    "deplasman": 0
+   }
   },
   "E0|2026-12-30|Crystal Palace|Bournemouth": {
    "lig": "Premier League",
@@ -9513,7 +9541,11 @@
     "deplasman": 0.4742
    },
    "golge": null,
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T15:12+03:00",
+   "sonuc": {
+    "ev": 0,
+    "deplasman": 2
+   }
   },
   "E0|2026-12-30|Aston Villa|Liverpool": {
    "lig": "Premier League",
@@ -9535,7 +9567,11 @@
     "deplasman": 0.38
    },
    "golge": null,
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T15:12+03:00",
+   "sonuc": {
+    "ev": 2,
+    "deplasman": 5
+   }
   },
   "E0|2026-12-30|Ipswich|Chelsea": {
    "lig": "Premier League",
@@ -9557,7 +9593,11 @@
     "deplasman": 0.5849
    },
    "golge": null,
-   "kayit": "2026-12-30T15:12+03:00"
+   "kayit": "2026-12-30T15:12+03:00",
+   "sonuc": {
+    "ev": 0,
+    "deplasman": 4
+   }
   },
   "E0|2027-01-01|Leeds|Everton": {
    "lig": "Premier League",
@@ -9566,16 +9606,16 @@
    "saat": "23:00",
    "ev": "Leeds",
    "deplasman": "Everton",
-   "p_ev": 0.5292,
-   "p_beraberlik": 0.2955,
-   "p_deplasman": 0.1753,
-   "xg_ev": 1.51,
-   "xg_deplasman": 0.77,
+   "p_ev": 0.5524,
+   "p_beraberlik": 0.2936,
+   "p_deplasman": 0.154,
+   "xg_ev": 1.56,
+   "xg_deplasman": 0.71,
    "olasi_skor": "1-0",
    "en_olasi_skor": "1-0",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T23:25+03:00"
+   "kayit": "2026-12-31T15:40+03:00"
   },
   "I1|2027-01-02|Cagliari|Genoa": {
    "lig": "Serie A",
@@ -9597,7 +9637,7 @@
     "p_beraberlik": 0.3024,
     "p_deplasman": 0.3286
    },
-   "kayit": "2026-12-30T23:25+03:00"
+   "kayit": "2026-12-31T15:40+03:00"
   },
   "E0|2027-01-02|Brighton|Man United": {
    "lig": "Premier League",
@@ -9606,16 +9646,16 @@
    "saat": "15:30",
    "ev": "Brighton",
    "deplasman": "Man United",
-   "p_ev": 0.6812,
-   "p_beraberlik": 0.2001,
-   "p_deplasman": 0.1187,
-   "xg_ev": 2.37,
-   "xg_deplasman": 0.91,
+   "p_ev": 0.6405,
+   "p_beraberlik": 0.2235,
+   "p_deplasman": 0.136,
+   "xg_ev": 2.19,
+   "xg_deplasman": 0.93,
    "olasi_skor": "2-0",
-   "en_olasi_skor": "2-0",
+   "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T23:25+03:00"
+   "kayit": "2026-12-31T15:40+03:00"
   },
   "SP1|2027-01-02|Vallecano|Ath Madrid": {
    "lig": "La Liga",
@@ -9633,7 +9673,7 @@
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T23:25+03:00"
+   "kayit": "2026-12-31T15:40+03:00"
   },
   "I1|2027-01-02|Torino|Venezia": {
    "lig": "Serie A",
@@ -9655,7 +9695,7 @@
     "p_beraberlik": 0.2607,
     "p_deplasman": 0.2518
    },
-   "kayit": "2026-12-30T23:25+03:00"
+   "kayit": "2026-12-31T15:40+03:00"
   },
   "I1|2027-01-02|Fiorentina|Lazio": {
    "lig": "Serie A",
@@ -9677,7 +9717,7 @@
     "p_beraberlik": 0.21,
     "p_deplasman": 0.5762
    },
-   "kayit": "2026-12-30T23:25+03:00"
+   "kayit": "2026-12-31T15:40+03:00"
   },
   "E0|2027-01-02|Brentford|Crystal Palace": {
    "lig": "Premier League",
@@ -9686,16 +9726,16 @@
    "saat": "18:00",
    "ev": "Brentford",
    "deplasman": "Crystal Palace",
-   "p_ev": 0.636,
-   "p_beraberlik": 0.2047,
-   "p_deplasman": 0.1593,
+   "p_ev": 0.6472,
+   "p_beraberlik": 0.2063,
+   "p_deplasman": 0.1465,
    "xg_ev": 2.43,
-   "xg_deplasman": 1.16,
+   "xg_deplasman": 1.1,
    "olasi_skor": "2-1",
    "en_olasi_skor": "2-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T23:25+03:00"
+   "kayit": "2026-12-31T15:40+03:00"
   },
   "E0|2027-01-02|Arsenal|Ipswich": {
    "lig": "Premier League",
@@ -9704,16 +9744,16 @@
    "saat": "18:00",
    "ev": "Arsenal",
    "deplasman": "Ipswich",
-   "p_ev": 0.7998,
-   "p_beraberlik": 0.147,
-   "p_deplasman": 0.0533,
-   "xg_ev": 2.69,
-   "xg_deplasman": 0.6,
+   "p_ev": 0.8225,
+   "p_beraberlik": 0.1351,
+   "p_deplasman": 0.0423,
+   "xg_ev": 2.82,
+   "xg_deplasman": 0.56,
    "olasi_skor": "2-0",
    "en_olasi_skor": "2-0",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T23:25+03:00"
+   "kayit": "2026-12-31T15:40+03:00"
   },
   "E0|2027-01-02|Sunderland|Hull": {
    "lig": "Premier League",
@@ -9722,16 +9762,16 @@
    "saat": "18:00",
    "ev": "Sunderland",
    "deplasman": "Hull",
-   "p_ev": 0.2811,
-   "p_beraberlik": 0.3352,
-   "p_deplasman": 0.3837,
-   "xg_ev": 0.95,
-   "xg_deplasman": 1.15,
+   "p_ev": 0.3185,
+   "p_beraberlik": 0.3373,
+   "p_deplasman": 0.3442,
+   "xg_ev": 1.07,
+   "xg_deplasman": 1.11,
    "olasi_skor": "0-1",
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T23:25+03:00"
+   "kayit": "2026-12-31T15:40+03:00"
   },
   "E0|2027-01-02|Liverpool|Coventry": {
    "lig": "Premier League",
@@ -9740,16 +9780,16 @@
    "saat": "18:00",
    "ev": "Liverpool",
    "deplasman": "Coventry",
-   "p_ev": 0.7298,
-   "p_beraberlik": 0.1765,
-   "p_deplasman": 0.0937,
-   "xg_ev": 2.57,
-   "xg_deplasman": 0.85,
+   "p_ev": 0.7642,
+   "p_beraberlik": 0.1567,
+   "p_deplasman": 0.0791,
+   "xg_ev": 2.85,
+   "xg_deplasman": 0.87,
    "olasi_skor": "2-0",
    "en_olasi_skor": "2-0",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T23:25+03:00"
+   "kayit": "2026-12-31T15:40+03:00"
   },
   "E0|2027-01-02|Nott'm Forest|Fulham": {
    "lig": "Premier League",
@@ -9758,16 +9798,16 @@
    "saat": "18:00",
    "ev": "Nott'm Forest",
    "deplasman": "Fulham",
-   "p_ev": 0.4603,
-   "p_beraberlik": 0.3107,
-   "p_deplasman": 0.229,
-   "xg_ev": 1.39,
-   "xg_deplasman": 0.9,
+   "p_ev": 0.4593,
+   "p_beraberlik": 0.3117,
+   "p_deplasman": 0.2291,
+   "xg_ev": 1.42,
+   "xg_deplasman": 0.93,
    "olasi_skor": "1-0",
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T23:25+03:00"
+   "kayit": "2026-12-31T15:40+03:00"
   },
   "SP1|2027-01-02|Levante|Valencia": {
    "lig": "La Liga",
@@ -9785,7 +9825,7 @@
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T23:25+03:00"
+   "kayit": "2026-12-31T15:40+03:00"
   },
   "I1|2027-01-02|Roma|Frosinone": {
    "lig": "Serie A",
@@ -9807,7 +9847,7 @@
     "p_beraberlik": 0.1596,
     "p_deplasman": 0.1795
    },
-   "kayit": "2026-12-30T23:25+03:00"
+   "kayit": "2026-12-31T15:40+03:00"
   },
   "E0|2027-01-02|Bournemouth|Aston Villa": {
    "lig": "Premier League",
@@ -9816,16 +9856,16 @@
    "saat": "20:30",
    "ev": "Bournemouth",
    "deplasman": "Aston Villa",
-   "p_ev": 0.3407,
-   "p_beraberlik": 0.2772,
-   "p_deplasman": 0.3821,
-   "xg_ev": 1.43,
-   "xg_deplasman": 1.51,
-   "olasi_skor": "1-2",
+   "p_ev": 0.3895,
+   "p_beraberlik": 0.2761,
+   "p_deplasman": 0.3344,
+   "xg_ev": 1.6,
+   "xg_deplasman": 1.46,
+   "olasi_skor": "2-1",
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T23:25+03:00"
+   "kayit": "2026-12-31T15:40+03:00"
   },
   "SP1|2027-01-02|Sociedad|Osasuna": {
    "lig": "La Liga",
@@ -9843,7 +9883,7 @@
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T23:25+03:00"
+   "kayit": "2026-12-31T15:40+03:00"
   },
   "I1|2027-01-02|Monza|Milan": {
    "lig": "Serie A",
@@ -9865,7 +9905,7 @@
     "p_beraberlik": 0.2191,
     "p_deplasman": 0.5761
    },
-   "kayit": "2026-12-30T23:25+03:00"
+   "kayit": "2026-12-31T15:40+03:00"
   },
   "SP1|2027-01-02|Espanol|Barcelona": {
    "lig": "La Liga",
@@ -9883,7 +9923,7 @@
    "en_olasi_skor": "0-2",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T23:25+03:00"
+   "kayit": "2026-12-31T15:40+03:00"
   },
   "I1|2027-01-03|Inter|Sassuolo": {
    "lig": "Serie A",
@@ -9905,7 +9945,7 @@
     "p_beraberlik": 0.0986,
     "p_deplasman": 0.0609
    },
-   "kayit": "2026-12-30T23:25+03:00"
+   "kayit": "2026-12-31T15:40+03:00"
   },
   "SP1|2027-01-03|Villarreal|Sevilla": {
    "lig": "La Liga",
@@ -9923,7 +9963,7 @@
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T23:25+03:00"
+   "kayit": "2026-12-31T15:40+03:00"
   },
   "E0|2027-01-03|Chelsea|Newcastle": {
    "lig": "Premier League",
@@ -9932,16 +9972,16 @@
    "saat": "17:00",
    "ev": "Chelsea",
    "deplasman": "Newcastle",
-   "p_ev": 0.4254,
-   "p_beraberlik": 0.2539,
-   "p_deplasman": 0.3207,
-   "xg_ev": 1.81,
-   "xg_deplasman": 1.54,
+   "p_ev": 0.4547,
+   "p_beraberlik": 0.2503,
+   "p_deplasman": 0.2951,
+   "xg_ev": 1.94,
+   "xg_deplasman": 1.53,
    "olasi_skor": "2-1",
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T23:25+03:00"
+   "kayit": "2026-12-31T15:40+03:00"
   },
   "I1|2027-01-03|Udinese|Atalanta": {
    "lig": "Serie A",
@@ -9963,7 +10003,7 @@
     "p_beraberlik": 0.2379,
     "p_deplasman": 0.4913
    },
-   "kayit": "2026-12-30T23:25+03:00"
+   "kayit": "2026-12-31T15:40+03:00"
   },
   "I1|2027-01-03|Como|Lecce": {
    "lig": "Serie A",
@@ -9985,7 +10025,7 @@
     "p_beraberlik": 0.1749,
     "p_deplasman": 0.082
    },
-   "kayit": "2026-12-30T23:25+03:00"
+   "kayit": "2026-12-31T15:40+03:00"
   },
   "SP1|2027-01-03|Real Madrid|Getafe": {
    "lig": "La Liga",
@@ -10003,7 +10043,7 @@
    "en_olasi_skor": "2-0",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T23:25+03:00"
+   "kayit": "2026-12-31T15:40+03:00"
   },
   "E0|2027-01-03|Man City|Tottenham": {
    "lig": "Premier League",
@@ -10012,16 +10052,16 @@
    "saat": "19:30",
    "ev": "Man City",
    "deplasman": "Tottenham",
-   "p_ev": 0.5087,
-   "p_beraberlik": 0.2808,
-   "p_deplasman": 0.2105,
-   "xg_ev": 1.64,
-   "xg_deplasman": 0.97,
+   "p_ev": 0.478,
+   "p_beraberlik": 0.3016,
+   "p_deplasman": 0.2204,
+   "xg_ev": 1.51,
+   "xg_deplasman": 0.95,
    "olasi_skor": "1-0",
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T23:25+03:00"
+   "kayit": "2026-12-31T15:40+03:00"
   },
   "I1|2027-01-03|Parma|Napoli": {
    "lig": "Serie A",
@@ -10043,7 +10083,7 @@
     "p_beraberlik": 0.2394,
     "p_deplasman": 0.6004
    },
-   "kayit": "2026-12-30T23:25+03:00"
+   "kayit": "2026-12-31T15:40+03:00"
   },
   "SP1|2027-01-03|Santander|Ath Bilbao": {
    "lig": "La Liga",
@@ -10061,7 +10101,7 @@
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T23:25+03:00"
+   "kayit": "2026-12-31T15:40+03:00"
   },
   "SP1|2027-01-03|Malaga|Elche": {
    "lig": "La Liga",
@@ -10079,7 +10119,7 @@
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T23:25+03:00"
+   "kayit": "2026-12-31T15:40+03:00"
   },
   "I1|2027-01-03|Bologna|Juventus": {
    "lig": "Serie A",
@@ -10101,7 +10141,7 @@
     "p_beraberlik": 0.2677,
     "p_deplasman": 0.4482
    },
-   "kayit": "2026-12-30T23:25+03:00"
+   "kayit": "2026-12-31T15:40+03:00"
   },
   "SP1|2027-01-03|Celta|La Coruna": {
    "lig": "La Liga",
@@ -10119,7 +10159,7 @@
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T23:25+03:00"
+   "kayit": "2026-12-31T15:40+03:00"
   },
   "SP1|2027-01-04|Betis|Alaves": {
    "lig": "La Liga",
@@ -10137,7 +10177,7 @@
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T23:25+03:00"
+   "kayit": "2026-12-31T15:40+03:00"
   },
   "I1|2027-01-05|Genoa|Monza": {
    "lig": "Serie A",
@@ -10159,7 +10199,7 @@
     "p_beraberlik": 0.2477,
     "p_deplasman": 0.3475
    },
-   "kayit": "2026-12-30T23:25+03:00"
+   "kayit": "2026-12-31T15:40+03:00"
   },
   "I1|2027-01-05|Venezia|Roma": {
    "lig": "Serie A",
@@ -10181,7 +10221,7 @@
     "p_beraberlik": 0.1824,
     "p_deplasman": 0.6942
    },
-   "kayit": "2026-12-30T23:25+03:00"
+   "kayit": "2026-12-31T15:40+03:00"
   },
   "E0|2027-01-05|Arsenal|Brentford": {
    "lig": "Premier League",
@@ -10190,16 +10230,16 @@
    "saat": "22:30",
    "ev": "Arsenal",
    "deplasman": "Brentford",
-   "p_ev": 0.538,
-   "p_beraberlik": 0.2729,
-   "p_deplasman": 0.1891,
-   "xg_ev": 1.7,
-   "xg_deplasman": 0.92,
+   "p_ev": 0.5166,
+   "p_beraberlik": 0.282,
+   "p_deplasman": 0.2014,
+   "xg_ev": 1.67,
+   "xg_deplasman": 0.97,
    "olasi_skor": "1-0",
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T23:25+03:00"
+   "kayit": "2026-12-31T15:40+03:00"
   },
   "E0|2027-01-05|Brighton|Bournemouth": {
    "lig": "Premier League",
@@ -10208,16 +10248,16 @@
    "saat": "22:30",
    "ev": "Brighton",
    "deplasman": "Bournemouth",
-   "p_ev": 0.5987,
-   "p_beraberlik": 0.2547,
-   "p_deplasman": 0.1465,
-   "xg_ev": 1.83,
-   "xg_deplasman": 0.8,
-   "olasi_skor": "2-0",
+   "p_ev": 0.5444,
+   "p_beraberlik": 0.2853,
+   "p_deplasman": 0.1703,
+   "xg_ev": 1.64,
+   "xg_deplasman": 0.82,
+   "olasi_skor": "1-0",
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T23:25+03:00"
+   "kayit": "2026-12-31T15:40+03:00"
   },
   "E0|2027-01-05|Nott'm Forest|Hull": {
    "lig": "Premier League",
@@ -10226,16 +10266,16 @@
    "saat": "22:30",
    "ev": "Nott'm Forest",
    "deplasman": "Hull",
-   "p_ev": 0.3124,
-   "p_beraberlik": 0.3301,
-   "p_deplasman": 0.3575,
-   "xg_ev": 1.05,
+   "p_ev": 0.3818,
+   "p_beraberlik": 0.316,
+   "p_deplasman": 0.3022,
+   "xg_ev": 1.3,
    "xg_deplasman": 1.13,
-   "olasi_skor": "0-1",
+   "olasi_skor": "1-0",
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T23:25+03:00"
+   "kayit": "2026-12-31T15:40+03:00"
   },
   "E0|2027-01-05|Everton|Aston Villa": {
    "lig": "Premier League",
@@ -10244,16 +10284,16 @@
    "saat": "22:30",
    "ev": "Everton",
    "deplasman": "Aston Villa",
-   "p_ev": 0.2494,
-   "p_beraberlik": 0.2697,
-   "p_deplasman": 0.4809,
-   "xg_ev": 1.19,
-   "xg_deplasman": 1.71,
+   "p_ev": 0.2762,
+   "p_beraberlik": 0.278,
+   "p_deplasman": 0.4458,
+   "xg_ev": 1.28,
+   "xg_deplasman": 1.65,
    "olasi_skor": "1-2",
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T23:25+03:00"
+   "kayit": "2026-12-31T15:40+03:00"
   },
   "I1|2027-01-05|Milan|Fiorentina": {
    "lig": "Serie A",
@@ -10275,7 +10315,7 @@
     "p_beraberlik": 0.1873,
     "p_deplasman": 0.1513
    },
-   "kayit": "2026-12-30T23:25+03:00"
+   "kayit": "2026-12-31T15:40+03:00"
   },
   "E0|2027-01-05|Sunderland|Liverpool": {
    "lig": "Premier League",
@@ -10284,16 +10324,16 @@
    "saat": "23:15",
    "ev": "Sunderland",
    "deplasman": "Liverpool",
-   "p_ev": 0.25,
-   "p_beraberlik": 0.3121,
-   "p_deplasman": 0.4379,
-   "xg_ev": 0.97,
-   "xg_deplasman": 1.35,
+   "p_ev": 0.2076,
+   "p_beraberlik": 0.2986,
+   "p_deplasman": 0.4937,
+   "xg_ev": 0.92,
+   "xg_deplasman": 1.52,
    "olasi_skor": "0-1",
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T23:25+03:00"
+   "kayit": "2026-12-31T15:40+03:00"
   },
   "I1|2027-01-06|Juventus|Torino": {
    "lig": "Serie A",
@@ -10315,7 +10355,7 @@
     "p_beraberlik": 0.21,
     "p_deplasman": 0.1437
    },
-   "kayit": "2026-12-30T23:25+03:00"
+   "kayit": "2026-12-31T15:40+03:00"
   },
   "I1|2027-01-06|Frosinone|Bologna": {
    "lig": "Serie A",
@@ -10337,7 +10377,7 @@
     "p_beraberlik": 0.2133,
     "p_deplasman": 0.4555
    },
-   "kayit": "2026-12-30T23:25+03:00"
+   "kayit": "2026-12-31T15:40+03:00"
   },
   "I1|2027-01-06|Lecce|Parma": {
    "lig": "Serie A",
@@ -10359,7 +10399,7 @@
     "p_beraberlik": 0.2827,
     "p_deplasman": 0.3556
    },
-   "kayit": "2026-12-30T23:25+03:00"
+   "kayit": "2026-12-31T15:40+03:00"
   },
   "I1|2027-01-06|Atalanta|Como": {
    "lig": "Serie A",
@@ -10381,7 +10421,7 @@
     "p_beraberlik": 0.2474,
     "p_deplasman": 0.4072
    },
-   "kayit": "2026-12-30T23:25+03:00"
+   "kayit": "2026-12-31T15:40+03:00"
   },
   "I1|2027-01-06|Lazio|Inter": {
    "lig": "Serie A",
@@ -10403,7 +10443,7 @@
     "p_beraberlik": 0.2185,
     "p_deplasman": 0.4586
    },
-   "kayit": "2026-12-30T23:25+03:00"
+   "kayit": "2026-12-31T15:40+03:00"
   },
   "E0|2027-01-06|Fulham|Tottenham": {
    "lig": "Premier League",
@@ -10412,16 +10452,16 @@
    "saat": "22:30",
    "ev": "Fulham",
    "deplasman": "Tottenham",
-   "p_ev": 0.2601,
-   "p_beraberlik": 0.3315,
-   "p_deplasman": 0.4084,
-   "xg_ev": 0.92,
-   "xg_deplasman": 1.2,
+   "p_ev": 0.2474,
+   "p_beraberlik": 0.3384,
+   "p_deplasman": 0.4142,
+   "xg_ev": 0.89,
+   "xg_deplasman": 1.21,
    "olasi_skor": "0-1",
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T23:25+03:00"
+   "kayit": "2026-12-31T15:40+03:00"
   },
   "E0|2027-01-06|Crystal Palace|Chelsea": {
    "lig": "Premier League",
@@ -10430,16 +10470,16 @@
    "saat": "22:30",
    "ev": "Crystal Palace",
    "deplasman": "Chelsea",
-   "p_ev": 0.2996,
-   "p_beraberlik": 0.2197,
-   "p_deplasman": 0.4808,
-   "xg_ev": 1.8,
-   "xg_deplasman": 2.26,
+   "p_ev": 0.2439,
+   "p_beraberlik": 0.2177,
+   "p_deplasman": 0.5384,
+   "xg_ev": 1.6,
+   "xg_deplasman": 2.37,
    "olasi_skor": "1-2",
-   "en_olasi_skor": "1-1",
+   "en_olasi_skor": "1-2",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T23:25+03:00"
+   "kayit": "2026-12-31T15:40+03:00"
   },
   "E0|2027-01-06|Ipswich|Coventry": {
    "lig": "Premier League",
@@ -10448,16 +10488,16 @@
    "saat": "22:30",
    "ev": "Ipswich",
    "deplasman": "Coventry",
-   "p_ev": 0.4297,
-   "p_beraberlik": 0.2639,
-   "p_deplasman": 0.3063,
-   "xg_ev": 1.72,
-   "xg_deplasman": 1.42,
+   "p_ev": 0.3672,
+   "p_beraberlik": 0.2763,
+   "p_deplasman": 0.3565,
+   "xg_ev": 1.55,
+   "xg_deplasman": 1.51,
    "olasi_skor": "2-1",
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T23:25+03:00"
+   "kayit": "2026-12-31T15:40+03:00"
   },
   "E0|2027-01-06|Leeds|Man City": {
    "lig": "Premier League",
@@ -10466,16 +10506,16 @@
    "saat": "23:15",
    "ev": "Leeds",
    "deplasman": "Man City",
-   "p_ev": 0.3391,
-   "p_beraberlik": 0.3064,
-   "p_deplasman": 0.3545,
-   "xg_ev": 1.24,
-   "xg_deplasman": 1.26,
-   "olasi_skor": "0-1",
+   "p_ev": 0.3813,
+   "p_beraberlik": 0.3123,
+   "p_deplasman": 0.3063,
+   "xg_ev": 1.33,
+   "xg_deplasman": 1.16,
+   "olasi_skor": "1-0",
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T23:25+03:00"
+   "kayit": "2026-12-31T15:40+03:00"
   },
   "I1|2027-01-07|Sassuolo|Udinese": {
    "lig": "Serie A",
@@ -10497,7 +10537,7 @@
     "p_beraberlik": 0.2302,
     "p_deplasman": 0.3799
    },
-   "kayit": "2026-12-30T23:25+03:00"
+   "kayit": "2026-12-31T15:40+03:00"
   },
   "I1|2027-01-07|Napoli|Cagliari": {
    "lig": "Serie A",
@@ -10519,7 +10559,7 @@
     "p_beraberlik": 0.2237,
     "p_deplasman": 0.1502
    },
-   "kayit": "2026-12-30T23:25+03:00"
+   "kayit": "2026-12-31T15:40+03:00"
   },
   "E0|2027-01-07|Man United|Newcastle": {
    "lig": "Premier League",
@@ -10528,16 +10568,34 @@
    "saat": "23:00",
    "ev": "Man United",
    "deplasman": "Newcastle",
-   "p_ev": 0.3521,
-   "p_beraberlik": 0.2606,
-   "p_deplasman": 0.3873,
-   "xg_ev": 1.59,
-   "xg_deplasman": 1.66,
-   "olasi_skor": "1-2",
+   "p_ev": 0.3702,
+   "p_beraberlik": 0.2644,
+   "p_deplasman": 0.3654,
+   "xg_ev": 1.65,
+   "xg_deplasman": 1.62,
+   "olasi_skor": "2-1",
    "en_olasi_skor": "1-1",
    "piyasa": null,
    "golge": null,
-   "kayit": "2026-12-30T23:25+03:00"
+   "kayit": "2026-12-31T15:40+03:00"
+  },
+  "SP1|2027-01-08|Elche|Getafe": {
+   "lig": "La Liga",
+   "lig_kodu": "SP1",
+   "tarih": "2027-01-08",
+   "saat": "23:00",
+   "ev": "Elche",
+   "deplasman": "Getafe",
+   "p_ev": 0.4684,
+   "p_beraberlik": 0.315,
+   "p_deplasman": 0.2166,
+   "xg_ev": 1.23,
+   "xg_deplasman": 0.74,
+   "olasi_skor": "1-0",
+   "en_olasi_skor": "1-0",
+   "piyasa": null,
+   "golge": null,
+   "kayit": "2026-12-31T15:40+03:00"
   }
  }
 }

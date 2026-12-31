@@ -1,5 +1,5 @@
 {
- "_guncelleme": "2026-12-24",
+ "_guncelleme": "2026-12-31",
  "T1": {
   "Samsunspor": [
    {
@@ -3269,18 +3269,6 @@
     "no": 36
    },
    {
-    "id": "37664293",
-    "ad": "Charalampos Kostoulas",
-    "mevki": "F",
-    "no": 19
-   },
-   {
-    "id": "96513",
-    "ad": "Olivier Boscagli",
-    "mevki": "D",
-    "no": 21
-   },
-   {
     "id": "37253456",
     "ad": "Evan Ferguson",
     "mevki": "F",
@@ -3329,12 +3317,6 @@
     "no": 30
    },
    {
-    "id": "37257596",
-    "ad": "Bart Verbruggen",
-    "mevki": "G",
-    "no": 1
-   },
-   {
     "id": "37569765",
     "ad": "Promise David",
     "mevki": "F",
@@ -3347,10 +3329,28 @@
     "no": 35
    },
    {
+    "id": "37257596",
+    "ad": "Bart Verbruggen",
+    "mevki": "G",
+    "no": 1
+   },
+   {
+    "id": "96513",
+    "ad": "Olivier Boscagli",
+    "mevki": "D",
+    "no": 21
+   },
+   {
     "id": "26715260",
     "ad": "Femi Azeez",
     "mevki": "F",
     "no": 39
+   },
+   {
+    "id": "37664293",
+    "ad": "Charalampos Kostoulas",
+    "mevki": "F",
+    "no": 19
    },
    {
     "id": "37769343",
@@ -3469,12 +3469,6 @@
     "no": 47
    },
    {
-    "id": "1409",
-    "ad": "Harrison Reed",
-    "mevki": "M",
-    "no": 6
-   },
-   {
     "id": "784373",
     "ad": "Jorge Cuenca",
     "mevki": "D",
@@ -3493,18 +3487,6 @@
     "no": 35
    },
    {
-    "id": "37259638",
-    "ad": "David Affengruber",
-    "mevki": "D",
-    "no": 22
-   },
-   {
-    "id": "25284",
-    "ad": "Joachim Andersen",
-    "mevki": "D",
-    "no": 5
-   },
-   {
     "id": "37714583",
     "ad": "Jonah Kusi-Asare",
     "mevki": "F",
@@ -3521,6 +3503,18 @@
     "ad": "Benjamin Lecomte",
     "mevki": "G",
     "no": 23
+   },
+   {
+    "id": "25284",
+    "ad": "Joachim Andersen",
+    "mevki": "D",
+    "no": 5
+   },
+   {
+    "id": "1409",
+    "ad": "Harrison Reed",
+    "mevki": "M",
+    "no": 6
    },
    {
     "id": "1494446",
@@ -3547,6 +3541,18 @@
     "no": 24
    },
    {
+    "id": "37259638",
+    "ad": "David Affengruber",
+    "mevki": "D",
+    "no": 22
+   },
+   {
+    "id": "62337",
+    "ad": "Timothy Castagne",
+    "mevki": "M",
+    "no": 21
+   },
+   {
     "id": "64193",
     "ad": "Sander Berge",
     "mevki": "M",
@@ -3555,14 +3561,8 @@
    {
     "id": "2285",
     "ad": "Tom Cairney",
-    "mevki": "F",
-    "no": 10
-   },
-   {
-    "id": "62337",
-    "ad": "Timothy Castagne",
     "mevki": "M",
-    "no": 21
+    "no": 10
    },
    {
     "id": "37430894",
@@ -3609,7 +3609,7 @@
    {
     "id": "581067",
     "ad": "Antonee Robinson",
-    "mevki": "M",
+    "mevki": "D",
     "no": 33
    },
    {
@@ -3627,7 +3627,7 @@
    {
     "id": "1881",
     "ad": "Alex Iwobi",
-    "mevki": "F",
+    "mevki": "M",
     "no": 17
    },
    {
@@ -3651,40 +3651,10 @@
     "no": 75
    },
    {
-    "id": "37595819",
-    "ad": "Víctor Muñoz",
-    "mevki": "M",
-    "no": 23
-   },
-   {
-    "id": "37429246",
-    "ad": "Florian Wirtz",
-    "mevki": "M",
-    "no": 7
-   },
-   {
-    "id": "785998",
-    "ad": "Dominik Szoboszlai",
-    "mevki": "M",
-    "no": 8
-   },
-   {
-    "id": "37381778",
-    "ad": "Milos Kerkez",
-    "mevki": "D",
-    "no": 6
-   },
-   {
     "id": "30062",
     "ad": "Cody Gakpo",
     "mevki": "M",
     "no": 18
-   },
-   {
-    "id": "1453",
-    "ad": "Joe Gomez",
-    "mevki": "D",
-    "no": 2
    },
    {
     "id": "37316834",
@@ -3697,12 +3667,6 @@
     "ad": "Hugo Ekitiké",
     "mevki": "F",
     "no": 22
-   },
-   {
-    "id": "37685025",
-    "ad": "Giovanni Leoni",
-    "mevki": "D",
-    "no": 15
    },
    {
     "id": "4357",
@@ -3729,10 +3693,22 @@
     "no": 38
    },
    {
-    "id": "8403182",
-    "ad": "Jeremie Frimpong",
+    "id": "37595819",
+    "ad": "Víctor Muñoz",
+    "mevki": "F",
+    "no": 23
+   },
+   {
+    "id": "37789432",
+    "ad": "Will Wright",
+    "mevki": "F",
+    "no": 79
+   },
+   {
+    "id": "37381778",
+    "ad": "Milos Kerkez",
     "mevki": "D",
-    "no": 30
+    "no": 6
    },
    {
     "id": "9606060",
@@ -3753,16 +3729,52 @@
     "no": null
    },
    {
-    "id": "84627",
-    "ad": "Konstantinos Tsimikas",
+    "id": "785998",
+    "ad": "Dominik Szoboszlai",
     "mevki": "D",
-    "no": 21
+    "no": 8
+   },
+   {
+    "id": "8403182",
+    "ad": "Jeremie Frimpong",
+    "mevki": "M",
+    "no": 30
+   },
+   {
+    "id": "37429246",
+    "ad": "Florian Wirtz",
+    "mevki": "M",
+    "no": 7
+   },
+   {
+    "id": "37685025",
+    "ad": "Giovanni Leoni",
+    "mevki": "D",
+    "no": 15
+   },
+   {
+    "id": "1453",
+    "ad": "Joe Gomez",
+    "mevki": "D",
+    "no": 2
+   },
+   {
+    "id": "129836",
+    "ad": "Federico Chiesa",
+    "mevki": "F",
+    "no": 14
    },
    {
     "id": "37669492",
     "ad": "Trey Nyoni",
     "mevki": "M",
     "no": 42
+   },
+   {
+    "id": "84627",
+    "ad": "Konstantinos Tsimikas",
+    "mevki": "D",
+    "no": 21
    },
    {
     "id": "14685650",
@@ -3775,12 +3787,6 @@
     "ad": "Lewis Koumas",
     "mevki": "F",
     "no": 67
-   },
-   {
-    "id": "129836",
-    "ad": "Federico Chiesa",
-    "mevki": "F",
-    "no": 14
    },
    {
     "id": "37543607",
@@ -3839,54 +3845,6 @@
   ],
   "Arsenal": [
    {
-    "id": "17544737",
-    "ad": "William Saliba",
-    "mevki": "D",
-    "no": 2
-   },
-   {
-    "id": "23278684",
-    "ad": "Riccardo Calafiori",
-    "mevki": "D",
-    "no": 33
-   },
-   {
-    "id": "97811",
-    "ad": "Gabriel",
-    "mevki": "D",
-    "no": 6
-   },
-   {
-    "id": "3259",
-    "ad": "Ben White",
-    "mevki": "D",
-    "no": 4
-   },
-   {
-    "id": "26823",
-    "ad": "Martin Ødegaard",
-    "mevki": "M",
-    "no": 8
-   },
-   {
-    "id": "37261496",
-    "ad": "Piero Hincapié",
-    "mevki": "D",
-    "no": 5
-   },
-   {
-    "id": "7124",
-    "ad": "Ezri Konsa",
-    "mevki": "D",
-    "no": 15
-   },
-   {
-    "id": "459145",
-    "ad": "Bruno Guimarães",
-    "mevki": "M",
-    "no": 39
-   },
-   {
     "id": "16827155",
     "ad": "Bukayo Saka",
     "mevki": "M",
@@ -3897,12 +3855,6 @@
     "ad": "Cristhian Mosquera",
     "mevki": "D",
     "no": 3
-   },
-   {
-    "id": "37720618",
-    "ad": "Max Dowman",
-    "mevki": "F",
-    "no": 56
    },
    {
     "id": "37568808",
@@ -3917,16 +3869,10 @@
     "no": 30
    },
    {
-    "id": "7643",
-    "ad": "Eberechi Eze",
-    "mevki": "M",
-    "no": 10
-   },
-   {
-    "id": "37568815",
-    "ad": "Myles Lewis-Skelly",
+    "id": "23278684",
+    "ad": "Riccardo Calafiori",
     "mevki": "D",
-    "no": 49
+    "no": 33
    },
    {
     "id": "32710",
@@ -3935,10 +3881,70 @@
     "no": 23
    },
    {
+    "id": "3259",
+    "ad": "Ben White",
+    "mevki": "D",
+    "no": 4
+   },
+   {
+    "id": "37720618",
+    "ad": "Max Dowman",
+    "mevki": "F",
+    "no": 56
+   },
+   {
+    "id": "37568815",
+    "ad": "Myles Lewis-Skelly",
+    "mevki": "D",
+    "no": 49
+   },
+   {
+    "id": "97811",
+    "ad": "Gabriel",
+    "mevki": "D",
+    "no": 6
+   },
+   {
+    "id": "17544737",
+    "ad": "William Saliba",
+    "mevki": "D",
+    "no": 2
+   },
+   {
+    "id": "459145",
+    "ad": "Bruno Guimarães",
+    "mevki": "M",
+    "no": 39
+   },
+   {
     "id": "530762",
     "ad": "Martín Zubimendi",
     "mevki": "M",
     "no": 36
+   },
+   {
+    "id": "37261496",
+    "ad": "Piero Hincapié",
+    "mevki": "D",
+    "no": 5
+   },
+   {
+    "id": "7643",
+    "ad": "Eberechi Eze",
+    "mevki": "M",
+    "no": 10
+   },
+   {
+    "id": "26823",
+    "ad": "Martin Ødegaard",
+    "mevki": "M",
+    "no": 8
+   },
+   {
+    "id": "7124",
+    "ad": "Ezri Konsa",
+    "mevki": "D",
+    "no": 15
    },
    {
     "id": "194167",
@@ -3997,30 +4003,6 @@
     "no": 4
    },
    {
-    "id": "130248",
-    "ad": "Saša Lukić",
-    "mevki": "M",
-    "no": 23
-   },
-   {
-    "id": "37622174",
-    "ad": "Abdoul Ouattara",
-    "mevki": "M",
-    "no": 42
-   },
-   {
-    "id": "25567988",
-    "ad": "Leif Davis",
-    "mevki": "M",
-    "no": 3
-   },
-   {
-    "id": "37255841",
-    "ad": "Jacob Greaves",
-    "mevki": "D",
-    "no": 24
-   },
-   {
     "id": "28575734",
     "ad": "Anis Mehmeti",
     "mevki": "M",
@@ -4057,10 +4039,22 @@
     "no": 8
    },
    {
+    "id": "37255841",
+    "ad": "Jacob Greaves",
+    "mevki": "D",
+    "no": 24
+   },
+   {
     "id": "28575743",
     "ad": "Kasey McAteer",
     "mevki": "M",
     "no": 20
+   },
+   {
+    "id": "29470",
+    "ad": "Kjell Scherpen",
+    "mevki": "G",
+    "no": 37
    },
    {
     "id": "37405012",
@@ -4069,10 +4063,22 @@
     "no": 32
    },
    {
-    "id": "29470",
-    "ad": "Kjell Scherpen",
-    "mevki": "G",
-    "no": 37
+    "id": "130248",
+    "ad": "Saša Lukić",
+    "mevki": "M",
+    "no": 23
+   },
+   {
+    "id": "37622174",
+    "ad": "Abdoul Ouattara",
+    "mevki": "D",
+    "no": 42
+   },
+   {
+    "id": "25567988",
+    "ad": "Leif Davis",
+    "mevki": "D",
+    "no": 3
    },
    {
     "id": "1913",
@@ -4101,7 +4107,7 @@
    {
     "id": "319282",
     "ad": "Daizen Maeda",
-    "mevki": "F",
+    "mevki": "M",
     "no": 38
    },
    {
@@ -4119,7 +4125,7 @@
    {
     "id": "29419594",
     "ad": "Julio Enciso",
-    "mevki": "F",
+    "mevki": "M",
     "no": 10
    },
    {
@@ -4155,7 +4161,7 @@
    {
     "id": "10310765",
     "ad": "Jack Clarke",
-    "mevki": "F",
+    "mevki": "M",
     "no": 47
    },
    {
@@ -4166,24 +4172,6 @@
    }
   ],
   "Coventry City": [
-   {
-    "id": "13425",
-    "ad": "Ephron Mason-Clark",
-    "mevki": "M",
-    "no": 10
-   },
-   {
-    "id": "37762150",
-    "ad": "Caleb Yirenkyi",
-    "mevki": "F",
-    "no": 8
-   },
-   {
-    "id": "26813",
-    "ad": "Gustavo Hamer",
-    "mevki": "M",
-    "no": 38
-   },
    {
     "id": "2813",
     "ad": "Jake Bidwell",
@@ -4221,10 +4209,16 @@
     "no": 9
    },
    {
-    "id": "538042",
-    "ad": "Joel Latibeaudiere",
-    "mevki": "D",
-    "no": 22
+    "id": "23223363",
+    "ad": "Josh Eccles",
+    "mevki": "M",
+    "no": 28
+   },
+   {
+    "id": "37762150",
+    "ad": "Caleb Yirenkyi",
+    "mevki": "M",
+    "no": 8
    },
    {
     "id": "37328095",
@@ -4233,10 +4227,10 @@
     "no": 24
    },
    {
-    "id": "23223363",
-    "ad": "Josh Eccles",
-    "mevki": "M",
-    "no": 28
+    "id": "538042",
+    "ad": "Joel Latibeaudiere",
+    "mevki": "D",
+    "no": 22
    },
    {
     "id": "28912779",
@@ -4257,6 +4251,18 @@
     "no": 17
    },
    {
+    "id": "13425",
+    "ad": "Ephron Mason-Clark",
+    "mevki": "M",
+    "no": 10
+   },
+   {
+    "id": "26813",
+    "ad": "Gustavo Hamer",
+    "mevki": "M",
+    "no": 38
+   },
+   {
     "id": "37699171",
     "ad": "Sidiki Chérif",
     "mevki": "F",
@@ -4265,7 +4271,7 @@
    {
     "id": "17177173",
     "ad": "Milan van Ewijk",
-    "mevki": "M",
+    "mevki": "D",
     "no": 27
    },
    {
@@ -4301,7 +4307,7 @@
    {
     "id": "37652995",
     "ad": "Stephen Mfuni",
-    "mevki": "M",
+    "mevki": "D",
     "no": 12
    },
    {
@@ -4313,7 +4319,7 @@
    {
     "id": "32404898",
     "ad": "Jack Rudoni",
-    "mevki": "F",
+    "mevki": "M",
     "no": 5
    },
    {
@@ -4331,7 +4337,7 @@
    {
     "id": "17168898",
     "ad": "Yann Gboho",
-    "mevki": "F",
+    "mevki": "M",
     "no": 34
    },
    {
@@ -4361,36 +4367,6 @@
     "no": 23
    },
    {
-    "id": "12542",
-    "ad": "Ethan Ampadu",
-    "mevki": "M",
-    "no": 4
-   },
-   {
-    "id": "2206980",
-    "ad": "Melvin Bard",
-    "mevki": "D",
-    "no": 26
-   },
-   {
-    "id": "581158",
-    "ad": "Jayden Bogle",
-    "mevki": "M",
-    "no": 2
-   },
-   {
-    "id": "2178735",
-    "ad": "Anton Stach",
-    "mevki": "M",
-    "no": 18
-   },
-   {
-    "id": "5149",
-    "ad": "Daniel James",
-    "mevki": "F",
-    "no": 7
-   },
-   {
     "id": "460159",
     "ad": "Lucas Perri",
     "mevki": "G",
@@ -4415,34 +4391,28 @@
     "no": 16
    },
    {
-    "id": "1548632",
-    "ad": "Jaka Bijol",
-    "mevki": "D",
-    "no": 15
-   },
-   {
     "id": "37568967",
     "ad": "Mateo Joseph",
     "mevki": "F",
     "no": null
    },
    {
-    "id": "32525",
-    "ad": "Nico Elvedi",
-    "mevki": "D",
-    "no": 30
+    "id": "5149",
+    "ad": "Daniel James",
+    "mevki": "F",
+    "no": 7
    },
    {
-    "id": "3861741",
-    "ad": "Ilia Gruev",
+    "id": "37908074",
+    "ad": "Callum Mills",
     "mevki": "M",
-    "no": 44
+    "no": 72
    },
    {
-    "id": "339112",
-    "ad": "Joe Rodon",
+    "id": "2206980",
+    "ad": "Melvin Bard",
     "mevki": "D",
-    "no": 6
+    "no": 26
    },
    {
     "id": "37769337",
@@ -4457,16 +4427,58 @@
     "no": 50
    },
    {
-    "id": "537217",
-    "ad": "Lukas Nmecha",
-    "mevki": "F",
-    "no": 14
+    "id": "32525",
+    "ad": "Nico Elvedi",
+    "mevki": "D",
+    "no": 30
+   },
+   {
+    "id": "581158",
+    "ad": "Jayden Bogle",
+    "mevki": "M",
+    "no": 2
+   },
+   {
+    "id": "12542",
+    "ad": "Ethan Ampadu",
+    "mevki": "M",
+    "no": 4
+   },
+   {
+    "id": "1548632",
+    "ad": "Jaka Bijol",
+    "mevki": "D",
+    "no": 15
+   },
+   {
+    "id": "3861741",
+    "ad": "Ilia Gruev",
+    "mevki": "M",
+    "no": 44
+   },
+   {
+    "id": "339112",
+    "ad": "Joe Rodon",
+    "mevki": "D",
+    "no": 6
+   },
+   {
+    "id": "2178735",
+    "ad": "Anton Stach",
+    "mevki": "M",
+    "no": 18
    },
    {
     "id": "4536529",
     "ad": "Noah Okafor",
     "mevki": "F",
     "no": 19
+   },
+   {
+    "id": "537217",
+    "ad": "Lukas Nmecha",
+    "mevki": "F",
+    "no": 14
    },
    {
     "id": "173737",
@@ -4501,13 +4513,13 @@
    {
     "id": "193196",
     "ad": "Gabriel Gudmundsson",
-    "mevki": "M",
+    "mevki": "D",
     "no": 3
    },
    {
     "id": "12514",
     "ad": "James Justin",
-    "mevki": "D",
+    "mevki": "M",
     "no": 24
    },
    {
@@ -4518,12 +4530,6 @@
    }
   ],
   "Crystal Palace": [
-   {
-    "id": "37563833",
-    "ad": "Darío Osorio",
-    "mevki": "F",
-    "no": 24
-   },
    {
     "id": "96950",
     "ad": "Jean-Philippe Mateta",
@@ -4545,7 +4551,7 @@
    {
     "id": "537595",
     "ad": "Óscar Mingueza",
-    "mevki": "M",
+    "mevki": "D",
     "no": 30
    },
    {
@@ -4573,22 +4579,22 @@
     "no": 44
    },
    {
-    "id": "21782219",
-    "ad": "Evann Guessand",
-    "mevki": "F",
-    "no": 29
-   },
-   {
     "id": "96722",
     "ad": "Ismaïla Sarr",
     "mevki": "F",
     "no": 7
    },
    {
-    "id": "2332",
-    "ad": "Will Hughes",
-    "mevki": "M",
-    "no": 19
+    "id": "37769466",
+    "ad": "Dean Benamar",
+    "mevki": "D",
+    "no": 54
+   },
+   {
+    "id": "21782219",
+    "ad": "Evann Guessand",
+    "mevki": "F",
+    "no": 29
    },
    {
     "id": "37735899",
@@ -4603,28 +4609,16 @@
     "no": 4
    },
    {
-    "id": "37688184",
-    "ad": "Jaydee Canvot",
-    "mevki": "D",
-    "no": 6
-   },
-   {
     "id": "524045",
     "ad": "Daniel Muñoz",
     "mevki": "D",
     "no": 2
    },
    {
-    "id": "4598726",
-    "ad": "Dwight McNeil",
-    "mevki": "F",
-    "no": 11
-   },
-   {
-    "id": "539961",
-    "ad": "Eddie Nketiah",
-    "mevki": "F",
-    "no": 9
+    "id": "310288",
+    "ad": "Takehiro Tomiyasu",
+    "mevki": "D",
+    "no": 17
    },
    {
     "id": "37687021",
@@ -4633,10 +4627,34 @@
     "no": 12
    },
    {
-    "id": "310288",
-    "ad": "Takehiro Tomiyasu",
+    "id": "2332",
+    "ad": "Will Hughes",
+    "mevki": "M",
+    "no": 19
+   },
+   {
+    "id": "37688184",
+    "ad": "Jaydee Canvot",
     "mevki": "D",
-    "no": 17
+    "no": 6
+   },
+   {
+    "id": "4598726",
+    "ad": "Dwight McNeil",
+    "mevki": "M",
+    "no": 11
+   },
+   {
+    "id": "37563833",
+    "ad": "Darío Osorio",
+    "mevki": "F",
+    "no": 24
+   },
+   {
+    "id": "539961",
+    "ad": "Eddie Nketiah",
+    "mevki": "F",
+    "no": 9
    },
    {
     "id": "12647",
@@ -4659,19 +4677,19 @@
    {
     "id": "37595860",
     "ad": "Anan Khalaili",
-    "mevki": "D",
+    "mevki": "M",
     "no": 25
    },
    {
     "id": "186766",
     "ad": "Jefferson Lerma",
-    "mevki": "D",
+    "mevki": "M",
     "no": 8
    },
    {
     "id": "4598710",
     "ad": "Tyrick Mitchell",
-    "mevki": "M",
+    "mevki": "D",
     "no": 3
    },
    {
@@ -4719,24 +4737,6 @@
     "no": 55
    },
    {
-    "id": "9605680",
-    "ad": "Joshua Zirkzee",
-    "mevki": "F",
-    "no": 11
-   },
-   {
-    "id": "1878",
-    "ad": "Marcus Rashford",
-    "mevki": "F",
-    "no": 9
-   },
-   {
-    "id": "2884",
-    "ad": "Harry Maguire",
-    "mevki": "D",
-    "no": 5
-   },
-   {
     "id": "893705",
     "ad": "Manuel Ugarte",
     "mevki": "M",
@@ -4761,6 +4761,12 @@
     "no": 41
    },
    {
+    "id": "9605680",
+    "ad": "Joshua Zirkzee",
+    "mevki": "F",
+    "no": 11
+   },
+   {
     "id": "37588823",
     "ad": "Carlos Baleba",
     "mevki": "M",
@@ -4773,16 +4779,40 @@
     "no": 26
    },
    {
+    "id": "1397",
+    "ad": "Karl Darlow",
+    "mevki": "G",
+    "no": 12
+   },
+   {
+    "id": "28716",
+    "ad": "Noussair Mazraoui",
+    "mevki": "D",
+    "no": 3
+   },
+   {
+    "id": "1878",
+    "ad": "Marcus Rashford",
+    "mevki": "F",
+    "no": 9
+   },
+   {
     "id": "23269670",
     "ad": "Senne Lammens",
     "mevki": "G",
     "no": 1
    },
    {
-    "id": "1397",
-    "ad": "Karl Darlow",
-    "mevki": "G",
-    "no": 12
+    "id": "37317015",
+    "ad": "Amad Diallo",
+    "mevki": "F",
+    "no": 16
+   },
+   {
+    "id": "2884",
+    "ad": "Harry Maguire",
+    "mevki": "D",
+    "no": 5
    },
    {
     "id": "24818280",
@@ -4801,18 +4831,6 @@
     "ad": "Jack Fletcher",
     "mevki": "M",
     "no": 38
-   },
-   {
-    "id": "37317015",
-    "ad": "Amad Diallo",
-    "mevki": "F",
-    "no": 16
-   },
-   {
-    "id": "28716",
-    "ad": "Noussair Mazraoui",
-    "mevki": "D",
-    "no": 3
    },
    {
     "id": "37562129",
@@ -4901,24 +4919,6 @@
   ],
   "Brentford": [
    {
-    "id": "27067062",
-    "ad": "Kevin Schade",
-    "mevki": "M",
-    "no": 7
-   },
-   {
-    "id": "84426",
-    "ad": "Mathias Jensen",
-    "mevki": "M",
-    "no": 8
-   },
-   {
-    "id": "37407204",
-    "ad": "Igor Thiago",
-    "mevki": "F",
-    "no": 9
-   },
-   {
     "id": "339093",
     "ad": "Josh Dasilva",
     "mevki": "M",
@@ -4929,12 +4929,6 @@
     "ad": "Kaye Furo",
     "mevki": "F",
     "no": 47
-   },
-   {
-    "id": "7306",
-    "ad": "Ellery Balcombe",
-    "mevki": "G",
-    "no": 31
    },
    {
     "id": "37575228",
@@ -4967,6 +4961,18 @@
     "no": 44
    },
    {
+    "id": "84426",
+    "ad": "Mathias Jensen",
+    "mevki": "M",
+    "no": 8
+   },
+   {
+    "id": "7306",
+    "ad": "Ellery Balcombe",
+    "mevki": "G",
+    "no": 31
+   },
+   {
     "id": "531971",
     "ad": "Hákon Valdimarsson",
     "mevki": "G",
@@ -4983,6 +4989,18 @@
     "ad": "Rico Henry",
     "mevki": "D",
     "no": 3
+   },
+   {
+    "id": "27067062",
+    "ad": "Kevin Schade",
+    "mevki": "M",
+    "no": 7
+   },
+   {
+    "id": "37407204",
+    "ad": "Igor Thiago",
+    "mevki": "F",
+    "no": 9
    },
    {
     "id": "11658171",
@@ -5017,7 +5035,7 @@
    {
     "id": "37543248",
     "ad": "Dango Ouattara",
-    "mevki": "M",
+    "mevki": "F",
     "no": 11
    },
    {
@@ -5083,12 +5101,6 @@
   ],
   "Sunderland": [
    {
-    "id": "37781519",
-    "ad": "Jocelin Ta Bi",
-    "mevki": "F",
-    "no": 37
-   },
-   {
     "id": "37625184",
     "ad": "Jack Whittaker",
     "mevki": "M",
@@ -5099,30 +5111,6 @@
     "ad": "Thomas Meunier",
     "mevki": "M",
     "no": 12
-   },
-   {
-    "id": "37673230",
-    "ad": "Timur Tuterov",
-    "mevki": "F",
-    "no": 57
-   },
-   {
-    "id": "24816771",
-    "ad": "Trai Hume",
-    "mevki": "M",
-    "no": 32
-   },
-   {
-    "id": "97669",
-    "ad": "Nordi Mukiele",
-    "mevki": "D",
-    "no": 20
-   },
-   {
-    "id": "37581992",
-    "ad": "Habib Diarra",
-    "mevki": "M",
-    "no": 19
    },
    {
     "id": "37342615",
@@ -5179,6 +5167,18 @@
     "no": 50
    },
    {
+    "id": "37567350",
+    "ad": "Nilson Angulo",
+    "mevki": "F",
+    "no": 10
+   },
+   {
+    "id": "37581992",
+    "ad": "Habib Diarra",
+    "mevki": "M",
+    "no": 19
+   },
+   {
     "id": "37651677",
     "ad": "Jenson Jones",
     "mevki": "D",
@@ -5191,16 +5191,52 @@
     "no": 31
    },
    {
+    "id": "258137",
+    "ad": "Omar Alderete",
+    "mevki": "D",
+    "no": 15
+   },
+   {
+    "id": "37781519",
+    "ad": "Jocelin Ta Bi",
+    "mevki": "F",
+    "no": 37
+   },
+   {
+    "id": "24816771",
+    "ad": "Trai Hume",
+    "mevki": "M",
+    "no": 32
+   },
+   {
+    "id": "37740740",
+    "ad": "Felix Scott",
+    "mevki": "F",
+    "no": 49
+   },
+   {
     "id": "12433171",
     "ad": "Dan Ballard",
     "mevki": "D",
     "no": 5
    },
    {
-    "id": "258137",
-    "ad": "Omar Alderete",
+    "id": "37672208",
+    "ad": "Ben Kindon",
     "mevki": "D",
-    "no": 15
+    "no": 58
+   },
+   {
+    "id": "37673230",
+    "ad": "Timur Tuterov",
+    "mevki": "F",
+    "no": 57
+   },
+   {
+    "id": "97669",
+    "ad": "Nordi Mukiele",
+    "mevki": "D",
+    "no": 20
    },
    {
     "id": "1887",
@@ -5213,12 +5249,6 @@
     "ad": "Brian Brobbey",
     "mevki": "F",
     "no": 9
-   },
-   {
-    "id": "37567350",
-    "ad": "Nilson Angulo",
-    "mevki": "F",
-    "no": 10
    },
    {
     "id": "37937839",
@@ -5289,30 +5319,6 @@
     "no": 11
    },
    {
-    "id": "538472",
-    "ad": "Djordje Petrovic",
-    "mevki": "G",
-    "no": 1
-   },
-   {
-    "id": "37354828",
-    "ad": "António Silva",
-    "mevki": "D",
-    "no": 14
-   },
-   {
-    "id": "9808",
-    "ad": "David Brooks",
-    "mevki": "M",
-    "no": 7
-   },
-   {
-    "id": "537493",
-    "ad": "Marcus Tavernier",
-    "mevki": "M",
-    "no": 16
-   },
-   {
     "id": "37325112",
     "ad": "Will Dennis",
     "mevki": "G",
@@ -5343,16 +5349,34 @@
     "no": null
    },
    {
-    "id": "37627749",
-    "ad": "Julio Soler",
-    "mevki": "D",
-    "no": 6
-   },
-   {
     "id": "37296353",
     "ad": "Juanlu Sánchez",
     "mevki": "M",
     "no": 24
+   },
+   {
+    "id": "37354828",
+    "ad": "António Silva",
+    "mevki": "D",
+    "no": 14
+   },
+   {
+    "id": "538472",
+    "ad": "Djordje Petrovic",
+    "mevki": "G",
+    "no": 1
+   },
+   {
+    "id": "14004542",
+    "ad": "Amine Adli",
+    "mevki": "F",
+    "no": 21
+   },
+   {
+    "id": "537493",
+    "ad": "Marcus Tavernier",
+    "mevki": "M",
+    "no": 16
    },
    {
     "id": "752045",
@@ -5367,16 +5391,28 @@
     "no": 27
    },
    {
+    "id": "37391641",
+    "ad": "Daniel Jebbison",
+    "mevki": "F",
+    "no": 29
+   },
+   {
     "id": "37601803",
     "ad": "Álvaro Rodríguez",
     "mevki": "F",
     "no": 30
    },
    {
-    "id": "37391641",
-    "ad": "Daniel Jebbison",
-    "mevki": "F",
-    "no": 29
+    "id": "37627749",
+    "ad": "Julio Soler",
+    "mevki": "D",
+    "no": 6
+   },
+   {
+    "id": "9808",
+    "ad": "David Brooks",
+    "mevki": "M",
+    "no": 7
    },
    {
     "id": "172752",
@@ -5389,12 +5425,6 @@
     "ad": "Tyler Adams",
     "mevki": "M",
     "no": 12
-   },
-   {
-    "id": "14004542",
-    "ad": "Amine Adli",
-    "mevki": "M",
-    "no": 21
    },
    {
     "id": "22536030",
@@ -5411,13 +5441,13 @@
    {
     "id": "1834",
     "ad": "Lewis Cook",
-    "mevki": "M",
+    "mevki": "D",
     "no": 4
    },
    {
     "id": "37632336",
     "ad": "Junior Kroupi",
-    "mevki": "F",
+    "mevki": "M",
     "no": 22
    },
    {
@@ -5447,7 +5477,7 @@
    {
     "id": "37679567",
     "ad": "Rayan",
-    "mevki": "F",
+    "mevki": "M",
     "no": 37
    },
    {
@@ -5459,28 +5489,10 @@
   ],
   "Hull City": [
    {
-    "id": "37459070",
-    "ad": "Brooke Norton-Cuffy",
-    "mevki": "D",
-    "no": 18
-   },
-   {
     "id": "1001",
     "ad": "Paddy McNair",
     "mevki": "D",
     "no": 17
-   },
-   {
-    "id": "37664964",
-    "ad": "Lucas Herrington",
-    "mevki": "D",
-    "no": 22
-   },
-   {
-    "id": "3058",
-    "ad": "Matt Crooks",
-    "mevki": "M",
-    "no": 25
    },
    {
     "id": "4892",
@@ -5495,12 +5507,6 @@
     "no": 24
    },
    {
-    "id": "37392977",
-    "ad": "Charlie Hughes",
-    "mevki": "D",
-    "no": 4
-   },
-   {
     "id": "21412837",
     "ad": "Eliot Matazo",
     "mevki": "M",
@@ -5509,8 +5515,14 @@
    {
     "id": "202531",
     "ad": "Abdülkadir Ömür",
-    "mevki": "F",
-    "no": null
+    "mevki": "M",
+    "no": 33
+   },
+   {
+    "id": "37459070",
+    "ad": "Brooke Norton-Cuffy",
+    "mevki": "D",
+    "no": 18
    },
    {
     "id": "1462",
@@ -5523,18 +5535,6 @@
     "ad": "Ilyas Ansah",
     "mevki": "F",
     "no": 28
-   },
-   {
-    "id": "37664291",
-    "ad": "Christos Mouzakitis",
-    "mevki": "M",
-    "no": 36
-   },
-   {
-    "id": "3305",
-    "ad": "John Egan",
-    "mevki": "D",
-    "no": 15
    },
    {
     "id": "1387",
@@ -5553,6 +5553,42 @@
     "ad": "Robinio Vaz",
     "mevki": "F",
     "no": 47
+   },
+   {
+    "id": "37778067",
+    "ad": "Ben Robinson",
+    "mevki": "D",
+    "no": 52
+   },
+   {
+    "id": "37392977",
+    "ad": "Charlie Hughes",
+    "mevki": "D",
+    "no": 4
+   },
+   {
+    "id": "3305",
+    "ad": "John Egan",
+    "mevki": "D",
+    "no": 15
+   },
+   {
+    "id": "3058",
+    "ad": "Matt Crooks",
+    "mevki": "M",
+    "no": 25
+   },
+   {
+    "id": "37664964",
+    "ad": "Lucas Herrington",
+    "mevki": "D",
+    "no": 22
+   },
+   {
+    "id": "37664291",
+    "ad": "Christos Mouzakitis",
+    "mevki": "M",
+    "no": 36
    },
    {
     "id": "37612555",
@@ -5575,7 +5611,7 @@
    {
     "id": "21762788",
     "ad": "Joe Gelhardt",
-    "mevki": "F",
+    "mevki": "M",
     "no": 11
    },
    {
@@ -5593,7 +5629,7 @@
    {
     "id": "18226",
     "ad": "Sorba Thomas",
-    "mevki": "F",
+    "mevki": "M",
     "no": 7
    },
    {
@@ -5635,7 +5671,7 @@
    {
     "id": "37555035",
     "ad": "Mohamed Belloumi",
-    "mevki": "F",
+    "mevki": "M",
     "no": 10
    },
    {
@@ -5677,46 +5713,16 @@
     "no": 54
    },
    {
-    "id": "3071",
-    "ad": "Jacob Murphy",
-    "mevki": "M",
-    "no": 23
-   },
-   {
     "id": "96928",
     "ad": "Yoane Wissa",
     "mevki": "F",
     "no": 9
    },
    {
-    "id": "37717075",
-    "ad": "Aladji Bamba",
-    "mevki": "M",
-    "no": 8
-   },
-   {
-    "id": "37652750",
-    "ad": "Matías Fernández-Pardo",
-    "mevki": "F",
-    "no": 20
-   },
-   {
     "id": "37576708",
     "ad": "Miodrag Pivaš",
     "mevki": "D",
     "no": 48
-   },
-   {
-    "id": "21762216",
-    "ad": "Malick Thiaw",
-    "mevki": "D",
-    "no": 12
-   },
-   {
-    "id": "33645",
-    "ad": "Joelinton",
-    "mevki": "M",
-    "no": 7
    },
    {
     "id": "37668730",
@@ -5771,6 +5777,36 @@
     "ad": "Nick Woltemade",
     "mevki": "F",
     "no": 27
+   },
+   {
+    "id": "21762216",
+    "ad": "Malick Thiaw",
+    "mevki": "D",
+    "no": 12
+   },
+   {
+    "id": "37717075",
+    "ad": "Aladji Bamba",
+    "mevki": "M",
+    "no": 8
+   },
+   {
+    "id": "33645",
+    "ad": "Joelinton",
+    "mevki": "M",
+    "no": 7
+   },
+   {
+    "id": "3071",
+    "ad": "Jacob Murphy",
+    "mevki": "M",
+    "no": 23
+   },
+   {
+    "id": "37652750",
+    "ad": "Matías Fernández-Pardo",
+    "mevki": "F",
+    "no": 20
    },
    {
     "id": "32372",
@@ -5871,12 +5907,6 @@
   ],
   "Nottingham Forest": [
    {
-    "id": "23707367",
-    "ad": "Luca Netz",
-    "mevki": "M",
-    "no": 25
-   },
-   {
     "id": "335653",
     "ad": "Nicolás Domínguez",
     "mevki": "M",
@@ -5937,6 +5967,18 @@
     "no": 34
    },
    {
+    "id": "23707367",
+    "ad": "Luca Netz",
+    "mevki": "M",
+    "no": 25
+   },
+   {
+    "id": "37605221",
+    "ad": "Cuiabano",
+    "mevki": "D",
+    "no": null
+   },
+   {
     "id": "524045",
     "ad": "Daniel Muñoz",
     "mevki": "M",
@@ -5975,7 +6017,7 @@
    {
     "id": "11720838",
     "ad": "Neco Williams",
-    "mevki": "D",
+    "mevki": "M",
     "no": 3
    },
    {
@@ -6035,12 +6077,6 @@
     "no": 2
    },
    {
-    "id": "37410255",
-    "ad": "Carlos Alcaraz",
-    "mevki": "M",
-    "no": 24
-   },
-   {
     "id": "6038",
     "ad": "Tom King",
     "mevki": "G",
@@ -6095,6 +6131,18 @@
     "no": 22
    },
    {
+    "id": "540613",
+    "ad": "Kiernan Dewsbury-Hall",
+    "mevki": "M",
+    "no": 8
+   },
+   {
+    "id": "37410255",
+    "ad": "Carlos Alcaraz",
+    "mevki": "M",
+    "no": 24
+   },
+   {
     "id": "23661272",
     "ad": "Iliman Ndiaye",
     "mevki": "M",
@@ -6145,20 +6193,14 @@
    {
     "id": "37561126",
     "ad": "Tyler Dibling",
-    "mevki": "M",
+    "mevki": "F",
     "no": 20
    },
    {
     "id": "37266009",
     "ad": "Merlin Röhl",
-    "mevki": "D",
-    "no": 34
-   },
-   {
-    "id": "540613",
-    "ad": "Kiernan Dewsbury-Hall",
     "mevki": "M",
-    "no": 8
+    "no": 34
    },
    {
     "id": "37590847",
@@ -6193,18 +6235,6 @@
   ],
   "Manchester City": [
    {
-    "id": "37623459",
-    "ad": "Abdukodir Khusanov",
-    "mevki": "D",
-    "no": 45
-   },
-   {
-    "id": "129771",
-    "ad": "Gianluigi Donnarumma",
-    "mevki": "G",
-    "no": 1
-   },
-   {
     "id": "23269737",
     "ad": "Nico González",
     "mevki": "M",
@@ -6235,16 +6265,28 @@
     "no": 75
    },
    {
-    "id": "186418",
-    "ad": "Gerónimo Rulli",
+    "id": "37623459",
+    "ad": "Abdukodir Khusanov",
+    "mevki": "D",
+    "no": 45
+   },
+   {
+    "id": "129771",
+    "ad": "Gianluigi Donnarumma",
     "mevki": "G",
-    "no": 28
+    "no": 1
    },
    {
     "id": "37639080",
     "ad": "Claudio Echeverri",
     "mevki": "M",
     "no": 30
+   },
+   {
+    "id": "186418",
+    "ad": "Gerónimo Rulli",
+    "mevki": "G",
+    "no": 28
    },
    {
     "id": "13590962",
@@ -6279,7 +6321,7 @@
    {
     "id": "21781428",
     "ad": "Matheus Nunes",
-    "mevki": "M",
+    "mevki": "D",
     "no": 27
    },
    {
@@ -6309,7 +6351,7 @@
    {
     "id": "10990678",
     "ad": "Antoine Semenyo",
-    "mevki": "F",
+    "mevki": "M",
     "no": 42
    },
    {
@@ -6339,7 +6381,7 @@
    {
     "id": "23661272",
     "ad": "Iliman Ndiaye",
-    "mevki": "M",
+    "mevki": "F",
     "no": 7
    },
    {
@@ -6381,42 +6423,6 @@
     "no": 2
    },
    {
-    "id": "28931574",
-    "ad": "João Pedro",
-    "mevki": "F",
-    "no": 9
-   },
-   {
-    "id": "627",
-    "ad": "Danny Welbeck",
-    "mevki": "F",
-    "no": 18
-   },
-   {
-    "id": "37577727",
-    "ad": "Valentín Barco",
-    "mevki": "M",
-    "no": 4
-   },
-   {
-    "id": "28912747",
-    "ad": "Cole Palmer",
-    "mevki": "M",
-    "no": 10
-   },
-   {
-    "id": "37261500",
-    "ad": "Moisés Caicedo",
-    "mevki": "M",
-    "no": 25
-   },
-   {
-    "id": "496775",
-    "ad": "Pedro Neto",
-    "mevki": "M",
-    "no": 7
-   },
-   {
     "id": "37373590",
     "ad": "Teddy Sharman-Lowe",
     "mevki": "G",
@@ -6441,12 +6447,6 @@
     "no": 21
    },
    {
-    "id": "37656652",
-    "ad": "Geovany Quenda",
-    "mevki": "M",
-    "no": 23
-   },
-   {
     "id": "37700784",
     "ad": "Aarón Anselmino",
     "mevki": "D",
@@ -6465,6 +6465,24 @@
     "no": 8
    },
    {
+    "id": "37914804",
+    "ad": "Reggie Watson",
+    "mevki": "M",
+    "no": 31
+   },
+   {
+    "id": "627",
+    "ad": "Danny Welbeck",
+    "mevki": "F",
+    "no": 18
+   },
+   {
+    "id": "37577727",
+    "ad": "Valentín Barco",
+    "mevki": "M",
+    "no": 4
+   },
+   {
     "id": "1343",
     "ad": "Emiliano Martínez",
     "mevki": "G",
@@ -6477,16 +6495,52 @@
     "no": 24
    },
    {
+    "id": "37910032",
+    "ad": "Mahdi Nicoll-Jazuli",
+    "mevki": "M",
+    "no": 32
+   },
+   {
+    "id": "37769796",
+    "ad": "Chizaram Ezenwata",
+    "mevki": "F",
+    "no": 62
+   },
+   {
+    "id": "28912747",
+    "ad": "Cole Palmer",
+    "mevki": "M",
+    "no": 10
+   },
+   {
+    "id": "28931574",
+    "ad": "João Pedro",
+    "mevki": "F",
+    "no": 9
+   },
+   {
     "id": "5666458",
     "ad": "Maxence Lacroix",
     "mevki": "D",
     "no": 5
    },
    {
-    "id": "37910032",
-    "ad": "Mahdi Nicoll-Jazuli",
+    "id": "37656652",
+    "ad": "Geovany Quenda",
     "mevki": "M",
-    "no": 32
+    "no": 23
+   },
+   {
+    "id": "496775",
+    "ad": "Pedro Neto",
+    "mevki": "M",
+    "no": 7
+   },
+   {
+    "id": "37261500",
+    "ad": "Moisés Caicedo",
+    "mevki": "M",
+    "no": 25
    },
    {
     "id": "37316840",
@@ -6503,7 +6557,7 @@
    {
     "id": "37701999",
     "ad": "Estêvão",
-    "mevki": "M",
+    "mevki": "F",
     "no": 41
    },
    {
@@ -6587,34 +6641,10 @@
     "no": 26
    },
    {
-    "id": "37540621",
-    "ad": "Nicolas Jackson",
-    "mevki": "F",
-    "no": 11
-   },
-   {
-    "id": "37681576",
-    "ad": "Johan Manzambi",
-    "mevki": "M",
-    "no": 44
-   },
-   {
-    "id": "37747533",
-    "ad": "Alysson",
-    "mevki": "M",
-    "no": 47
-   },
-   {
     "id": "37402348",
     "ad": "João Gomes",
     "mevki": "M",
     "no": 35
-   },
-   {
-    "id": "97626",
-    "ad": "Boubacar Kamara",
-    "mevki": "M",
-    "no": 8
    },
    {
     "id": "22878573",
@@ -6635,16 +6665,22 @@
     "no": 48
    },
    {
-    "id": "24837941",
-    "ad": "Matteo Ruggeri",
-    "mevki": "D",
-    "no": 13
-   },
-   {
     "id": "24238",
     "ad": "Marco Bizot",
     "mevki": "G",
     "no": 40
+   },
+   {
+    "id": "37316549",
+    "ad": "Alejandro Garnacho",
+    "mevki": "F",
+    "no": 17
+   },
+   {
+    "id": "97626",
+    "ad": "Boubacar Kamara",
+    "mevki": "M",
+    "no": 8
    },
    {
     "id": "1094",
@@ -6653,10 +6689,34 @@
     "no": 5
    },
    {
-    "id": "37316549",
-    "ad": "Alejandro Garnacho",
+    "id": "24837941",
+    "ad": "Matteo Ruggeri",
+    "mevki": "D",
+    "no": 13
+   },
+   {
+    "id": "37747533",
+    "ad": "Alysson",
     "mevki": "F",
-    "no": 17
+    "no": 47
+   },
+   {
+    "id": "6524",
+    "ad": "Matty Cash",
+    "mevki": "M",
+    "no": 2
+   },
+   {
+    "id": "37681576",
+    "ad": "Johan Manzambi",
+    "mevki": "M",
+    "no": 44
+   },
+   {
+    "id": "37540621",
+    "ad": "Nicolas Jackson",
+    "mevki": "F",
+    "no": 11
    },
    {
     "id": "5666477",
@@ -6695,15 +6755,9 @@
     "no": 3
    },
    {
-    "id": "6524",
-    "ad": "Matty Cash",
-    "mevki": "D",
-    "no": 2
-   },
-   {
     "id": "37726575",
     "ad": "Ibrahim Mbaye",
-    "mevki": "F",
+    "mevki": "M",
     "no": 19
    },
    {
@@ -6757,58 +6811,10 @@
     "no": 4
    },
    {
-    "id": "37728388",
-    "ad": "Luca Williams-Barnett",
-    "mevki": "M",
-    "no": 68
-   },
-   {
-    "id": "37581741",
-    "ad": "Archie Gray",
-    "mevki": "M",
-    "no": 14
-   },
-   {
-    "id": "333797",
-    "ad": "Rodrigo Bentancur",
-    "mevki": "M",
-    "no": 30
-   },
-   {
-    "id": "8456257",
-    "ad": "Pedro Porro",
-    "mevki": "D",
-    "no": 23
-   },
-   {
-    "id": "37296248",
-    "ad": "Micky van de Ven",
-    "mevki": "D",
-    "no": 37
-   },
-   {
-    "id": "2823228",
-    "ad": "Sandro Tonali",
-    "mevki": "M",
-    "no": 16
-   },
-   {
-    "id": "37531504",
-    "ad": "Mathys Tel",
-    "mevki": "F",
-    "no": 11
-   },
-   {
     "id": "1078",
     "ad": "Andrew Robertson",
     "mevki": "D",
     "no": 3
-   },
-   {
-    "id": "6838",
-    "ad": "James Maddison",
-    "mevki": "M",
-    "no": 10
    },
    {
     "id": "540476",
@@ -6847,12 +6853,6 @@
     "no": 27
    },
    {
-    "id": "1494245",
-    "ad": "Conor Gallagher",
-    "mevki": "M",
-    "no": 8
-   },
-   {
     "id": "80889",
     "ad": "Martin Dúbravka",
     "mevki": "G",
@@ -6869,6 +6869,66 @@
     "ad": "Callum Olusesi",
     "mevki": "M",
     "no": 52
+   },
+   {
+    "id": "37536788",
+    "ad": "Jacob Knightbridge",
+    "mevki": "G",
+    "no": 51
+   },
+   {
+    "id": "2823228",
+    "ad": "Sandro Tonali",
+    "mevki": "M",
+    "no": 16
+   },
+   {
+    "id": "37296248",
+    "ad": "Micky van de Ven",
+    "mevki": "D",
+    "no": 37
+   },
+   {
+    "id": "1494245",
+    "ad": "Conor Gallagher",
+    "mevki": "M",
+    "no": 8
+   },
+   {
+    "id": "37581741",
+    "ad": "Archie Gray",
+    "mevki": "D",
+    "no": 14
+   },
+   {
+    "id": "37531504",
+    "ad": "Mathys Tel",
+    "mevki": "M",
+    "no": 11
+   },
+   {
+    "id": "6838",
+    "ad": "James Maddison",
+    "mevki": "M",
+    "no": 10
+   },
+   {
+    "id": "333797",
+    "ad": "Rodrigo Bentancur",
+    "mevki": "M",
+    "no": 30
+   },
+   {
+    "id": "37728388",
+    "ad": "Luca Williams-Barnett",
+    "mevki": "M",
+    "no": 68
+   },
+   {
+    "id": "8456257",
+    "ad": "Pedro Porro",
+    "mevki": "M",
+    "no": 23
    },
    {
     "id": "37430162",
