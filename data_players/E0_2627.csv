@@ -7816,6 +7816,7 @@ sm_id,Date,Team,Side,player_id,player,pos,status,minutes
 19722030,2026-12-29,Everton,home,4536524,James Garner,M,XI,90.0
 19722030,2026-12-29,Everton,home,37680389,Harrison Armstrong,M,XI,79.0
 19722030,2026-12-29,Everton,home,37689514,Braiden Graham,F,SUB,
+19722030,2026-12-29,Manchester City,away,73147,,,OUT,0.0
 19722025,2026-12-30,Newcastle United,home,2763,Nick Pope,G,SUB,
 19722025,2026-12-30,Newcastle United,home,37459072,Lewis Hall,D,XI,90.0
 19722025,2026-12-30,Newcastle United,home,5270468,Sven Botman,D,SUB,1.0
@@ -8126,3 +8127,44 @@ sm_id,Date,Team,Side,player_id,player,pos,status,minutes
 19722033,2026-12-30,Aston Villa,home,22878573,,,OUT,0.0
 19722033,2026-12-30,Liverpool,away,1743,,,OUT,0.0
 19722033,2026-12-30,Aston Villa,home,37402348,,,OUT,0.0
+19722018,2027-01-01,Everton,away,1826,Jordan Pickford,G,XI,90.0
+19722018,2027-01-01,Everton,away,4344,Ainsley Maitland-Niles,M,SUB,
+19722018,2027-01-01,Everton,away,32404895,Jarrad Branthwaite,D,XI,57.0
+19722018,2027-01-01,Everton,away,881,Michael Keane,D,SUB,33.0
+19722018,2027-01-01,Everton,away,1639,James Tarkowski,D,XI,90.0
+19722018,2027-01-01,Everton,away,540613,Kiernan Dewsbury-Hall,M,XI,78.0
+19722018,2027-01-01,Everton,away,1116,Jack Grealish,M,SUB,45.0
+19722018,2027-01-01,Everton,away,37590847,Thierno Barry,F,SUB,45.0
+19722018,2027-01-01,Everton,away,22169319,Mark Travers,G,SUB,
+19722018,2027-01-01,Everton,away,37528754,Jake O'Brien,D,XI,90.0
+19722018,2027-01-01,Everton,away,537271,Vitaliy Mykolenko,D,XI,90.0
+19722018,2027-01-01,Everton,away,37592037,Tyrique George,F,SUB,12.0
+19722018,2027-01-01,Everton,away,37561126,Tyler Dibling,F,SUB,
+19722018,2027-01-01,Everton,away,25930790,Brennan Johnson,F,XI,45.0
+19722018,2027-01-01,Everton,away,37410255,Carlos Alcaraz,M,XI,90.0
+19722018,2027-01-01,Everton,away,6038,Tom King,G,SUB,
+19722018,2027-01-01,Everton,away,37266009,Merlin Röhl,M,XI,45.0
+19722018,2027-01-01,Everton,away,4536524,James Garner,M,XI,90.0
+19722018,2027-01-01,Everton,away,37680389,Harrison Armstrong,M,XI,90.0
+19722018,2027-01-01,Everton,away,37689514,Braiden Graham,F,SUB,
+19722018,2027-01-01,Leeds United,home,28575686,James Trafford,G,XI,90.0
+19722018,2027-01-01,Leeds United,home,581158,Jayden Bogle,M,XI,90.0
+19722018,2027-01-01,Leeds United,home,193196,Gabriel Gudmundsson,M,XI,83.0
+19722018,2027-01-01,Leeds United,home,12542,Ethan Ampadu,M,XI,90.0
+19722018,2027-01-01,Leeds United,home,37529525,Tarik Muharemović,D,XI,90.0
+19722018,2027-01-01,Leeds United,home,339112,Joe Rodon,D,SUB,7.0
+19722018,2027-01-01,Leeds United,home,5149,Daniel James,F,SUB,7.0
+19722018,2027-01-01,Leeds United,home,173737,Sean Longstaff,F,XI,70.0
+19722018,2027-01-01,Leeds United,home,5141,Dominic Calvert-Lewin,F,XI,90.0
+19722018,2027-01-01,Leeds United,home,5403,Harry Wilson,F,SUB,20.0
+19722018,2027-01-01,Leeds United,home,537217,Lukas Nmecha,F,SUB,1.0
+19722018,2027-01-01,Leeds United,home,1548632,Jaka Bijol,D,SUB,
+19722018,2027-01-01,Leeds United,home,32406,Michael Zetterer,G,SUB,
+19722018,2027-01-01,Leeds United,home,2178735,Anton Stach,M,SUB,20.0
+19722018,2027-01-01,Leeds United,home,4536529,Noah Okafor,F,XI,70.0
+19722018,2027-01-01,Leeds United,home,461027,Ao Tanaka,M,XI,83.0
+19722018,2027-01-01,Leeds United,home,12514,James Justin,D,XI,90.0
+19722018,2027-01-01,Leeds United,home,2206980,Melvin Bard,D,SUB,
+19722018,2027-01-01,Leeds United,home,32525,Nico Elvedi,D,XI,90.0
+19722018,2027-01-01,Leeds United,home,3861741,Ilia Gruev,M,SUB,
+19722018,2027-01-01,Leeds United,home,37568967,,,OUT,0.0
